@@ -107,6 +107,29 @@ The browser is slowed down, and a banner at the bottom of each page says what th
 
 Tune the speed: `SLOW_MO=800 RESULT_PAUSE_MS=3000 npm run demo` (slower) or `SLOW_MO=100 npm run demo` (faster).
 
+## 3c. Stores with a bot check (human-assisted mode)
+
+Some real stores (e.g. engwe.com) put a "Just a moment… verify your connection" check (HTTP 429/403) in front of the cart and checkout. A fully automated run reports these as **BLOCKED**. The bot never tries to solve or get around the check.
+
+To test such a store, run it in **assisted mode** and be at the screen:
+
+```bash
+npm run assist -- engwe
+```
+
+1. A visible browser opens and the bot opens the product, closes popups, and adds to cart.
+2. If the store shows a verification page, the bot **pauses**. A red banner and a terminal message ask you to complete it.
+3. Complete the verification yourself in that window (up to 3 minutes).
+4. The bot continues: checkout → types the code → reads the total → result. It never pays.
+
+Runs where you completed a check are marked **🧑 assisted** on the ops page.
+
+Try it safely on the mock store first: `npm run assist -- guardmart`. When the "Checking your browser…" page appears, click **I'm human** and watch the test finish (GUARD10 → VALID, saves $8).
+
+Tips:
+- Real stores in `src/data/stores.ts` are marked `manualOnly`. They are never tested on startup or by the timer, and at most once per minute.
+- The ENGWE checkout selectors are standard Shopify ones and may need adjusting after the first assisted run. Check the screenshot/trace on the ops page.
+
 ## 4. Check the bot against a manual test (the real POC test)
 
 The POC's success criterion is that the bot agrees with a human. Do 3–4 by hand:

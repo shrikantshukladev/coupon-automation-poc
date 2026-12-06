@@ -213,14 +213,24 @@ function customStore(def: MockStoreDef, accent: string) {
   return app;
 }
 
-/* ---------- Bot-walled store (GuardMart) ---------- */
-function botWallStore(accent: string) {
+/* ---------- Bot-walled store (GuardMart) ----------
+ * Every page is behind a "verify you are human" wall until a person clicks the
+ * button (sets a cookie). Behind the wall is a normal Shopify-style shop.
+ * Plain automated runs see BLOCKED; assisted runs continue after the human click. */
+function botWallStore(def: MockStoreDef, accent: string) {
   const app = express();
-  app.use((_req, res) => {
+  app.post('/__verify', express.urlencoded({ extended: false }), (req, res) => {
+    res.setHeader('Set-Cookie', 'human=1; Path=/; HttpOnly');
+    res.redirect(String(req.body.back || '/'));
+  });
+  app.use((req, res, next) => {
+    if (/(?:^|;\s*)human=1/.test(req.headers.cookie ?? '')) return next();
     res.status(403).send(page('GuardMart', accent, `
       <h2>Checking your browser…</h2><p>Please verify you are human to continue.</p>
-      <div class="captcha-box">[ CAPTCHA ]</div>`));
+      <form method="post" action="/__verify"><input type="hidden" name="back" value="${req.originalUrl}">
+        <button id="human-check" type="submit">☐ I'm human</button></form>`));
   });
+  app.use(shopifyStore(def, accent));
   return app;
 }
 
@@ -260,6 +270,12 @@ const STORE_DEFS = {
     invalidMsg: () => "Sorry, this promo code isn't valid.",
     latencyMs: 1200,
   },
+  guardmart: {
+    name: 'GuardMart Electronics', currency: 'USD' as Currency,
+    product: { slug: 'wireless-earbuds', name: 'Wireless Earbuds', price: 80 },
+    codes: { GUARD10: { type: 'percent', value: 10 }, GUARD20: { type: 'percent', value: 20, expired: true } },
+    invalidMsg: () => 'Enter a valid discount code',
+  },
   pixelpeak: {
     name: 'PixelPeak Gadgets', currency: 'USD' as Currency,
     product: { slug: 'phone-stand', name: 'Aluminium Phone Stand', price: 25 },
@@ -273,7 +289,7 @@ export async function startMockStores(): Promise<() => Promise<void>> {
     [MOCK_PORTS.shopwave, shopifyStore(STORE_DEFS.shopwave, '#1f6feb')],
     [MOCK_PORTS.cartnest, wooStore(STORE_DEFS.cartnest, '#7f54b3')],
     [MOCK_PORTS.trendify, customStore(STORE_DEFS.trendify, '#111111')],
-    [MOCK_PORTS.guardmart, botWallStore('#b71c1c')],
+    [MOCK_PORTS.guardmart, botWallStore(STORE_DEFS.guardmart, '#b71c1c')],
     [MOCK_PORTS.pixelpeak, shopifyStore(STORE_DEFS.pixelpeak, '#00897b', 'Redeem')],
   ];
   const started = await Promise.all(

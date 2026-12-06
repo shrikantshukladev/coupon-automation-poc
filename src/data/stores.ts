@@ -7,12 +7,13 @@ import type { CouponSeed, StoreConfig } from '../types.ts';
  * own port so they behave like separate websites with different checkout UIs.
  * To test a real merchant, add a StoreConfig with its real URL and selectors.
  */
+const MOCK_BASE = Number(process.env.MOCK_PORT_BASE ?? 4100);
 export const MOCK_PORTS = {
-  shopwave: 4101,
-  cartnest: 4102,
-  trendify: 4103,
-  guardmart: 4104,
-  pixelpeak: 4105,
+  shopwave: MOCK_BASE + 1,
+  cartnest: MOCK_BASE + 2,
+  trendify: MOCK_BASE + 3,
+  guardmart: MOCK_BASE + 4,
+  pixelpeak: MOCK_BASE + 5,
 } as const;
 
 const local = (port: number) => `http://localhost:${port}`;
@@ -95,11 +96,11 @@ export const STORES: StoreConfig[] = [
     platform: 'custom',
     category: 'Electronics',
     currency: 'USD',
-    productPath: '/item/earbuds',
+    productPath: '/products/wireless-earbuds',
     selectors: shopifyLike,
     minDelayMs: 500,
     enabled: true,
-    note: 'Sits behind a bot wall: shows the BLOCKED path (no bypass attempted)',
+    note: 'Behind a bot wall: BLOCKED when automated, works in human-assisted mode (npm run assist -- guardmart)',
   },
   {
     id: 'pixelpeak',
@@ -132,18 +133,23 @@ export const STORES: StoreConfig[] = [
       goToCheckout: 'button[name=checkout]',
       // Standard Shopify checkout selectors: NOT yet verified on engwe.com,
       // because the bot check on /cart stopped the first test run (HTTP 429).
-      couponInput: 'input[name=reductions]',
-      applyButton: "button[type=submit]:has-text('Apply')",
-      total: '[data-checkout-payment-due-target], [role=table] [role=row]:has-text("Total") strong',
-      successMsg: '[data-discount-success], [aria-label*="Discount" i] [role=listitem]',
-      errorMsg: '#error-for-reductions, [id^=error-for-reductions]',
+      couponInput: 'input[name=reductions], input[placeholder*="discount" i]',
+      applyButton: "button[type=submit]:has-text('Apply'), button[aria-label*='Apply' i]",
+      // Falls back to a generic "Total" row lookup if this selector is not found.
+      total: '[data-checkout-payment-due-target]',
+      // {code} is replaced with the coupon code: Shopify shows the applied code as a tag/row.
+      successMsg: 'button[aria-label*="{code}" i], [role=row]:has-text("{code}"), li:has-text("{code}")',
+      errorMsg: '#error-for-reductions, [id^=error-for-reductions], p:has-text("valid discount code")',
     },
     minDelayMs: 60_000, // at most one test per minute on a real site
     enabled: true,
     manualOnly: true,
     // Klaviyo newsletter/sale popups (they change by campaign, so match the Klaviyo class, not the label)
-    dismissPopups: ['[role=dialog][aria-modal=true][class*="kl-private"]'],
-    note: 'Real Shopify store. Bot check (HTTP 429 "verify your connection") on /cart: tested by hand only',
+    dismissPopups: [
+      '[role=dialog][aria-modal=true][class*="kl-private"]',
+      '[role=dialog][aria-label="Choose your country!"]',
+    ],
+    note: 'Real Shopify store. Bot check (HTTP 429) on /cart: test with npm run assist -- engwe',
   },
 ];
 

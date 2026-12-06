@@ -13,7 +13,8 @@
     "typecheck": "tsc --noEmit",
     "verify": "tsx src/cli/verify.ts",
     "demo": "HEADED=1 SLOW_MO=400 CONCURRENCY=1 RETEST_MINUTES=0 PORT=3001 tsx src/server.ts",
-    "verify:watch": "HEADED=1 SLOW_MO=400 tsx src/cli/verify.ts"
+    "verify:watch": "HEADED=1 SLOW_MO=400 tsx src/cli/verify.ts",
+    "assist": "ASSISTED=1 SLOW_MO=250 MAX_ATTEMPTS=1 STEP_TIMEOUT_MS=20000 tsx src/cli/run-once.ts"
   },
   "engines": {
     "node": ">=20"

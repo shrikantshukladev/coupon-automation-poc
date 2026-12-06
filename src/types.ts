@@ -6,6 +6,7 @@ export type ErrorType =
   | 'PRICE_PARSE'
   | 'BOT_WALL'
   | 'HTTP_ERROR'
+  | 'NO_FEEDBACK'
   | 'UNKNOWN';
 
 /** Selectors the generic, config-driven adapter needs to run a coupon test. */
@@ -71,6 +72,8 @@ export interface TestRun {
   savingsPct?: number;
   durationMs: number;
   attempt: number;
+  /** A human completed a verification step (bot check) during this run. */
+  assisted?: boolean;
   screenshot?: string;
   trace?: string;
   startedAt: string;

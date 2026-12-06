@@ -68,6 +68,7 @@ export function opsStats(bucketMinutes = 1, windowBuckets = 30) {
   return {
     kpis: {
       totalRuns: runs.length,
+      assistedRuns: runs.filter((r) => r.assisted).length,
       automationOkRate: automationOk,
       couponValidRate: conclusive ? byStatus.VALID / conclusive : null,
       avgDurationMs: durations.length ? Math.round(durations.reduce((a, b) => a + b, 0) / durations.length) : null,

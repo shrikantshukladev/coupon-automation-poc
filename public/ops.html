@@ -20,7 +20,7 @@
 
     <div class="grid kpis">
       <div class="card kpi"><div class="label">Total runs</div><div class="value" id="k-runs">–</div><div class="hint">incl. retries</div></div>
-      <div class="card kpi"><div class="label">Automation success</div><div class="value" id="k-auto">–</div><div class="hint">runs without error or block</div></div>
+      <div class="card kpi"><div class="label">Automation success</div><div class="value" id="k-auto">–</div><div class="hint" id="k-auto-hint">runs without error or block</div></div>
       <div class="card kpi"><div class="label">Coupons valid</div><div class="value" id="k-valid">–</div><div class="hint">of conclusive tests</div></div>
       <div class="card kpi"><div class="label">Avg / p95 duration</div><div class="value" id="k-dur">–</div><div class="hint">per coupon test</div></div>
       <div class="card kpi"><div class="label">Merchants healthy</div><div class="value" id="k-merch">–</div><div class="hint" id="k-blocked"></div></div>
@@ -114,6 +114,7 @@
       const k = s.kpis;
       $('#k-runs').textContent = k.totalRuns;
       $('#k-auto').textContent = pct(k.automationOkRate);
+      $('#k-auto-hint').textContent = k.assistedRuns ? `incl. ${k.assistedRuns} human-assisted` : 'runs without error or block';
       $('#k-valid').textContent = pct(k.couponValidRate);
       $('#k-dur').textContent = `${ms(k.avgDurationMs)} / ${ms(k.p95DurationMs)}`;
       $('#k-merch').textContent = `${k.merchantsHealthy} / ${k.merchantsTotal}`;
@@ -149,7 +150,7 @@
       $('#recent').innerHTML = s.recentRuns.map((r) => `
         <tr>
           <td class="muted">${ago(r.finishedAt)}</td><td>${esc(r.storeId)}</td><td><b>${esc(r.code)}</b></td>
-          <td>${runBadge(r.status)}</td><td class="small">${esc(r.reason ?? r.errorType ?? '')}</td>
+          <td>${runBadge(r.status)}</td><td class="small">${esc(r.reason ?? r.errorType ?? '')}${r.assisted ? ' · 🧑 assisted' : ''}</td>
           <td class="num">${r.totalBefore ?? '–'} → ${r.totalAfter ?? '–'}</td>
           <td class="num">${ms(r.durationMs)}</td><td class="num">${r.attempt}</td>
           <td class="small">${r.screenshot ? `<a href="${esc(r.screenshot)}" target="_blank">screenshot</a>` : ''}${r.trace ? ` · <a href="${esc(r.trace)}">trace</a>` : ''}</td>
