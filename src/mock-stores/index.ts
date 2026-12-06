@@ -276,8 +276,16 @@ export async function startMockStores(): Promise<() => Promise<void>> {
     [MOCK_PORTS.guardmart, botWallStore('#b71c1c')],
     [MOCK_PORTS.pixelpeak, shopifyStore(STORE_DEFS.pixelpeak, '#00897b', 'Redeem')],
   ];
-  const servers: Server[] = await Promise.all(
-    apps.map(([port, app]) => new Promise<Server>((resolve) => { const s = app.listen(port, () => resolve(s)); })),
+  const started = await Promise.all(
+    apps.map(([port, app]) => new Promise<Server | null>((resolve, reject) => {
+      const s = app.listen(port, () => resolve(s));
+      s.on('error', (err: NodeJS.ErrnoException) => {
+        // Already served by another process (e.g. `npm start` running): reuse it.
+        if (err.code === 'EADDRINUSE') resolve(null); else reject(err);
+      });
+    })),
   );
+  const servers = started.filter((s): s is Server => s !== null);
+  if (servers.length < apps.length) console.log(`[mock-stores] ${apps.length - servers.length} port(s) already in use, reusing the running mock stores`);
   return async () => { await Promise.all(servers.map((s) => new Promise((r) => s.close(r)))); };
 }

@@ -10,7 +10,8 @@
     "start": "tsx src/server.ts",
     "run-once": "tsx src/cli/run-once.ts",
     "test": "tsx --test src/**/*.test.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "verify": "tsx src/cli/verify.ts"
   },
   "engines": {
     "node": ">=20"

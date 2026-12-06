@@ -1,0 +1,31 @@
+{
+  "name": "POC verification set v1",
+  "description": "Small labelled set: each case says what a human checking the store by hand would see. `npm run verify` runs the bot on every case and compares.",
+  "cases": [
+    { "id": "T01", "storeId": "shopwave", "code": "SAVE10",     "expect": { "status": "VALID", "savings": 6 },        "why": "10% of $60" },
+    { "id": "T02", "storeId": "shopwave", "code": "WELCOME15",  "expect": { "status": "VALID", "savings": 9 },        "why": "15% of $60" },
+    { "id": "T03", "storeId": "shopwave", "code": "FLAT5",      "expect": { "status": "VALID", "savings": 5 },        "why": "fixed $5 off" },
+    { "id": "T04", "storeId": "shopwave", "code": "save10",     "expect": { "status": "VALID", "savings": 6 },        "why": "lower-case input should still work" },
+    { "id": "T05", "storeId": "shopwave", "code": "SUMMER20",   "expect": { "status": "INVALID", "reason": "EXPIRED" } },
+    { "id": "T06", "storeId": "shopwave", "code": "BIGSPEND50", "expect": { "status": "CONDITIONAL", "reason": "MIN_SPEND" }, "why": "needs $150 cart, ours is $60" },
+    { "id": "T07", "storeId": "shopwave", "code": "NOPE123",    "expect": { "status": "INVALID", "reason": "NOT_VALID" } },
+
+    { "id": "T08", "storeId": "cartnest", "code": "NEST20",     "expect": { "status": "VALID", "savings": 299.8 },    "why": "20% of ₹1,499" },
+    { "id": "T09", "storeId": "cartnest", "code": "FLAT200",    "expect": { "status": "VALID", "savings": 200 } },
+    { "id": "T10", "storeId": "cartnest", "code": "FIRSTBUY",   "expect": { "status": "CONDITIONAL", "reason": "RESTRICTED" }, "why": "new customers only" },
+    { "id": "T11", "storeId": "cartnest", "code": "DIWALI30",   "expect": { "status": "INVALID", "reason": "EXPIRED" } },
+
+    { "id": "T12", "storeId": "trendify", "code": "TREND25",    "expect": { "status": "VALID", "savings": 32.25 },    "why": "25% of 129,00 € (European number format)" },
+    { "id": "T13", "storeId": "trendify", "code": "STYLE10",    "expect": { "status": "VALID", "savings": 12.9 } },
+    { "id": "T14", "storeId": "trendify", "code": "VIP40",      "expect": { "status": "CONDITIONAL", "reason": "RESTRICTED" } },
+    { "id": "T15", "storeId": "trendify", "code": "XYZ999",     "expect": { "status": "INVALID", "reason": "NOT_VALID" } },
+
+    { "id": "T16", "storeId": "guardmart", "code": "GUARD10",   "expect": { "status": "BLOCKED" },                    "why": "bot wall must be detected, not bypassed" },
+    { "id": "T17", "storeId": "pixelpeak", "code": "PEAK15",    "expect": { "status": "ERROR" },                      "why": "site redesign broke the selector: must fail loudly" }
+  ],
+  "rankingChecks": [
+    { "storeId": "shopwave", "expectTopCode": "WELCOME15", "why": "highest saving among working codes" },
+    { "storeId": "cartnest", "expectTopCode": "NEST20" },
+    { "storeId": "trendify", "expectTopCode": "TREND25" }
+  ]
+}

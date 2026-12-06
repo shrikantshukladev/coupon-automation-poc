@@ -15,6 +15,7 @@ npm start            # dashboard on http://localhost:3000
 - **Top Stores:** http://localhost:3000 (stores ranked by working codes), then click a store for its ranked coupons
 - **Playwright Ops:** http://localhost:3000/ops.html
 - `npm run run-once`: test every coupon once, print results and rankings to the terminal, exit
+- `npm run verify`: run the bot on the labelled test dataset and report accuracy (see [TESTING.md](TESTING.md))
 - `npm test`: unit tests (price parser, classifier, scoring)
 - `HEADED=1 npm start`: watch the browser do the work
 

@@ -4,7 +4,7 @@
  */
 import { COUPONS, STORES } from '../data/stores.ts';
 import type { CouponSeed, StoreConfig, TestRun } from '../types.ts';
-import { scoreCoupon } from './scoring.ts';
+import { scoreCoupon, type CouponScore } from './scoring.ts';
 
 const MAX_RUNS = 5000;
 export const runs: TestRun[] = [];
@@ -19,12 +19,16 @@ export function recordRun(run: TestRun) {
   if (runs.length > MAX_RUNS) runs.splice(0, runs.length - MAX_RUNS);
 }
 
+/** Dashboard ranking order for coupons (shared with the verify CLI). */
+export const compareCoupons = (a: CouponScore, b: CouponScore) =>
+  a.rankGroup - b.rankGroup || b.score - a.score || (b.lastSavingsPct ?? 0) - (a.lastSavingsPct ?? 0);
+
 const runsFor = (couponId: string) => runs.filter((r) => r.couponId === couponId);
 
 export function rankedCoupons(storeId: string) {
   return COUPONS.filter((c) => c.storeId === storeId)
     .map((c) => ({ ...c, ...scoreCoupon(runsFor(c.id)) }))
-    .sort((a, b) => a.rankGroup - b.rankGroup || b.score - a.score || (b.lastSavingsPct ?? 0) - (a.lastSavingsPct ?? 0))
+    .sort(compareCoupons)
     .map((c, i) => ({ ...c, rank: i + 1 }));
 }
 
