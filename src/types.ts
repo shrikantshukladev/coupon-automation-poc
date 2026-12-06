@@ -13,6 +13,8 @@ export interface StoreSelectors {
   addToCart: string;
   /** Path of the cart/checkout page that holds the coupon field. */
   cartPath: string;
+  /** Optional click from the cart to the checkout page (Shopify puts the discount field there). */
+  goToCheckout?: string;
   /** Optional click needed to reveal the coupon field ("Have a promo code?"). */
   revealCoupon?: string;
   couponInput: string;
@@ -37,6 +39,10 @@ export interface StoreConfig {
   /** Minimum gap between two tests on the same merchant (politeness). */
   minDelayMs: number;
   enabled: boolean;
+  /** Real merchant: test only when triggered by hand, never on startup or the timer. */
+  manualOnly?: boolean;
+  /** Popups/overlays to close automatically when they cover the page (newsletter, cookie banner…). */
+  dismissPopups?: string[];
   note?: string;
 }
 

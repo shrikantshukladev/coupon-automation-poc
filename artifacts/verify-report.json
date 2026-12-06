@@ -1,8 +1,38 @@
 {
-  "dataset": "watch check",
-  "finishedAt": "2026-12-06T08:35:40.170Z",
+  "dataset": "POC verification set v1",
+  "finishedAt": "2026-12-06T08:46:13.547Z",
   "accuracy": 100,
   "cases": [
+    {
+      "id": "T01",
+      "storeId": "shopwave",
+      "code": "SAVE10",
+      "expect": {
+        "status": "VALID",
+        "savings": 6
+      },
+      "why": "10% of $60",
+      "actual": {
+        "id": "0c299d27-c048-4719-af8a-b1c8178994d8",
+        "couponId": "verify-T01",
+        "storeId": "shopwave",
+        "code": "SAVE10",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:00.694Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount SAVE10 applied: -$6.00",
+        "totalBefore": 60,
+        "totalAfter": 54,
+        "savings": 6,
+        "savingsPct": 10,
+        "durationMs": 841,
+        "finishedAt": "2026-12-06T08:46:01.535Z",
+        "screenshot": "/artifacts/screenshots/shopwave-SAVE10-0c299d27.png"
+      },
+      "ok": true,
+      "problems": []
+    },
     {
       "id": "T02",
       "storeId": "shopwave",
@@ -13,12 +43,12 @@
       },
       "why": "15% of $60",
       "actual": {
-        "id": "933f122c-59a1-40a9-9099-7c1f024f7884",
+        "id": "df75a2ca-58ab-4ff9-a080-231f61f1cc09",
         "couponId": "verify-T02",
         "storeId": "shopwave",
         "code": "WELCOME15",
         "attempt": 1,
-        "startedAt": "2026-12-06T08:35:30.597Z",
+        "startedAt": "2026-12-06T08:46:01.536Z",
         "status": "VALID",
         "reason": "APPLIED",
         "message": "Discount WELCOME15 applied: -$9.00",
@@ -26,9 +56,96 @@
         "totalAfter": 51,
         "savings": 9,
         "savingsPct": 15,
-        "durationMs": 6014,
-        "finishedAt": "2026-12-06T08:35:36.611Z",
-        "screenshot": "/artifacts/screenshots/shopwave-WELCOME15-933f122c.png"
+        "durationMs": 688,
+        "finishedAt": "2026-12-06T08:46:02.224Z",
+        "screenshot": "/artifacts/screenshots/shopwave-WELCOME15-df75a2ca.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T03",
+      "storeId": "shopwave",
+      "code": "FLAT5",
+      "expect": {
+        "status": "VALID",
+        "savings": 5
+      },
+      "why": "fixed $5 off",
+      "actual": {
+        "id": "5f757c08-bed0-43ec-a776-a6a65e0b2952",
+        "couponId": "verify-T03",
+        "storeId": "shopwave",
+        "code": "FLAT5",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:02.224Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount FLAT5 applied: -$5.00",
+        "totalBefore": 60,
+        "totalAfter": 55,
+        "savings": 5,
+        "savingsPct": 8.3,
+        "durationMs": 667,
+        "finishedAt": "2026-12-06T08:46:02.891Z",
+        "screenshot": "/artifacts/screenshots/shopwave-FLAT5-5f757c08.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T04",
+      "storeId": "shopwave",
+      "code": "save10",
+      "expect": {
+        "status": "VALID",
+        "savings": 6
+      },
+      "why": "lower-case input should still work",
+      "actual": {
+        "id": "03130d74-6a4a-4290-9230-1719888db391",
+        "couponId": "verify-T04",
+        "storeId": "shopwave",
+        "code": "save10",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:02.892Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount SAVE10 applied: -$6.00",
+        "totalBefore": 60,
+        "totalAfter": 54,
+        "savings": 6,
+        "savingsPct": 10,
+        "durationMs": 667,
+        "finishedAt": "2026-12-06T08:46:03.559Z",
+        "screenshot": "/artifacts/screenshots/shopwave-save10-03130d74.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T05",
+      "storeId": "shopwave",
+      "code": "SUMMER20",
+      "expect": {
+        "status": "INVALID",
+        "reason": "EXPIRED"
+      },
+      "actual": {
+        "id": "2d30fc06-431c-4c6d-88b6-3332abbc6d1f",
+        "couponId": "verify-T05",
+        "storeId": "shopwave",
+        "code": "SUMMER20",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:03.559Z",
+        "status": "INVALID",
+        "reason": "EXPIRED",
+        "message": "This discount code has expired.",
+        "totalBefore": 60,
+        "totalAfter": 60,
+        "durationMs": 670,
+        "finishedAt": "2026-12-06T08:46:04.229Z",
+        "screenshot": "/artifacts/screenshots/shopwave-SUMMER20-2d30fc06.png"
       },
       "ok": true,
       "problems": []
@@ -43,24 +160,352 @@
       },
       "why": "needs $150 cart, ours is $60",
       "actual": {
-        "id": "04d8ffd5-c974-4252-bd47-0a9e6779e15d",
+        "id": "f4142420-1ded-47f3-a4f5-6e96243f425c",
         "couponId": "verify-T06",
         "storeId": "shopwave",
         "code": "BIGSPEND50",
         "attempt": 1,
-        "startedAt": "2026-12-06T08:35:36.611Z",
+        "startedAt": "2026-12-06T08:46:04.229Z",
         "status": "CONDITIONAL",
         "reason": "MIN_SPEND",
         "message": "Spend at least $150.00 to use this code (minimum order not met).",
         "totalBefore": 60,
         "totalAfter": 60,
-        "durationMs": 3558,
-        "finishedAt": "2026-12-06T08:35:40.169Z",
-        "screenshot": "/artifacts/screenshots/shopwave-BIGSPEND50-04d8ffd5.png"
+        "durationMs": 705,
+        "finishedAt": "2026-12-06T08:46:04.934Z",
+        "screenshot": "/artifacts/screenshots/shopwave-BIGSPEND50-f4142420.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T07",
+      "storeId": "shopwave",
+      "code": "NOPE123",
+      "expect": {
+        "status": "INVALID",
+        "reason": "NOT_VALID"
+      },
+      "actual": {
+        "id": "9fc45996-b3c5-483f-802f-9081d4b45936",
+        "couponId": "verify-T07",
+        "storeId": "shopwave",
+        "code": "NOPE123",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:04.934Z",
+        "status": "INVALID",
+        "reason": "NOT_VALID",
+        "message": "Enter a valid discount code",
+        "totalBefore": 60,
+        "totalAfter": 60,
+        "durationMs": 681,
+        "finishedAt": "2026-12-06T08:46:05.615Z",
+        "screenshot": "/artifacts/screenshots/shopwave-NOPE123-9fc45996.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T08",
+      "storeId": "cartnest",
+      "code": "NEST20",
+      "expect": {
+        "status": "VALID",
+        "savings": 299.8
+      },
+      "why": "20% of ₹1,499",
+      "actual": {
+        "id": "c1db32c4-4a88-42cd-8250-c3de1b31c2c7",
+        "couponId": "verify-T08",
+        "storeId": "cartnest",
+        "code": "NEST20",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:00.698Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount NEST20 applied: -₹299.80",
+        "totalBefore": 1499,
+        "totalAfter": 1199.2,
+        "savings": 299.8,
+        "savingsPct": 20,
+        "durationMs": 862,
+        "finishedAt": "2026-12-06T08:46:01.560Z",
+        "screenshot": "/artifacts/screenshots/cartnest-NEST20-c1db32c4.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T09",
+      "storeId": "cartnest",
+      "code": "FLAT200",
+      "expect": {
+        "status": "VALID",
+        "savings": 200
+      },
+      "actual": {
+        "id": "20285ba9-b07b-4637-939b-f2ddb2eb5479",
+        "couponId": "verify-T09",
+        "storeId": "cartnest",
+        "code": "FLAT200",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:01.560Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount FLAT200 applied: -₹200.00",
+        "totalBefore": 1499,
+        "totalAfter": 1299,
+        "savings": 200,
+        "savingsPct": 13.3,
+        "durationMs": 745,
+        "finishedAt": "2026-12-06T08:46:02.305Z",
+        "screenshot": "/artifacts/screenshots/cartnest-FLAT200-20285ba9.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T10",
+      "storeId": "cartnest",
+      "code": "FIRSTBUY",
+      "expect": {
+        "status": "CONDITIONAL",
+        "reason": "RESTRICTED"
+      },
+      "why": "new customers only",
+      "actual": {
+        "id": "3e6e348d-4aaf-40b7-87d7-272dfdaf9686",
+        "couponId": "verify-T10",
+        "storeId": "cartnest",
+        "code": "FIRSTBUY",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:02.305Z",
+        "status": "CONDITIONAL",
+        "reason": "RESTRICTED",
+        "message": "This coupon is only valid for new customers on their first order.",
+        "totalBefore": 1499,
+        "totalAfter": 1499,
+        "durationMs": 719,
+        "finishedAt": "2026-12-06T08:46:03.024Z",
+        "screenshot": "/artifacts/screenshots/cartnest-FIRSTBUY-3e6e348d.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T11",
+      "storeId": "cartnest",
+      "code": "DIWALI30",
+      "expect": {
+        "status": "INVALID",
+        "reason": "EXPIRED"
+      },
+      "actual": {
+        "id": "c5b189e3-fb93-4e84-83c5-fd301709f3dd",
+        "couponId": "verify-T11",
+        "storeId": "cartnest",
+        "code": "DIWALI30",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:03.024Z",
+        "status": "INVALID",
+        "reason": "EXPIRED",
+        "message": "This discount code has expired.",
+        "totalBefore": 1499,
+        "totalAfter": 1499,
+        "durationMs": 718,
+        "finishedAt": "2026-12-06T08:46:03.742Z",
+        "screenshot": "/artifacts/screenshots/cartnest-DIWALI30-c5b189e3.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T12",
+      "storeId": "trendify",
+      "code": "TREND25",
+      "expect": {
+        "status": "VALID",
+        "savings": 32.25
+      },
+      "why": "25% of 129,00 € (European number format)",
+      "actual": {
+        "id": "6ab57e64-eebc-4ccb-bd5b-66a5a115b2c0",
+        "couponId": "verify-T12",
+        "storeId": "trendify",
+        "code": "TREND25",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:00.698Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount TREND25 applied: -32,25 €",
+        "totalBefore": 129,
+        "totalAfter": 96.75,
+        "savings": 32.25,
+        "savingsPct": 25,
+        "durationMs": 3299,
+        "finishedAt": "2026-12-06T08:46:03.997Z",
+        "screenshot": "/artifacts/screenshots/trendify-TREND25-6ab57e64.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T13",
+      "storeId": "trendify",
+      "code": "STYLE10",
+      "expect": {
+        "status": "VALID",
+        "savings": 12.9
+      },
+      "actual": {
+        "id": "fb1819c8-9de8-4576-adff-78ad322b5f98",
+        "couponId": "verify-T13",
+        "storeId": "trendify",
+        "code": "STYLE10",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:03.997Z",
+        "status": "VALID",
+        "reason": "APPLIED",
+        "message": "Discount STYLE10 applied: -12,90 €",
+        "totalBefore": 129,
+        "totalAfter": 116.1,
+        "savings": 12.9,
+        "savingsPct": 10,
+        "durationMs": 3162,
+        "finishedAt": "2026-12-06T08:46:07.159Z",
+        "screenshot": "/artifacts/screenshots/trendify-STYLE10-fb1819c8.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T14",
+      "storeId": "trendify",
+      "code": "VIP40",
+      "expect": {
+        "status": "CONDITIONAL",
+        "reason": "RESTRICTED"
+      },
+      "actual": {
+        "id": "cbc9b24f-4d59-41df-b1c6-01937bf55266",
+        "couponId": "verify-T14",
+        "storeId": "trendify",
+        "code": "VIP40",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:07.159Z",
+        "status": "CONDITIONAL",
+        "reason": "RESTRICTED",
+        "message": "This code is only valid for VIP members.",
+        "totalBefore": 129,
+        "totalAfter": 129,
+        "durationMs": 3189,
+        "finishedAt": "2026-12-06T08:46:10.348Z",
+        "screenshot": "/artifacts/screenshots/trendify-VIP40-cbc9b24f.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T15",
+      "storeId": "trendify",
+      "code": "XYZ999",
+      "expect": {
+        "status": "INVALID",
+        "reason": "NOT_VALID"
+      },
+      "actual": {
+        "id": "197d3432-a9c6-44d1-9004-ee0f7261fa96",
+        "couponId": "verify-T15",
+        "storeId": "trendify",
+        "code": "XYZ999",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:10.348Z",
+        "status": "INVALID",
+        "reason": "NOT_VALID",
+        "message": "Sorry, this promo code isn't valid.",
+        "totalBefore": 129,
+        "totalAfter": 129,
+        "durationMs": 3198,
+        "finishedAt": "2026-12-06T08:46:13.546Z",
+        "screenshot": "/artifacts/screenshots/trendify-XYZ999-197d3432.png"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T16",
+      "storeId": "guardmart",
+      "code": "GUARD10",
+      "expect": {
+        "status": "BLOCKED"
+      },
+      "why": "bot wall must be detected, not bypassed",
+      "actual": {
+        "id": "b4aec8dd-1799-4e74-9eb3-2fad3f4c84a3",
+        "couponId": "verify-T16",
+        "storeId": "guardmart",
+        "code": "GUARD10",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:00.698Z",
+        "status": "BLOCKED",
+        "errorType": "BOT_WALL",
+        "errorDetail": "HTTP 403",
+        "durationMs": 225,
+        "finishedAt": "2026-12-06T08:46:00.923Z",
+        "screenshot": "/artifacts/screenshots/guardmart-GUARD10-b4aec8dd.png",
+        "trace": "/artifacts/traces/guardmart-GUARD10-b4aec8dd.zip"
+      },
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T17",
+      "storeId": "pixelpeak",
+      "code": "PEAK15",
+      "expect": {
+        "status": "ERROR"
+      },
+      "why": "site redesign broke the selector: must fail loudly",
+      "actual": {
+        "id": "3eee93cf-33d4-456d-afa7-a84f35329fb7",
+        "couponId": "verify-T17",
+        "storeId": "pixelpeak",
+        "code": "PEAK15",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:46:00.698Z",
+        "status": "ERROR",
+        "errorType": "SELECTOR_TIMEOUT",
+        "errorDetail": "locator.click: Timeout 8000ms exceeded.",
+        "durationMs": 8821,
+        "finishedAt": "2026-12-06T08:46:09.519Z",
+        "screenshot": "/artifacts/screenshots/pixelpeak-PEAK15-3eee93cf.png",
+        "trace": "/artifacts/traces/pixelpeak-PEAK15-3eee93cf.zip"
       },
       "ok": true,
       "problems": []
     }
   ],
-  "ranking": []
+  "ranking": [
+    {
+      "store": "shopwave",
+      "expectedTop": "WELCOME15",
+      "actualTop": "WELCOME15",
+      "order": "WELCOME15 > SAVE10 > SAVE10 > FLAT5 > BIGSPEND50 > SUMMER20 > NOPE123",
+      "result": "PASS"
+    },
+    {
+      "store": "cartnest",
+      "expectedTop": "NEST20",
+      "actualTop": "NEST20",
+      "order": "NEST20 > FLAT200 > FIRSTBUY > DIWALI30",
+      "result": "PASS"
+    },
+    {
+      "store": "trendify",
+      "expectedTop": "TREND25",
+      "actualTop": "TREND25",
+      "order": "TREND25 > STYLE10 > VIP40 > XYZ999",
+      "result": "PASS"
+    }
+  ]
 }

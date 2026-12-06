@@ -24,7 +24,7 @@ export function parsePrice(text: string | null | undefined): number | null {
 const CONDITIONAL_RE =
   /minimum|min\.? (spend|order)|spend at least|at least|only valid for|new customers?|first order|members?|not eligible|eligible items|exclud/i;
 const EXPIRED_RE = /expired|no longer (valid|active)|has ended/i;
-export const BOT_WALL_RE = /verify you are human|captcha|checking your browser|access denied|unusual traffic/i;
+export const BOT_WALL_RE = /verify you are human|captcha|checking your browser|access denied|unusual traffic|just a moment|connection needs to be verified/i;
 
 export interface Classification {
   status: Extract<RunStatus, 'VALID' | 'INVALID' | 'CONDITIONAL'>;

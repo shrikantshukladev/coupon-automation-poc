@@ -63,6 +63,16 @@ export async function runCouponTest(store: StoreConfig, coupon: CouponSeed, atte
   const page = await context.newPage();
   page.setDefaultTimeout(STEP_TIMEOUT);
 
+  // Close newsletter/cookie popups whenever they cover what the bot needs to click.
+  for (const popupSel of store.dismissPopups ?? []) {
+    const popup = page.locator(popupSel);
+    await page.addLocatorHandler(popup, async () => {
+      const close = popup.locator('button[aria-label*="close" i], button:has-text("No thanks"), button:has-text("×")').first();
+      if (await close.count()) await close.click().catch(() => page.keyboard.press('Escape'));
+      else await page.keyboard.press('Escape');
+    });
+  }
+
   const base: Omit<TestRun, 'status' | 'durationMs' | 'finishedAt'> = {
     id, couponId: coupon.id, storeId: store.id, code: coupon.code, attempt, startedAt: started.toISOString(),
   };
@@ -79,6 +89,14 @@ export async function runCouponTest(store: StoreConfig, coupon: CouponSeed, atte
     if (!new URL(page.url()).pathname.startsWith(sel.cartPath)) {
       const cartResp = await page.goto(store.baseUrl + sel.cartPath, { waitUntil: 'domcontentloaded' });
       await assertNotBlocked(page, cartResp?.status());
+    }
+
+    if (sel.goToCheckout) {
+      await narrate(page, 'Going to checkout (discount field is there)…');
+      await page.locator(sel.goToCheckout).first().click();
+      await page.waitForURL(/checkout/, { timeout: STEP_TIMEOUT * 2 });
+      await page.waitForLoadState('domcontentloaded');
+      await assertNotBlocked(page, undefined);
     }
 
     const totalBefore = parsePrice(await page.locator(sel.total).first().innerText());

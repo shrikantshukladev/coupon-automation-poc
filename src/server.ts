@@ -9,6 +9,8 @@ import { opsStats } from './engine/stats.ts';
 const PORT = Number(process.env.PORT ?? 3000);
 const RETEST_MINUTES = Number(process.env.RETEST_MINUTES ?? 5);
 const AUTO_RUN = process.env.AUTO_RUN !== '0';
+/** Mock stores only: real merchants are tested by hand (button / API), never automatically. */
+const autoIds = () => coupons().filter((c) => !getStore(c.storeId)?.manualOnly).map((c) => c.id);
 
 const app = express();
 app.use(express.json());
@@ -57,11 +59,11 @@ const server = app.listen(PORT, () => {
   console.log(`\nDashboard:   http://localhost:${PORT}`);
   console.log(`Ops stats:   http://localhost:${PORT}/ops.html`);
   console.log('Mock stores: http://localhost:4101 … 4105\n');
-  if (AUTO_RUN) enqueue(coupons().map((c) => c.id));
+  if (AUTO_RUN) enqueue(autoIds());
 });
 
 const interval = RETEST_MINUTES > 0
-  ? setInterval(() => enqueue(coupons().map((c) => c.id)), RETEST_MINUTES * 60_000)
+  ? setInterval(() => enqueue(autoIds()), RETEST_MINUTES * 60_000)
   : null;
 
 async function shutdown() {

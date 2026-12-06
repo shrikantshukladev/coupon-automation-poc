@@ -116,6 +116,35 @@ export const STORES: StoreConfig[] = [
     enabled: true,
     note: 'Stale selector config: shows the ERROR / selector-drift path',
   },
+  {
+    // ---- REAL MERCHANT ----
+    id: 'engwe',
+    name: 'ENGWE (real store)',
+    domain: 'engwe.com',
+    baseUrl: 'https://engwe.com',
+    platform: 'shopify',
+    category: 'E-bikes',
+    currency: 'EUR',
+    productPath: '/products/engwe-p20', // cheapest in-stock e-bike (€999) at time of setup
+    selectors: {
+      addToCart: 'button[name=add]',
+      cartPath: '/cart',
+      goToCheckout: 'button[name=checkout]',
+      // Standard Shopify checkout selectors: NOT yet verified on engwe.com,
+      // because the bot check on /cart stopped the first test run (HTTP 429).
+      couponInput: 'input[name=reductions]',
+      applyButton: "button[type=submit]:has-text('Apply')",
+      total: '[data-checkout-payment-due-target], [role=table] [role=row]:has-text("Total") strong',
+      successMsg: '[data-discount-success], [aria-label*="Discount" i] [role=listitem]',
+      errorMsg: '#error-for-reductions, [id^=error-for-reductions]',
+    },
+    minDelayMs: 60_000, // at most one test per minute on a real site
+    enabled: true,
+    manualOnly: true,
+    // Klaviyo newsletter/sale popups (they change by campaign, so match the Klaviyo class, not the label)
+    dismissPopups: ['[role=dialog][aria-modal=true][class*="kl-private"]'],
+    note: 'Real Shopify store. Bot check (HTTP 429 "verify your connection") on /cart: tested by hand only',
+  },
 ];
 
 let n = 0;
@@ -152,4 +181,7 @@ export const COUPONS: CouponSeed[] = [
 
   c('pixelpeak', 'PEAK15', '15% off accessories'),
   c('pixelpeak', 'PEAKFREE', 'Free gift code'),
+
+  // Real merchant: creator/affiliate code (also auto-applied by https://engwe.com/?ref=SLASH)
+  c('engwe', 'SHRIKANTSHUKLA', 'Creator code (affiliate link ?ref=SLASH)', 'partner'),
 ];
