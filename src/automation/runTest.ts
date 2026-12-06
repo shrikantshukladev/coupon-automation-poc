@@ -42,6 +42,8 @@ async function narrate(page: Page, text: string, tone: 'info' | 'good' | 'bad' =
   }, [text, bg] as const).catch(() => undefined);
 }
 export async function closeBrowser() {
+  const { closeStoreSessions } = await import('./realStore.ts');
+  await closeStoreSessions();
   if (browserPromise) (await browserPromise).close();
   browserPromise = null;
 }
@@ -114,6 +116,7 @@ export async function runCouponTest(
 ): Promise<TestRun> {
   const id = randomUUID();
   const started = new Date();
+  if (!store.selectors) throw new Error(`Store ${store.id} has no UI selectors`);
   const sel = store.selectors;
   const browser = await getBrowser();
   // Fresh, isolated context per test: no cookies/cart leak between codes.

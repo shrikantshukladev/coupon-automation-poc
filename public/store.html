@@ -57,7 +57,10 @@
         <tr class="${c.rankGroup >= 3 ? 'dim' : ''}">
           <td class="muted">${c.rank}</td>
           <td><button class="code" data-copy="${esc(c.code)}" title="Copy">${esc(c.code)}</button></td>
-          <td>${esc(c.description)}<div class="muted small">${c.lastStatus && c.lastStatus !== 'VALID' ? esc(c.lastMessage ?? '') : `source: ${esc(c.source)}`}</div></td>
+          <td>${esc(c.description)}
+            <div class="muted small">${c.lastStatus && c.lastStatus !== 'VALID' ? esc(c.lastMessage ?? '') : `source: ${esc(c.source)}`}</div>
+            ${c.lastStrategy && c.lastStrategy !== 'ui' ? `<div class="muted small">tested by: ${esc(c.lastStrategy)}${c.lastFallbackFrom ? ` (fallback after ${esc(c.lastFallbackFrom.split(' (')[0])})` : ''}${c.lastEvidence?.product ? ` · product: ${esc(c.lastEvidence.product)}` : ''}${c.lastEvidence?.referralCookie ? ` · referral cookie: ${esc(c.lastEvidence.referralCookie)}` : ''}</div>` : ''}
+            ${c.affiliateUrl ? `<div class="small"><a href="${esc(c.affiliateUrl)}" target="_blank" rel="noopener">affiliate link ↗</a>${c.sourceLink ? ` · <a href="${esc(c.sourceLink)}" target="_blank" rel="noopener">on slashcouponcode ↗</a>` : ''}</div>` : ''}</td>
           <td>${statusBadge(c.lastStatus)}</td>
           <td class="num">${c.lastSavings !== undefined ? `${money(c.lastSavings, store.currency)}<div class="muted small">${c.lastSavingsPct}% off</div>` : '–'}</td>
           <td class="num">${c.tests ? `${c.validCount}/${c.tests}` : '–'}</td>

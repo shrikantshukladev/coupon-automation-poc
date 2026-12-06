@@ -14,13 +14,16 @@ export interface CouponScore {
   lastMessage?: string;
   lastTestedAt?: string;
   lastScreenshot?: string;
+  lastStrategy?: string;
+  lastFallbackFrom?: string;
+  lastEvidence?: Record<string, string | number | boolean>;
   lastValidAt?: string;
   lastSavings?: number;
   lastSavingsPct?: number;
   rankGroup: number;    // 0 working · 1 conditional · 2 untested · 3 unverifiable · 4 not working
 }
 
-const CONCLUSIVE: RunStatus[] = ['VALID', 'INVALID', 'CONDITIONAL'];
+const CONCLUSIVE: RunStatus[] = ['VALID', 'INVALID', 'CONDITIONAL']; // UNVERIFIED says nothing about the code
 
 /**
  * Score one coupon from its run history (newest last).
@@ -53,6 +56,7 @@ export function scoreCoupon(runs: TestRun[], now = Date.now()): CouponScore {
     !last ? 2
     : status === 'VALID' ? 0
     : status === 'CONDITIONAL' ? 1
+    : status === 'UNVERIFIED' ? 2
     : status === 'BLOCKED' || status === 'ERROR' ? 3
     : 4;
 
@@ -67,6 +71,9 @@ export function scoreCoupon(runs: TestRun[], now = Date.now()): CouponScore {
     lastMessage: last?.message ?? last?.errorDetail,
     lastTestedAt: last?.finishedAt,
     lastScreenshot: last?.screenshot,
+    lastStrategy: last?.strategy,
+    lastFallbackFrom: last?.fallbackFrom,
+    lastEvidence: last?.evidence,
     lastValidAt: lastValid?.finishedAt,
     lastSavings: lastValid?.savings,
     lastSavingsPct: lastValid?.savingsPct,

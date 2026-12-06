@@ -73,8 +73,8 @@
     $('#hdr').innerHTML = header('ops');
 
     const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-    const STATUSES = ['VALID', 'CONDITIONAL', 'INVALID', 'BLOCKED', 'ERROR'];
-    const COLORS = { VALID: css('--good'), CONDITIONAL: css('--warning'), INVALID: css('--serious'), BLOCKED: css('--neutral'), ERROR: css('--critical') };
+    const STATUSES = ['VALID', 'CONDITIONAL', 'INVALID', 'UNVERIFIED', 'BLOCKED', 'ERROR'];
+    const COLORS = { VALID: css('--good'), CONDITIONAL: css('--warning'), INVALID: css('--serious'), UNVERIFIED: css('--accent'), BLOCKED: css('--neutral'), ERROR: css('--critical') };
     $('#legend').innerHTML = STATUSES.map((s) => `<span><i style="background:${COLORS[s]}"></i>${s}</span>`).join('');
 
     Chart.defaults.color = css('--text-secondary');
@@ -106,8 +106,8 @@
     const cReasons = hbar($('#cReasons'), 'Runs');
     const cErrors = hbar($('#cErrors'), 'Runs');
 
-    const REASON_LABELS = { EXPIRED: 'Expired', NOT_VALID: 'Code not recognised', MIN_SPEND: 'Minimum spend not met', RESTRICTED: 'Restricted (members / new users)' };
-    const ERROR_LABELS = { SELECTOR_TIMEOUT: 'Selector not found (site changed)', BOT_WALL: 'Bot wall / CAPTCHA', NAVIGATION: 'Navigation failed', PRICE_PARSE: 'Could not read price', HTTP_ERROR: 'HTTP error', UNKNOWN: 'Unknown' };
+    const REASON_LABELS = { EXPIRED: 'Expired', NOT_VALID: 'Code not recognised', NOT_APPLICABLE: 'Not applicable (Shopify)', MIN_SPEND: 'Minimum spend not met', RESTRICTED: 'Restricted (members / new users)' };
+    const ERROR_LABELS = { SELECTOR_TIMEOUT: 'Selector not found (site changed)', BOT_WALL: 'Bot wall / CAPTCHA', NAVIGATION: 'Navigation failed', PRICE_PARSE: 'Could not read price', HTTP_ERROR: 'HTTP error', RATE_LIMITED: 'Rate limited (retry later)', LINK_BROKEN: 'Affiliate link broken', NOT_A_CODE: 'Listing is not a code', NO_PRODUCT: 'No product to test with', API_UNSUPPORTED: 'Cart API unsupported', NO_FEEDBACK: 'No response from site', UNKNOWN: 'Unknown' };
 
     async function render() {
       const s = await api('/api/stats');
@@ -137,7 +137,7 @@
       cErrors.data.datasets[0].data = errs.map(([, n]) => n);
       cErrors.update();
 
-      $('#health').innerHTML = s.perStore.map((m) => `
+      $('#health').innerHTML = s.perStore.filter((m) => m.runs > 0).map((m) => `
         <tr>
           <td><a href="/store.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a><div class="muted small">${esc(m.platform)}</div></td>
           <td><span class="badge h-${m.health}">${m.health}</span></td>

@@ -23,7 +23,7 @@ export const pct = (x, d = 0) => (x === null || x === undefined ? '–' : `${(x 
 export const ms = (x) => (x === null || x === undefined ? '–' : x >= 1000 ? `${(x / 1000).toFixed(1)}s` : `${x}ms`);
 
 const LABELS = {
-  VALID: 'Working', CONDITIONAL: 'Conditions apply', INVALID: 'Not working',
+  VALID: 'Working', CONDITIONAL: 'Conditions apply', INVALID: 'Not working', UNVERIFIED: 'Link OK · code unverified',
   BLOCKED: 'Blocked', ERROR: 'Test error', UNTESTED: 'Not tested yet',
 };
 export const statusBadge = (st) => `<span class="badge st-${st ?? 'UNTESTED'}">${LABELS[st ?? 'UNTESTED']}</span>`;

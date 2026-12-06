@@ -5,7 +5,7 @@
  * - retries ERROR runs, never retries BLOCKED
  * - de-duplicates coupons already queued or running
  */
-import { runCouponTest } from '../automation/runTest.ts';
+import { runAnyTest } from '../automation/runner.ts';
 import type { TestRun } from '../types.ts';
 import { getCoupon, getStore, recordRun } from './state.ts';
 
@@ -76,10 +76,12 @@ async function execute(job: Job) {
   active.set(job.couponId, job);
   busyStores.add(store.id);
   try {
-    const run = await runCouponTest(store, coupon, job.attempt);
+    const run = await runAnyTest(store, coupon, job.attempt);
     recordRun(run);
     listeners.forEach((fn) => fn(run));
-    if (run.status === 'ERROR' && job.attempt < MAX_ATTEMPTS) {
+    // Rate limits are not retried in the same run: hammering a store that said "slow down" is never OK.
+    const transient = ['SELECTOR_TIMEOUT', 'NAVIGATION', 'UNKNOWN'].includes(run.errorType ?? '');
+    if (run.status === 'ERROR' && transient && job.attempt < MAX_ATTEMPTS) {
       pending.push({ ...job, attempt: job.attempt + 1 });
     } else {
       completed++;

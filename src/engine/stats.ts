@@ -2,7 +2,7 @@ import type { RunStatus } from '../types.ts';
 import { queueState } from './queue.ts';
 import { runs, stores } from './state.ts';
 
-const STATUSES: RunStatus[] = ['VALID', 'INVALID', 'CONDITIONAL', 'BLOCKED', 'ERROR'];
+const STATUSES: RunStatus[] = ['VALID', 'INVALID', 'CONDITIONAL', 'UNVERIFIED', 'BLOCKED', 'ERROR'];
 
 const pct = (arr: number[], p: number) => {
   if (!arr.length) return 0;

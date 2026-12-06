@@ -3,3 +3,6 @@ artifacts/screenshots/*
 artifacts/traces/*
 !artifacts/**/.gitkeep
 .DS_Store
+artifacts/real-runs.json
+artifacts/real-report.json
+artifacts/verify-report.json

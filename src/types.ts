@@ -1,4 +1,7 @@
-export type RunStatus = 'VALID' | 'INVALID' | 'CONDITIONAL' | 'BLOCKED' | 'ERROR';
+/** UNVERIFIED = the link works but the code itself could not be tested (login/app/no public cart). */
+export type RunStatus = 'VALID' | 'INVALID' | 'CONDITIONAL' | 'UNVERIFIED' | 'BLOCKED' | 'ERROR';
+
+export type Strategy = 'ui' | 'shopify-api' | 'woo-api' | 'link-check';
 
 export type ErrorType =
   | 'SELECTOR_TIMEOUT'
@@ -7,6 +10,11 @@ export type ErrorType =
   | 'BOT_WALL'
   | 'HTTP_ERROR'
   | 'NO_FEEDBACK'
+  | 'API_UNSUPPORTED'
+  | 'NO_PRODUCT'
+  | 'LINK_BROKEN'
+  | 'NOT_A_CODE'
+  | 'RATE_LIMITED'
   | 'UNKNOWN';
 
 /** Selectors the generic, config-driven adapter needs to run a coupon test. */
@@ -34,9 +42,15 @@ export interface StoreConfig {
   baseUrl: string;
   platform: 'shopify' | 'woocommerce' | 'custom';
   category: string;
-  currency: 'USD' | 'INR' | 'EUR';
+  currency: string; // ISO code, e.g. USD, INR, EUR
   productPath: string;
-  selectors: StoreSelectors;
+  /** UI selectors: only needed for the 'ui' strategy (mock stores, hand-configured stores). */
+  selectors?: StoreSelectors;
+  /** How codes for this store are tested (default 'ui'). */
+  strategy?: Strategy;
+  affiliateUrl?: string;
+  /** Where the store came from, e.g. 'slashcouponcode.com'. */
+  source?: string;
   /** Minimum gap between two tests on the same merchant (politeness). */
   minDelayMs: number;
   enabled: boolean;
@@ -52,7 +66,10 @@ export interface CouponSeed {
   storeId: string;
   code: string;
   description: string;
-  source: 'manual' | 'csv' | 'partner';
+  source: 'manual' | 'csv' | 'partner' | 'slashcouponcode';
+  affiliateUrl?: string;
+  sourceLink?: string;
+  uses?: number;
 }
 
 export interface TestRun {
@@ -72,6 +89,11 @@ export interface TestRun {
   savingsPct?: number;
   durationMs: number;
   attempt: number;
+  /** Strategy that produced this result, and the one that failed before it (fallback chain). */
+  strategy?: Strategy;
+  fallbackFrom?: string;
+  /** Extra facts gathered (landing URL, referral cookie, product used…). */
+  evidence?: Record<string, string | number | boolean>;
   /** A human completed a verification step (bot check) during this run. */
   assisted?: boolean;
   screenshot?: string;

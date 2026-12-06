@@ -1,0 +1,4649 @@
+{
+ "source": "slashcouponcode.com",
+ "importedAt": "2026-12-06T09:04:53.803Z",
+ "stores": [
+  {
+   "sourceId": 194,
+   "name": "Atlas",
+   "popular": true,
+   "storeUrl": "https://atlasvpn.com/",
+   "affiliateUrl": "https://atlasvpn.sjv.io/oeA2kb",
+   "uses": 69,
+   "codes": [
+    {
+     "sourceId": 1364,
+     "code": "MMABLACK",
+     "title": "Flat 85% OFF + Extra 6 Month’s",
+     "affiliateUrl": "https://atlasvpn.sjv.io/c/2569245/1476953/12618",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-85-off-on-atlas-vpn/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1355,
+     "code": "PIERREELIOTTLALL",
+     "title": "Atlas VPN For 1 Month",
+     "affiliateUrl": "https://atlasvpn.sjv.io/c/2569245/1574093/12618",
+     "sourceLink": "https://slashcouponcode.com/coupons/atlas-vpn-for-1-month/",
+     "uses": 19,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1354,
+     "code": "BRAVOKUPONY",
+     "title": "81% OFF for USD 2.05mo",
+     "affiliateUrl": "https://atlasvpn.sjv.io/c/2569245/1457738/12618",
+     "sourceLink": "https://slashcouponcode.com/coupons/81-off-with-30-days-money-back/",
+     "uses": 20,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1353,
+     "code": "SOKRABATT",
+     "title": "Get 81% OFF",
+     "affiliateUrl": "https://atlasvpn.sjv.io/c/2569245/1462790/12618",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-81-off/",
+     "uses": 18,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://atlasvpn.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.300Z"
+   }
+  },
+  {
+   "sourceId": 85,
+   "name": "Oliveboard",
+   "popular": true,
+   "storeUrl": "https://www.oliveboard.in/",
+   "affiliateUrl": "https://www.oliveboard.in/",
+   "uses": 39,
+   "codes": [
+    {
+     "sourceId": 368,
+     "code": "referral10",
+     "title": "60% OFF : SEBI Grade A 2023",
+     "affiliateUrl": "https://www.oliveboard.in/",
+     "sourceLink": "https://slashcouponcode.com/coupons/oliveboard-discount-offers/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 367,
+     "code": "slash10",
+     "title": "Special Discount Launched",
+     "affiliateUrl": "https://www.oliveboard.in/",
+     "sourceLink": "https://slashcouponcode.com/coupons/oliveboard-discount-coupons/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 366,
+     "code": "webb10",
+     "title": "Get 50% OFF : Test series With Oliveboard",
+     "affiliateUrl": "https://www.oliveboard.in/",
+     "sourceLink": "https://slashcouponcode.com/coupons/oliveboard-offers/",
+     "uses": 14,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.oliveboard.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.306Z"
+   }
+  },
+  {
+   "sourceId": 167,
+   "name": "Proud90",
+   "popular": true,
+   "storeUrl": "https://proud90.com/",
+   "affiliateUrl": "https://proud90.com/?rfsn=7072603.35b2aaf&utm_source=refersion&utm_medium=affiliate&utm_campaign=7072603.35b2aaf",
+   "uses": 21,
+   "codes": [
+    {
+     "sourceId": 1181,
+     "code": "SLASH",
+     "title": "Flat 15% OFF on Comfortable POLO-Limited Stock!",
+     "affiliateUrl": "https://proud90.com/?rfsn=7072603.35b2aaf&utm_source=refersion&utm_medium=affiliate&utm_campaign=7072603.35b2aaf",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-on-comfortable-polo-limited-stock/",
+     "uses": 21,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "link-check",
+    "origin": "https://proud90.com",
+    "httpStatus": 404,
+    "botWall": false,
+    "note": "products.json not available (404)",
+    "checkedAt": "2026-12-06T09:04:32.307Z"
+   }
+  },
+  {
+   "sourceId": 40,
+   "name": "MyBillBook",
+   "popular": true,
+   "storeUrl": "https://mybillbook.in/",
+   "affiliateUrl": "https://mybillbook.page.link/7NBj",
+   "uses": 20,
+   "codes": [
+    {
+     "sourceId": 111,
+     "code": "hpo5nb",
+     "title": "MyBillBook Coupon Code",
+     "affiliateUrl": "https://mybillbook.page.link/7NBj",
+     "sourceLink": "https://slashcouponcode.com/coupons/mybillbook-coupon-code/",
+     "uses": 20,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://mybillbook.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.307Z"
+   }
+  },
+  {
+   "sourceId": 77,
+   "name": "Testbook",
+   "popular": true,
+   "storeUrl": "https://testbook.com/",
+   "affiliateUrl": "https://l.facebook.com/l.php?u=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.testbook.tbapp%26referrer%3Dtestbook_id%253DCA70VW%26fbclid%3DIwAR1YBz1cSKU-NXlBQ2OmrtyA-xwaPXOp7QSykQkTSHV6LICBGDbErA-mCug&h=AT3fp7gJKr9By--3NWn9i5Y_1fal-pZoavk_ZvH_8A9k5WxpPG8BblC0Jo7XXPx6ohF05t-Yp_hPHKITL_q4Ko_jur8xPQga65V4EEARJyI0voCHtOrLOc6m74Q7-XPy-hVpFWkO0sQKU6IAbDpV2g",
+   "uses": 15,
+   "codes": [
+    {
+     "sourceId": 718,
+     "code": "CA70VW",
+     "title": "Upto 92% Off Testbook Coupon Code",
+     "affiliateUrl": "https://play.google.com/store/apps/details?id=com.testbook.tbapp&referrer=testbook_id%3DCA70VW",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-92-off-testbook-coupon-code/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://testbook.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.308Z"
+   }
+  },
+  {
+   "sourceId": 93,
+   "name": "Angel one",
+   "popular": true,
+   "storeUrl": "https://www.angelone.in/",
+   "affiliateUrl": "https://a.aonelink.in/ANGOne/EDaI8qN",
+   "uses": 14,
+   "codes": [
+    {
+     "sourceId": 3252,
+     "code": "KSRZ",
+     "title": "Angel one Referral Code – KSRZ",
+     "affiliateUrl": "https://a.aonelink.in/ANGOne/EDaI8qN",
+     "sourceLink": "https://slashcouponcode.com/coupons/angelone-referral-code-stssk/",
+     "uses": 14,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.angelone.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.308Z"
+   }
+  },
+  {
+   "sourceId": 52,
+   "name": "Prepladder",
+   "popular": true,
+   "storeUrl": "https://www.prepladder.com/",
+   "affiliateUrl": "https://www.prepladder.com/",
+   "uses": 12,
+   "codes": [
+    {
+     "sourceId": 515,
+     "code": "MEDIBOL",
+     "title": "Extension Coupon -MEDIBOL",
+     "affiliateUrl": "https://www.prepladder.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/prepladder-extension-coupon/",
+     "uses": 12,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.prepladder.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.498Z"
+   }
+  },
+  {
+   "sourceId": 48,
+   "name": "Jockey",
+   "popular": true,
+   "storeUrl": "https://www.jockey.in/",
+   "affiliateUrl": "https://ad.admitad.com/g/tzj7koxn9zfd0750bccce01e0df27d/",
+   "uses": 11,
+   "codes": [
+    {
+     "sourceId": 3118,
+     "code": "No coupon required",
+     "title": "Get Free Shipping on Over 599Rs.",
+     "affiliateUrl": "https://ad.admitad.com/g/tzj7koxn9zfd0750bccce01e0df27d/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-free-shipping-on-over-599rs/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.jockey.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:32.514Z"
+   }
+  },
+  {
+   "sourceId": 43,
+   "name": "Vyapar",
+   "popular": true,
+   "storeUrl": "https://vyaparapp.in",
+   "affiliateUrl": "https://vyaparapp.in/?referrer_code=2PW056",
+   "uses": 10,
+   "codes": [
+    {
+     "sourceId": 108,
+     "code": "2PW056",
+     "title": "Vyapar Referral Code",
+     "affiliateUrl": "https://vyaparapp.in/?referrer_code=2PW056",
+     "sourceLink": "https://slashcouponcode.com/coupons/vyapar-referral-code/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "woocommerce",
+    "strategy": "link-check",
+    "origin": "https://vyaparapp.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "Store API not available (404)",
+    "checkedAt": "2026-12-06T09:04:32.537Z"
+   }
+  },
+  {
+   "sourceId": 383,
+   "name": "Stake",
+   "popular": false,
+   "storeUrl": "https://stake.com/",
+   "affiliateUrl": "https://stake.com/?c=STAKESLASH",
+   "uses": 4224,
+   "codes": [
+    {
+     "sourceId": 3314,
+     "code": "evAIyGXZ",
+     "title": "200% Deposit Bonus",
+     "affiliateUrl": "stake.com/?c=evAIyGXZ",
+     "sourceLink": "https://slashcouponcode.com/coupons/200-deposit-bonus/",
+     "uses": 2028,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3313,
+     "code": "STAKESLASH",
+     "title": "Get Up to $3000 Sign Up Bonus",
+     "affiliateUrl": "stake.com/?c=STAKESLASH",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-up-to-3000-sign-up-bonus/",
+     "uses": 2196,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "unreachable",
+    "strategy": "link-check",
+    "origin": "https://stake.com/",
+    "botWall": false,
+    "note": "fetch failed",
+    "checkedAt": "2026-12-06T09:04:32.571Z"
+   }
+  },
+  {
+   "sourceId": 355,
+   "name": "Ladyyard",
+   "popular": false,
+   "storeUrl": "https://www.ladyyard.com/",
+   "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1133897&u=2776468&m=77365",
+   "uses": 1915,
+   "codes": [
+    {
+     "sourceId": 3176,
+     "code": "No Coupon Required",
+     "title": "Bathroom Mirrors & Other Accessories Offer. Upto 40% OFF",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1133897&u=2776468&m=77365",
+     "sourceLink": "https://slashcouponcode.com/coupons/bathroom-mirrors-other-accessories-offer-upto-40-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3175,
+     "code": "GOODLUCK3",
+     "title": "Candle Holders: Save Upto 50% + Extra 3% With Coupon Code>>",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1133897&u=2776468&m=77365",
+     "sourceLink": "https://slashcouponcode.com/coupons/candle-holders-save-upto-50-extra-3-with-coupon-code/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3174,
+     "code": "GOODLUCK5",
+     "title": "Home Accessories – Get Upto 65% OFF + Extra 5% OFF With Promo>>",
+     "affiliateUrl": " https://www.shareasale.com/r.cfm?b=1133897&u=2776468&m=77365",
+     "sourceLink": "https://slashcouponcode.com/coupons/home-accessories-get-upto-65-off-extra-5-off-with-promo/",
+     "uses": 1895,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.ladyyard.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:32.716Z"
+   }
+  },
+  {
+   "sourceId": 1028,
+   "name": "Insta360",
+   "popular": false,
+   "storeUrl": "https://www.insta360.com/",
+   "affiliateUrl": "https://store.insta360.com/in/?utm_term=INRSGZ0NHPI",
+   "uses": 790,
+   "codes": [
+    {
+     "sourceId": 6894,
+     "code": "INRSGZ0NHPI",
+     "title": "Insta360 Coupon Code – Save 10% Off Sitewide",
+     "affiliateUrl": "https://store.insta360.com/in/?utm_term=INRSGZ0NHPI",
+     "sourceLink": "https://slashcouponcode.com/coupons/insta360-coupon-code-save-10-off-sitewide/",
+     "uses": 790,
+     "validTill": ""
+    }
+   ],
+   "deals": 10,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.insta360.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:32.791Z"
+   }
+  },
+  {
+   "sourceId": 1031,
+   "name": "trip com",
+   "popular": false,
+   "storeUrl": "https://www.trip.com/?locale=en-XX&curr=USD",
+   "affiliateUrl": "https://www.trip.com/?Allianceid=8616189&SID=318427761&trip_sub1=home%20page&trip_sub3=D18784614",
+   "uses": 567,
+   "codes": [
+    {
+     "sourceId": 6577,
+     "code": "Offer Activated",
+     "title": "App Hotel Trip.com Coupon Code – Extra 10% Off",
+     "affiliateUrl": "https://www.trip.com/carhire?Allianceid=8616189&SID=318427761&trip_sub1=&trip_sub3=D19105032",
+     "sourceLink": "https://slashcouponcode.com/coupons/app-hotel-coupon-code-extra-10-off/",
+     "uses": 187,
+     "validTill": ""
+    },
+    {
+     "sourceId": 6091,
+     "code": "Exclusive Deal Unlocked",
+     "title": "Flight Bookings – Get 35% Off with Trip.com Discount Code",
+     "affiliateUrl": "https://www.trip.com/flights?Allianceid=8616189&SID=318427761&trip_sub1=&trip_sub3=D19105032",
+     "sourceLink": "https://slashcouponcode.com/coupons/trip-com-discount-code-get-35-off-flight-bookings-worldwide/",
+     "uses": 380,
+     "validTill": ""
+    }
+   ],
+   "deals": 10,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.trip.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.945Z"
+   }
+  },
+  {
+   "sourceId": 1102,
+   "name": "AlexHost",
+   "popular": false,
+   "storeUrl": "https://alexhost.com/",
+   "affiliateUrl": "https://bill.alexhost.com/?affid=1848",
+   "uses": 523,
+   "codes": [
+    {
+     "sourceId": 6757,
+     "code": "SLASH",
+     "title": "Save 5% on AlexHost VPS & Dedicated Servers",
+     "affiliateUrl": "https://bill.alexhost.com/?affid=1848",
+     "sourceLink": "https://slashcouponcode.com/coupons/5-off-alexhost-vps-dedicated-servers-code-slash/",
+     "uses": 523,
+     "validTill": ""
+    }
+   ],
+   "deals": 7,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://alexhost.com",
+    "httpStatus": 403,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:32.948Z"
+   }
+  },
+  {
+   "sourceId": 1034,
+   "name": "ATK",
+   "popular": false,
+   "storeUrl": "https://www.atk.store/",
+   "affiliateUrl": "https://www.atk.store/?ref=slash",
+   "uses": 488,
+   "codes": [
+    {
+     "sourceId": 6237,
+     "code": "SHRIKANTSHUKLA",
+     "title": "ATK Promo Code – Extra Savings on Gaming Mice & Keyboards",
+     "affiliateUrl": "https://www.atk.store/collections/best-sellers?ref=slash",
+     "sourceLink": "https://slashcouponcode.com/coupons/atk-promo-code-extra-savings-on-gaming-mice-keyboards/",
+     "uses": 488,
+     "validTill": ""
+    }
+   ],
+   "deals": 8,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.atk.store",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:33.158Z"
+   }
+  },
+  {
+   "sourceId": 1109,
+   "name": "Noon",
+   "popular": false,
+   "storeUrl": "https://www.noon.com/",
+   "affiliateUrl": "https://s.noon.com/PyUqUcT37Uo",
+   "uses": 480,
+   "codes": [
+    {
+     "sourceId": 6891,
+     "code": "VNDVT",
+     "title": "Noon Deal: Back-to-School Toys from AED 11",
+     "affiliateUrl": "https://s.noon.com/Tmks_zL0O_U",
+     "sourceLink": "https://slashcouponcode.com/coupons/noon-deal-back-to-school-toys-from-aed-11/",
+     "uses": 48,
+     "validTill": ""
+    },
+    {
+     "sourceId": 6874,
+     "code": "SCC10",
+     "title": "Beauty & Fragrance – Get Up to 80% Off with Noon Promo Code",
+     "affiliateUrl": "https://s.noon.com/PyUqUcT37Uo",
+     "sourceLink": "https://slashcouponcode.com/coupons/beauty-fragrance-get-up-to-80-off-with-noon-promo-code/",
+     "uses": 72,
+     "validTill": ""
+    },
+    {
+     "sourceId": 6856,
+     "code": "SCC11",
+     "title": "Noon Coupons: Up to 80% Off + Extra 10% Cashback",
+     "affiliateUrl": "https://s.noon.com/Tmks_zL0O_U",
+     "sourceLink": "https://slashcouponcode.com/coupons/noon-coupons-up-to-80-off-extra-10-cashback/",
+     "uses": 178,
+     "validTill": ""
+    },
+    {
+     "sourceId": 6854,
+     "code": "SCC12",
+     "title": "Noon Coupon Code – Get Extra 15% OFF on Selected Products",
+     "affiliateUrl": "https://s.noon.com/Tmks_zL0O_U",
+     "sourceLink": "https://slashcouponcode.com/coupons/noon-coupon-code-get-extra-15-off-on-selected-products/",
+     "uses": 182,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.noon.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:33.185Z"
+   }
+  },
+  {
+   "sourceId": 996,
+   "name": "Klook",
+   "popular": false,
+   "storeUrl": "https://affiliate.klook.com/",
+   "affiliateUrl": "https://affiliate.klook.com/redirect?aid=109179&aff_adid=1199200&k_site=https%3A%2F%2Fwww.klook.com%2F",
+   "uses": 343,
+   "codes": [
+    {
+     "sourceId": 5032,
+     "code": "1000TW0202",
+     "title": "Klook Taiwan Attractions – 5% OFF on All Taiwan Products Up to TWD 1,000",
+     "affiliateUrl": "https://affiliate.klook.com/redirect?aid=109179&aff_adid=1208838&k_site=https%3A%2F%2Fwww.klook.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/klook-taiwan-attractions-5-off-on-all-taiwan-products-up-to-twd-1000-2/",
+     "uses": 88,
+     "validTill": ""
+    },
+    {
+     "sourceId": 5021,
+     "code": "SKYTREELNY",
+     "title": "Flat 5% OFF Ngong Ping 360 Cable Car – Multi Region Discount",
+     "affiliateUrl": "https://affiliate.klook.com/redirect?aid=109179&aff_adid=1208838&k_site=https%3A%2F%2Fwww.klook.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-5-off-ngong-ping-360-cable-car-multi-region-discount/",
+     "uses": 86,
+     "validTill": ""
+    },
+    {
+     "sourceId": 5017,
+     "code": "SKYLINER0202",
+     "title": "Taiwan – Upto 50% OFF Skyliner Tickets",
+     "affiliateUrl": "https://affiliate.klook.com/redirect?aid=109179&aff_adid=1208838&k_site=https%3A%2F%2Fwww.klook.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/taiwan-upto-50-off-skyliner-tickets/",
+     "uses": 78,
+     "validTill": ""
+    },
+    {
+     "sourceId": 5010,
+     "code": "KYUJR0202",
+     "title": "JR Pass Kyushu – Get 50% OFF When Booking 2 Passes on Klook",
+     "affiliateUrl": "https://affiliate.klook.com/redirect?aid=109179&aff_adid=1208838&k_site=https%3A%2F%2Fwww.klook.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/jr-pass-kyushu-get-50-off-when-booking-2-passes-on-klook/",
+     "uses": 91,
+     "validTill": ""
+    }
+   ],
+   "deals": 10,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://affiliate.klook.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:33.195Z"
+   }
+  },
+  {
+   "sourceId": 1097,
+   "name": "Yesim",
+   "popular": false,
+   "storeUrl": "https://yesim.app/",
+   "affiliateUrl": "https://yesim.app/?partner_id=5163",
+   "uses": 337,
+   "codes": [
+    {
+     "sourceId": 6691,
+     "code": "SLASH15",
+     "title": "Popular Destinations – Up To 50% Off With Yesim Promo Code",
+     "affiliateUrl": "https://yesim.app/?partner_id=5163",
+     "sourceLink": "https://slashcouponcode.com/coupons/popular-destinations-up-to-50-off-with-yesim-promo-code/",
+     "uses": 337,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://yesim.app",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:33.586Z"
+   }
+  },
+  {
+   "sourceId": 1100,
+   "name": "Cloudways",
+   "popular": false,
+   "storeUrl": "https://www.cloudways.com/",
+   "affiliateUrl": "https://www.cloudways.com/en/?id=2196418",
+   "uses": 266,
+   "codes": [
+    {
+     "sourceId": 6736,
+     "code": "SLASH30",
+     "title": "Get 30% OFF for 3 Months With Cloudways Coupon Code",
+     "affiliateUrl": "https://unified.cloudways.com/signup?id=2196418&coupon=SLASH40",
+     "sourceLink": "https://slashcouponcode.com/coupons/cloudways-coupon-code-40-off-all-hosting-plans/",
+     "uses": 94,
+     "validTill": ""
+    },
+    {
+     "sourceId": 6732,
+     "code": "SLASH40",
+     "title": "Save 40% OFF for 4 Months – Cloudways Promo Code",
+     "affiliateUrl": "https://unified.cloudways.com/signup?id=2196418&coupon=SLASH40",
+     "sourceLink": "https://slashcouponcode.com/coupons/cloudways-promo-code-save-40-off-for-4-months/",
+     "uses": 172,
+     "validTill": ""
+    }
+   ],
+   "deals": 7,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.cloudways.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:33.673Z"
+   }
+  },
+  {
+   "sourceId": 111,
+   "name": "A2hosting",
+   "popular": false,
+   "storeUrl": "https://www.a2hosting.com/",
+   "affiliateUrl": "https://webreventure.com/A2hosting",
+   "uses": 230,
+   "codes": [
+    {
+     "sourceId": 696,
+     "code": "Deal is Activated",
+     "title": "Get Upto 51% OFF",
+     "affiliateUrl": "https://webreventure.com/A2hosting",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-51-off/",
+     "uses": 40,
+     "validTill": ""
+    },
+    {
+     "sourceId": 695,
+     "code": "BFCM2022-35-430-36",
+     "title": "Get Upto 60% OFF",
+     "affiliateUrl": "https://webreventure.com/A2hosting",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-60-off-3/",
+     "uses": 37,
+     "validTill": ""
+    },
+    {
+     "sourceId": 694,
+     "code": "BFCM22-8-401-36",
+     "title": "Get Flat 50% OFF",
+     "affiliateUrl": "https://webreventure.com/A2hosting",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-50-off/",
+     "uses": 36,
+     "validTill": ""
+    },
+    {
+     "sourceId": 693,
+     "code": "BFCM2022-35-431-36",
+     "title": "Get Upto 66% OFF",
+     "affiliateUrl": "https://webreventure.com/A2hosting",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-66-off/",
+     "uses": 37,
+     "validTill": ""
+    },
+    {
+     "sourceId": 689,
+     "code": "BFCM22-18-387-36",
+     "title": "Best Offer – VPS Hosting",
+     "affiliateUrl": "https://webreventure.com/A2hosting",
+     "sourceLink": "https://slashcouponcode.com/coupons/best-offer-vps-hosting/",
+     "uses": 33,
+     "validTill": ""
+    },
+    {
+     "sourceId": 687,
+     "code": "BFCM22-7-380-36",
+     "title": "Best Offer on Web Hosting & Free SSL",
+     "affiliateUrl": "https://webreventure.com/A2hosting",
+     "sourceLink": "https://slashcouponcode.com/coupons/best-offer-on-web-hosting-free-ssl/",
+     "uses": 47,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "woocommerce",
+    "strategy": "link-check",
+    "origin": "https://hosting.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "Store API not available (404)",
+    "checkedAt": "2026-12-06T09:04:33.869Z"
+   }
+  },
+  {
+   "sourceId": 1116,
+   "name": "Saily",
+   "popular": false,
+   "storeUrl": "https://saily.com/",
+   "affiliateUrl": "https://go.saily.site/aff_c?offer_id=101&aff_id=15941",
+   "uses": 199,
+   "codes": [
+    {
+     "sourceId": 7048,
+     "code": "SLASH",
+     "title": "Saily discount code – Get 10% Off All Plans",
+     "affiliateUrl": "https://go.saily.site/aff_c?offer_id=101&aff_id=15941",
+     "sourceLink": "https://slashcouponcode.com/coupons/saily-discount-code-get-10-off-all-plans/",
+     "uses": 199,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://saily.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:33.885Z"
+   }
+  },
+  {
+   "sourceId": 1012,
+   "name": "Alpha Capital",
+   "popular": false,
+   "storeUrl": "https://alphacapitalgroup.uk/",
+   "affiliateUrl": "https://app.alphacapitalgroup.uk/signup/LBFMU",
+   "uses": 144,
+   "codes": [
+    {
+     "sourceId": 6590,
+     "code": "https://app.alphacapitalgroup.uk/signup/LBFMU",
+     "title": "Save 40% on Any Challenge with Alpha Capital Discount Code",
+     "affiliateUrl": "https://app.alphacapitalgroup.uk/signup/LBFMU",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-40-on-any-challenge-with-alpha-capital-discount-code/",
+     "uses": 44,
+     "validTill": ""
+    },
+    {
+     "sourceId": 5559,
+     "code": "FGMIQ",
+     "title": "Verified Alpha Capital Promo Code",
+     "affiliateUrl": "https://app.alphacapitalgroup.uk/signup/FGMIQ",
+     "sourceLink": "https://slashcouponcode.com/coupons/15-off-all-alpha-capital-account-sizes/",
+     "uses": 56,
+     "validTill": ""
+    },
+    {
+     "sourceId": 5555,
+     "code": "LBFMU",
+     "title": "Alpha Capital Coupon Code – 40% OFF Any Challenge",
+     "affiliateUrl": "https://app.alphacapitalgroup.uk/signup/LBFMU",
+     "sourceLink": "https://slashcouponcode.com/coupons/10k-alpha-capital-challenge-now-209-95-was-247-with-code-lbfmu/",
+     "uses": 44,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://alphacapitalgroup.uk",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:34.014Z"
+   }
+  },
+  {
+   "sourceId": 304,
+   "name": "skilshare",
+   "popular": false,
+   "storeUrl": "https://join.skillshare.com/",
+   "affiliateUrl": "http://skillshare.eqcm.net/1rrDMd",
+   "uses": 127,
+   "codes": [
+    {
+     "sourceId": 3017,
+     "code": "FB40",
+     "title": "Get One Free Month of Skillshare & After that use Coupon Code To Get Upto 25% OFF.",
+     "affiliateUrl": "http://skillshare.eqcm.net/1rrDMd",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-one-free-month-of-skillshare-after-that-use-coupon-code-to-get-upto-25-off/",
+     "uses": 19,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3016,
+     "code": "AFF30",
+     "title": "Save Upto 30% on select items. Enter this coupon code at checkout.",
+     "affiliateUrl": "http://skillshare.eqcm.net/1rrDMd",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-upto-30-on-select-items-enter-this-coupon-code-at-checkout/",
+     "uses": 47,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3015,
+     "code": "ANKIT40",
+     "title": "Classes to Spark Your Creativity Learn With Best Teachers & Get Upto 30% OFF!",
+     "affiliateUrl": "http://skillshare.eqcm.net/1rrDMd",
+     "sourceLink": "https://slashcouponcode.com/coupons/classes-to-spark-your-creativity-learn-with-best-teachers-get-upto-30-off/",
+     "uses": 18,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3014,
+     "code": "SUMARCH4023",
+     "title": "Summer Sale Get Upto 40% OFF on Every Class & Course Sitewide.",
+     "affiliateUrl": "http://skillshare.eqcm.net/1rrDMd",
+     "sourceLink": "https://slashcouponcode.com/coupons/summer-sale-get-upto-40-off-on-every-class-course-sitewide/",
+     "uses": 20,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3013,
+     "code": "50INSIDER",
+     "title": "Get Upto 50% OFF on Your Purchase With the Code to Avail the Offer.",
+     "affiliateUrl": "http://skillshare.eqcm.net/1rrDMd",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-50-off-on-your-purchase-with-the-code-to-avail-the-offer/",
+     "uses": 23,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.skillshare.com",
+    "httpStatus": 404,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:34.259Z"
+   }
+  },
+  {
+   "sourceId": 1032,
+   "name": "Engwe",
+   "popular": false,
+   "storeUrl": "https://engwe-bikes-eu.com/",
+   "affiliateUrl": "https://engwe.com/?ref=SLASH",
+   "uses": 115,
+   "codes": [
+    {
+     "sourceId": 6124,
+     "code": "SHRIKANTSHUKLA",
+     "title": "Save 10% OFF: Engwe Discount Code On Your Next Order",
+     "affiliateUrl": "https://engwe.com/?ref=SLASH",
+     "sourceLink": "https://slashcouponcode.com/coupons/engwe-discount-code-save-up-to-50-on-electric-bikes/",
+     "uses": 115,
+     "validTill": ""
+    }
+   ],
+   "deals": 6,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://engwe-bikes-eu.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "EUR",
+    "checkedAt": "2026-12-06T09:04:34.444Z"
+   }
+  },
+  {
+   "sourceId": 1030,
+   "name": "The Funded Room",
+   "popular": false,
+   "storeUrl": "https://thefundedroom.com/",
+   "affiliateUrl": "https://thefundedroom.com/?ref=PRYS660Y",
+   "uses": 111,
+   "codes": [
+    {
+     "sourceId": 5445,
+     "code": "PRYS660Y",
+     "title": "The Funded Room Discount Code – Save Up to 10%",
+     "affiliateUrl": "https://thefundedroom.com/?ref=PRYS660Y",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-15-with-code-prys660y/",
+     "uses": 111,
+     "validTill": ""
+    }
+   ],
+   "deals": 5,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://thefundedroom.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:34.834Z"
+   }
+  },
+  {
+   "sourceId": 1134,
+   "name": "Fomo",
+   "popular": false,
+   "storeUrl": "https://fomo.family/",
+   "affiliateUrl": "https://fomo.family/r/UrbanGreatCrab",
+   "uses": 102,
+   "codes": [
+    {
+     "sourceId": 7399,
+     "code": "UrbanGreatCrab",
+     "title": "Fomo Referral Code: 10% Off Trading Fees",
+     "affiliateUrl": "https://fomo.family/r/UrbanGreatCrab",
+     "sourceLink": "https://slashcouponcode.com/coupons/fomo-referral-code-10-off-trading-fees/",
+     "uses": 102,
+     "validTill": ""
+    }
+   ],
+   "deals": 4,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://fomo.family",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:34.922Z"
+   }
+  },
+  {
+   "sourceId": 365,
+   "name": "Traveling Mailbox",
+   "popular": false,
+   "storeUrl": "https://travelingmailbox.com/",
+   "affiliateUrl": "https://travelingmailbox.com/?ref=1247",
+   "uses": 93,
+   "codes": [
+    {
+     "sourceId": 3203,
+     "code": "Deal Activated",
+     "title": "Traveling Mailbox Pricing OFF – Upto 20% OFF🎉🥳",
+     "affiliateUrl": "https://travelingmailbox.com/?ref=1247",
+     "sourceLink": "https://slashcouponcode.com/coupons/traveling-mailbox-pricing-off-upto-20-off%f0%9f%8e%89%f0%9f%a5%b3/",
+     "uses": 38,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3200,
+     "code": "TRAVELMILITARY",
+     "title": "Traveling Mailbox Best Offer – Upto 40% OFF🎉🥳",
+     "affiliateUrl": "https://travelingmailbox.com/?ref=1247",
+     "sourceLink": "https://slashcouponcode.com/coupons/traveling-mailbox-best-offer-upto-40-off%f0%9f%8e%89%f0%9f%a5%b3/",
+     "uses": 38,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3199,
+     "code": "ent50",
+     "title": "Enterprise Standard Plan – Flat 50% OFF🎉🥳",
+     "affiliateUrl": "https://travelingmailbox.com/?ref=1247",
+     "sourceLink": "https://slashcouponcode.com/coupons/enterprise-standard-plan-flat-50-off%f0%9f%8e%89%f0%9f%a5%b3/",
+     "uses": 17,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://travelingmailbox.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:35.000Z"
+   }
+  },
+  {
+   "sourceId": 301,
+   "name": "Zivame",
+   "popular": false,
+   "storeUrl": "https://www.zivame.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+   "uses": 92,
+   "codes": [
+    {
+     "sourceId": 2442,
+     "code": "ZEXTRA200",
+     "title": "Upto 49% OFF StoreWide + Extra Flat ₹200 OFF Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-%e2%82%b9200/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2440,
+     "code": "ZEXCLUSIVE10",
+     "title": "FLat 10% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-10-off-2/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2439,
+     "code": "ZEXTRA50",
+     "title": "Upto 49% OFF StoreWide + Extra Flat ₹50 OFF Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-%e2%82%b950/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2438,
+     "code": "ZIVAME5",
+     "title": "Upto 35% OFF StoreWide + Extra Upto ₹955 OFF Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-%e2%82%b995/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2437,
+     "code": "ZEXTRA100",
+     "title": "Upto 50% OFF StoreWide + Extra Upto ₹1000 OFF Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-%e2%82%b9100/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2436,
+     "code": "ZEXTRA150",
+     "title": "Upto 80% OFF StoreWide + Extra Upto ₹1500 OFF Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-%e2%82%b9150/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2435,
+     "code": "ZIVAME10",
+     "title": "Upto 50% OFF StoreWide Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-10-off-2/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2434,
+     "code": "APPY150",
+     "title": "Upto 80% OFF StoreWide + Extra ₹150 OFF Using Coupon!",
+     "affiliateUrl": "https://ad.admitad.com/g/t2nm6m1kgcfd0750bccc5f08f4c55f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-%e2%82%b9150-off/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 4,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.zivame.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:35.066Z"
+   }
+  },
+  {
+   "sourceId": 346,
+   "name": "Earthley",
+   "popular": false,
+   "storeUrl": "https://earthley.com/",
+   "affiliateUrl": "https://earthley.com/ref/webreventure",
+   "uses": 92,
+   "codes": [
+    {
+     "sourceId": 2973,
+     "code": "VANESSA10",
+     "title": "Earthley Hearbal Remedies – Upto 20% OFF + Extra 10% OFF🎉🎉",
+     "affiliateUrl": "https://earthley.com/ref/webreventure/",
+     "sourceLink": "https://slashcouponcode.com/coupons/earthley-offer-get-upto-20-off-on-hearbal-remedies-extra-10-off-with-promo-%f0%9f%8e%89%f0%9f%8e%89-2/",
+     "uses": 17,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2972,
+     "code": "NEWTOEARTHLEY",
+     "title": "Home Care Products : Flat 10% OFF🎉🎉",
+     "affiliateUrl": "https://earthley.com/ref/webreventure/",
+     "sourceLink": "https://slashcouponcode.com/coupons/home-care-products-get-flat-10-off-on-home-care-products-and-many-more-%f0%9f%8e%89%f0%9f%8e%89/",
+     "uses": 20,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2970,
+     "code": "HEARTS10",
+     "title": "Body, Skin, & Haircare Products – Upto 30% OFF Storewide + Extra 10% OFF🎉🎉",
+     "affiliateUrl": "https://earthley.com/ref/webreventure/",
+     "sourceLink": "https://slashcouponcode.com/coupons/body-skin-haircare-products-get-upto-30-off-storewide-extra-10-off-using-our-exclusive-code/",
+     "uses": 18,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2969,
+     "code": "BIRTHDAY38",
+     "title": "Upto 40% OFF Storewide & Flat 38% OFF🎉🎉",
+     "affiliateUrl": "https://earthley.com/ref/webreventure/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-40-off-storewide-and-flat-38-off-with-using-promo-code-2/",
+     "uses": 19,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2968,
+     "code": "SUMMER23",
+     "title": "Earthley Summer Sale – Upto 35% OFF + Flat 20% OFF🎉🎉",
+     "affiliateUrl": "https://earthley.com/ref/webreventure/",
+     "sourceLink": "https://slashcouponcode.com/coupons/best-summer-sale-get-upto-35-off-on-all-products-flat-20-off-with-our-code/",
+     "uses": 18,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.earthley.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:35.216Z"
+   }
+  },
+  {
+   "sourceId": 114,
+   "name": "MEL Science",
+   "popular": false,
+   "storeUrl": "https://melscience.com/US-en/",
+   "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+   "uses": 91,
+   "codes": [
+    {
+     "sourceId": 727,
+     "code": "DEERS",
+     "title": "Free Shipping",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/free-shipping/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 726,
+     "code": "YEAR50",
+     "title": "Get Annual @ Half of Price",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-annual-half-of-price/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 724,
+     "code": "PART10",
+     "title": "Get Flat 10% OFF",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-10-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 723,
+     "code": "AP15",
+     "title": "Get Flat 15% OFF",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-15-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 722,
+     "code": "SAVE50",
+     "title": "Get Flat 50% OFF",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-50-off-3/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 721,
+     "code": "MELAFF25",
+     "title": "Get Flat 25% OFF",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-25-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 720,
+     "code": "AFF50",
+     "title": "Get Flat 50% OFF",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-50-off-2/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 719,
+     "code": "5BOXES",
+     "title": "Get 5 Boxes Free",
+     "affiliateUrl": "https://imp.i328067.net/3PnQyy",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-5-boxes-free/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://melscience.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:35.233Z"
+   }
+  },
+  {
+   "sourceId": 1105,
+   "name": "XM",
+   "popular": false,
+   "storeUrl": "https://www.xm.com/",
+   "affiliateUrl": "https://affs.click/l5Bxc",
+   "uses": 89,
+   "codes": [
+    {
+     "sourceId": 6803,
+     "code": "VH64C",
+     "title": "XM Partner Code – Register & Get Up to 100% Welcome Bonus",
+     "affiliateUrl": "https://affs.click/l5Bxc",
+     "sourceLink": "https://slashcouponcode.com/coupons/xm-partner-code-vh64c-use-at-registration-2/",
+     "uses": 89,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.xm.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:35.524Z"
+   }
+  },
+  {
+   "sourceId": 1106,
+   "name": "Carrd",
+   "popular": false,
+   "storeUrl": "https://carrd.com/",
+   "affiliateUrl": "https://try.carrd.co/r4mw75km",
+   "uses": 87,
+   "codes": [
+    {
+     "sourceId": 6819,
+     "code": "R4MW75KM",
+     "title": "Carrd Discount Code – 30% Off All Pro Plans",
+     "affiliateUrl": "https://try.carrd.co/r4mw75km",
+     "sourceLink": "https://slashcouponcode.com/coupons/gift-a-carrd-pro-plan/",
+     "uses": 87,
+     "validTill": ""
+    }
+   ],
+   "deals": 9,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://carrd.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:36.016Z"
+   }
+  },
+  {
+   "sourceId": 948,
+   "name": "Farmskins",
+   "popular": false,
+   "storeUrl": "https://farmskins.com/",
+   "affiliateUrl": "https://farmskins.com/",
+   "uses": 85,
+   "codes": [
+    {
+     "sourceId": 4370,
+     "code": "VIP100",
+     "title": "🔥 Farmskins Promo Code – Get $1.5 Free on Signup! 🔥",
+     "affiliateUrl": "https://farmskins.com/ref-VIP100",
+     "sourceLink": "https://slashcouponcode.com/coupons/%f0%9f%94%a5-farmskins-promo-code-get-1-5-free-on-signup-%f0%9f%94%a5/",
+     "uses": 85,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://farmskins.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:36.169Z"
+   }
+  },
+  {
+   "sourceId": 86,
+   "name": "Melorra",
+   "popular": false,
+   "storeUrl": "https://www.melorra.com/",
+   "affiliateUrl": "https://www.melorra.com/",
+   "uses": 84,
+   "codes": [
+    {
+     "sourceId": 399,
+     "code": "FEST500",
+     "title": "FLAT Rs. 500 OFF* On Gold & Diamond jewellery",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B20000%2Bto%2Brs%2B30000-rs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-sort%2Bby%2Blatest%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-500-off/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 398,
+     "code": "REPEAT2000",
+     "title": "Fashion Jewellery at Melorra- FLAT Rs. 2000 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-2000-off-2/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 397,
+     "code": "OFFER4000",
+     "title": "Modern Designs – FLAT Rs. 4000 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-4000-off/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 396,
+     "code": "OFFER2000",
+     "title": "Modern Jewellery – FLAT Rs. 2000 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-2000-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 395,
+     "code": "OFFER2500",
+     "title": "FLAT Rs. 2500 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-2500-off/",
+     "uses": 7,
+     "validTill": ""
+    },
+    {
+     "sourceId": 394,
+     "code": "OFFER5000",
+     "title": "FLAT Rs. 5000 OFF* On Jewellery",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-5000-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 393,
+     "code": "OFFER3500",
+     "title": "FLAT Rs. 3500 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-3500-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 392,
+     "code": "OFFER1500",
+     "title": "FLAT Rs. 1500 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-1500-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 391,
+     "code": "OFFER1000",
+     "title": "FLAT Rs. 1000 OFF*",
+     "affiliateUrl": "https://ad.admitad.com/g/am9dedjcbvfd0750bccce317b1a2bd/?ulp=https%3A%2F%2Fwww.melorra.com%2Fjewellery%2Frs%2B30000%2Bto%2Brs%2B50000-rs%2B50000%2Band%2Babove-filter%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-1000-off/",
+     "uses": 8,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.melorra.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:36.223Z"
+   }
+  },
+  {
+   "sourceId": 126,
+   "name": "Kinguin",
+   "popular": false,
+   "storeUrl": "https://www.kinguin.net/",
+   "affiliateUrl": "https://kinguin.net/?r=7467070077",
+   "uses": 84,
+   "codes": [
+    {
+     "sourceId": 818,
+     "code": "SALAZAR",
+     "title": "🥳🥳Flat 11% OFF",
+     "affiliateUrl": "https://kinguin.net/?r=7467070077",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-11-off-only-at-slashcouponcode-com/",
+     "uses": 29,
+     "validTill": ""
+    },
+    {
+     "sourceId": 815,
+     "code": "TONTON",
+     "title": "🥳🥳Get Flat 15% OFF",
+     "affiliateUrl": "https://kinguin.net/?r=7467070077",
+     "sourceLink": "https://slashcouponcode.com/coupons/kinguin-deals-get-12-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 814,
+     "code": "12CARE",
+     "title": "🥳Upto 80% + Extra 12% OFF",
+     "affiliateUrl": "https://kinguin.net/?r=7467070077",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-12-off-sitewide-%f0%9f%a5%b3%f0%9f%a5%b3/",
+     "uses": 43,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.kinguin.net",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:36.513Z"
+   }
+  },
+  {
+   "sourceId": 273,
+   "name": "Ajio",
+   "popular": false,
+   "storeUrl": "https://www.ajio.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+   "uses": 82,
+   "codes": [
+    {
+     "sourceId": 2579,
+     "code": "SAVE5",
+     "title": "Upto 75% OFF + Extra 5% OFF Store-wide",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/?ulp=https%3A%2F%2Fwww.ajio.com%2Foffers",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-85-off-extra-5-off-store-wide/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2578,
+     "code": "SAVE15",
+     "title": "Upto 75% OFF + Extra 15% OFF  Store-Wide!",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-75-off-extra-15-off-store-wide/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2283,
+     "code": "FLASH",
+     "title": "Upto 80% OFF Sitewide!",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-11-off/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2186,
+     "code": "AJIOXSUPERSONIC",
+     "title": "Get Extra 30% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-extra-30-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2185,
+     "code": "EPIC",
+     "title": "Extra 25% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-upto-25-off/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2184,
+     "code": "SUPER500",
+     "title": "Get Extra Rs.500 OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-500-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2182,
+     "code": "JEW2023",
+     "title": "Free Shipping on Fashion Jewellery!",
+     "affiliateUrl": "https://ad.admitad.com/g/gobb106sd9fd0750bccca663530cb9/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-5-off/",
+     "uses": 12,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.ajio.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:36.799Z"
+   }
+  },
+  {
+   "sourceId": 1107,
+   "name": "PU Prime",
+   "popular": false,
+   "storeUrl": "https://www.puprime.com/",
+   "affiliateUrl": "https://www.puprime.partners/forex-trading-account/?affid=MjcxMzQyODE=",
+   "uses": 80,
+   "codes": [
+    {
+     "sourceId": 6994,
+     "code": "ElJib5Kj",
+     "title": "20% Bonus on Subsequent Deposits",
+     "affiliateUrl": "https://www.puprime.partners/forex-trading-account/?affid=MjcxMzQyODE=",
+     "sourceLink": "https://slashcouponcode.com/coupons/new-user-referral-benefits/",
+     "uses": 80,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.puprime.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:36.856Z"
+   }
+  },
+  {
+   "sourceId": 1125,
+   "name": "musicapi",
+   "popular": false,
+   "storeUrl": "https://musicapi.ai",
+   "affiliateUrl": "https://www.musicapi.ai/?via=shrikant",
+   "uses": 78,
+   "codes": [
+    {
+     "sourceId": 7207,
+     "code": "SHRIKANT",
+     "title": "MusicAPI.ai Coupon Code – 10% Off First Payment",
+     "affiliateUrl": "https://www.musicapi.ai/?via=shrikant",
+     "sourceLink": "https://slashcouponcode.com/coupons/musicapi-ai-coupon-code-10-off-first-payment/",
+     "uses": 44,
+     "validTill": ""
+    },
+    {
+     "sourceId": 7206,
+     "code": "SLASH10",
+     "title": "MusicAPI Discount Code – Save 10% + Get 2 Months Free",
+     "affiliateUrl": "https://www.musicapi.ai/?via=shrikant",
+     "sourceLink": "https://slashcouponcode.com/coupons/musicapi-ai-exclusive-promo-code-10-off-first-payment/",
+     "uses": 34,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://musicapi.ai",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:36.991Z"
+   }
+  },
+  {
+   "sourceId": 1098,
+   "name": "Proxy Seller",
+   "popular": false,
+   "storeUrl": "https://proxy-seller.com/",
+   "affiliateUrl": "https://proxy-seller.com/?partner=D5606ECBCAC54B2B",
+   "uses": 77,
+   "codes": [
+    {
+     "sourceId": 6705,
+     "code": "BGFJUG_1236427",
+     "title": "Save More on Proxy Plans – 20% Off IPv4, IPv6 & ISP Proxies",
+     "affiliateUrl": "https://proxy-seller.com/?partner=D5606ECBCAC54B2B",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-more-on-proxy-plans-20-off-ipv4-ipv6-isp-proxies/",
+     "uses": 77,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://proxy-seller.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:37.004Z"
+   }
+  },
+  {
+   "sourceId": 363,
+   "name": "Nutree Professional",
+   "popular": false,
+   "storeUrl": "https://nutreecosmetics.com/",
+   "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=20282&awinaffid=1229224",
+   "uses": 70,
+   "codes": [
+    {
+     "sourceId": 3208,
+     "code": "FREESHIP50",
+     "title": "Free Shipping on US Orders!🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=20282&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/free-shipping-on-us-orders%f0%9f%8e%89%f0%9f%a5%b3/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3207,
+     "code": "NUTREE20",
+     "title": "StoreWide Flat 20% Discount🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=20282&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/storewide-flat-20-discount%f0%9f%8e%89%f0%9f%a5%b3/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3206,
+     "code": "NEW10",
+     "title": "SiteWide OFF – Flat 10% OFF Any Order🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=20282&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/sitewide-off-flat-10-off-any-order%f0%9f%8e%89%f0%9f%a5%b3/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3205,
+     "code": "HAIRLOVE",
+     "title": "Hair Shot Treatments Order – Flat 15% OFF🎉🥳🥳🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=20282&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/hair-shot-treatments-order-flat-15-off%f0%9f%8e%89%f0%9f%a5%b3%f0%9f%a5%b3%f0%9f%a5%b3/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3204,
+     "code": "LOVE",
+     "title": "Upto 50% OFF + Flat 20% OFF🎉🎉🎉🥳🥳🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=20282&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-50-off-flat-20-off%f0%9f%8e%89%f0%9f%8e%89%f0%9f%8e%89%f0%9f%a5%b3%f0%9f%a5%b3%f0%9f%a5%b3/",
+     "uses": 18,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://bondoxhair.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:37.791Z"
+   }
+  },
+  {
+   "sourceId": 307,
+   "name": "Silk Maison",
+   "popular": false,
+   "storeUrl": "https://silkmaison.com/",
+   "affiliateUrl": "https://silkmaison.sjv.io/4e7mvM",
+   "uses": 68,
+   "codes": [
+    {
+     "sourceId": 3198,
+     "code": "SPRINGSILK",
+     "title": "Silk Maison Coupon Offer – Save Upto 40% OFF + Extra 30% OFF🏷️ 📢👉",
+     "affiliateUrl": "https://silkmaison.sjv.io/4e7mvM",
+     "sourceLink": "https://slashcouponcode.com/coupons/silk-maison-coupon-offer-save-upto-40-off-extra-30-off%f0%9f%8f%b7%ef%b8%8f-%f0%9f%93%a2%f0%9f%91%89/",
+     "uses": 18,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3197,
+     "code": "TATSILK25",
+     "title": "Silk Maison Offer : Upto 30% OFF + Extra 25% OFF🏷️ 📢👉",
+     "affiliateUrl": "https://silkmaison.sjv.io/4e7mvM",
+     "sourceLink": "https://slashcouponcode.com/coupons/silk-maison-offer-upto-30-off-extra-25-off%f0%9f%8f%b7%ef%b8%8f-%f0%9f%93%a2%f0%9f%91%89/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3195,
+     "code": "silkmaison10",
+     "title": "Silk Maison Best Offer – Upto 20% OFF + Extra 10% OFF🏷️ 📢👉",
+     "affiliateUrl": "https://silkmaison.sjv.io/4e7mvM",
+     "sourceLink": "https://slashcouponcode.com/coupons/silk-maison-best-offer-upto-20-off-extra-10-off%f0%9f%8f%b7%ef%b8%8f-%f0%9f%93%a2%f0%9f%91%89/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3194,
+     "code": "IBLONDEE30",
+     "title": "Upto 45% OFF + Extra 30% OFF🏷️ 📢👉",
+     "affiliateUrl": "https://silkmaison.sjv.io/4e7mvM",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-45-off-extra-30-off%f0%9f%8f%b7%ef%b8%8f-%f0%9f%93%a2%f0%9f%91%89/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3193,
+     "code": "QUEEN",
+     "title": "Enjoy SIlky Dresses at Silk Maison Store – Upto 50% OFF + Extra 40% OFF🏷️ 📢👉",
+     "affiliateUrl": "https://silkmaison.sjv.io/4e7mvM",
+     "sourceLink": "https://slashcouponcode.com/coupons/enjoy-silky-dresses-at-silk-maison-store-upto-50-off-extra-40-off%f0%9f%8f%b7%ef%b8%8f-%f0%9f%93%a2%f0%9f%91%89/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "link-check",
+    "origin": "https://silkmaison.com",
+    "httpStatus": 402,
+    "botWall": false,
+    "note": "products.json not available (402)",
+    "checkedAt": "2026-12-06T09:04:38.015Z"
+   }
+  },
+  {
+   "sourceId": 160,
+   "name": "Zamat Sleep",
+   "popular": false,
+   "storeUrl": "https://zamatsleep.com",
+   "affiliateUrl": "https://zamatsleep.com/?rfsn=7068747.ee7928c&utm_source=refersion&utm_medium=affiliate&utm_campaign=7068747.ee7928c",
+   "uses": 68,
+   "codes": [
+    {
+     "sourceId": 1133,
+     "code": "SLASH15",
+     "title": "Get Extra 15% OFF – Sitewide!",
+     "affiliateUrl": "SLASH15",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-extra-15-off-sitewide/",
+     "uses": 68,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://zamatsleep.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:38.508Z"
+   }
+  },
+  {
+   "sourceId": 1118,
+   "name": "AUXITO",
+   "popular": false,
+   "storeUrl": "https://auxito.com/",
+   "affiliateUrl": "https://auxito.com/gwcwjwta",
+   "uses": 66,
+   "codes": [
+    {
+     "sourceId": 7086,
+     "code": "SLASH",
+     "title": "Up to 25% Off – Car Lights & Accessories",
+     "affiliateUrl": "https://auxito.com/gwcwjwta",
+     "sourceLink": "https://slashcouponcode.com/coupons/up-to-25-off-car-lights-accessories/",
+     "uses": 66,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://auxito.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:38.623Z"
+   }
+  },
+  {
+   "sourceId": 50,
+   "name": "The Sleep Company",
+   "popular": false,
+   "storeUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+   "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+   "uses": 64,
+   "codes": [
+    {
+     "sourceId": 1824,
+     "code": "CHAIR5",
+     "title": "Chairs Offers – Flat 5% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+     "sourceLink": "https://slashcouponcode.com/coupons/chairs-offers-flat-5-off/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1823,
+     "code": "PLATINUM",
+     "title": "Get Rs. 5,000 OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-rs-5000-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1822,
+     "code": "GOLD",
+     "title": "Rs. 3,000 OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+     "sourceLink": "https://slashcouponcode.com/coupons/rs-3000-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 577,
+     "code": "KOTAK5",
+     "title": "Get Flat 5% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-5-off/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 274,
+     "code": "TSLEEP5",
+     "title": "UP TO 45% OFF + EXTRA 5% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-up-to-20-off-on-bedding/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 268,
+     "code": "HDFC5",
+     "title": "INSTANT 5% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/e21kvhg42bfd0750bccc8c6593345a/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-up-to-%e2%82%b91000-off-on-bundles/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://thesleepcompany.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:38.680Z"
+   }
+  },
+  {
+   "sourceId": 305,
+   "name": "Bellelily",
+   "popular": false,
+   "storeUrl": "https://www.bellelily.com/",
+   "affiliateUrl": "https://bellelily.pxf.io/QyPKno",
+   "uses": 64,
+   "codes": [
+    {
+     "sourceId": 3122,
+     "code": "No coupon required",
+     "title": "New User Offer – Upto 15% OFF + Extra 10% OFF. with Bellelily.",
+     "affiliateUrl": "https://bellelily.pxf.io/QyPKno",
+     "sourceLink": "https://slashcouponcode.com/coupons/new-user-offer-upto-15-off-extra-10-off-with-bellelily/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3121,
+     "code": "WDS",
+     "title": "Get Upto 50% OFF Site-Wide + Extra $2 OFF.",
+     "affiliateUrl": "https://bellelily.pxf.io/QyPKno",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-50-off-site-wide-extra-2-off/",
+     "uses": 18,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3120,
+     "code": "MOTHER15",
+     "title": "Upto 40% OFF With Bellelily Store + Extra 15% OFF",
+     "affiliateUrl": "https://bellelily.pxf.io/QyPKno",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-40-off-with-bellelily-store-extra-15-off/",
+     "uses": 18,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3119,
+     "code": "FLAG23",
+     "title": "Flag Day Sale – Upto 70% OFF.",
+     "affiliateUrl": "https://bellelily.pxf.io/QyPKno",
+     "sourceLink": "https://slashcouponcode.com/coupons/flag-day-sale-upto-70-off/",
+     "uses": 17,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.bellelily.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:38.809Z"
+   }
+  },
+  {
+   "sourceId": 367,
+   "name": "Chef V",
+   "popular": false,
+   "storeUrl": "https://chefv.com/",
+   "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+   "uses": 62,
+   "codes": [
+    {
+     "sourceId": 3192,
+     "code": "GREEN55",
+     "title": "Upto 55% OFF + Free Shipping Sitewide!✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-55-off-free-shipping-sitewide%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3191,
+     "code": "BODEFIT",
+     "title": "Active Chef V Coupon Code – Upto 70% OFF✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/chef-v-all-orders-discount-upto-70-off%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 7,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3190,
+     "code": "FATTY",
+     "title": "Storewide Discount – Flat 55% OFF✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/storewide-discount-flat-55-off%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3189,
+     "code": "SUBURBAN",
+     "title": "Chef v’s, Cleanse Plan – Upto 60% OFF Your Purchase✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/chef-vs-cleanse-plan-upto-60-off-your-purchase%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3187,
+     "code": "50OFF",
+     "title": "Cleanses & Detox Products – Flat 50% OFF✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/cleanses-detox-products-flat-50-off%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3186,
+     "code": "DETOX",
+     "title": "21-day Detox – Extra 55% OFF✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/21-day-detox-extra-55-off%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3185,
+     "code": "CLEANSE55",
+     "title": "Chef V All Orders Discount – Flat 55% OFF✂️ 📢🏷️ 🛒🥳",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=706102&u=2776468&m=58071&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/active-chef-v-coupon-code-flat-55-off%e2%9c%82%ef%b8%8f-%f0%9f%93%a2%f0%9f%8f%b7%ef%b8%8f-%f0%9f%9b%92%f0%9f%a5%b3/",
+     "uses": 9,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "link-check",
+    "origin": "https://chefv.com",
+    "httpStatus": 402,
+    "botWall": false,
+    "note": "products.json not available (402)",
+    "checkedAt": "2026-12-06T09:04:38.982Z"
+   }
+  },
+  {
+   "sourceId": 296,
+   "name": "Plum",
+   "popular": false,
+   "storeUrl": "https://plumgoodness.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+   "uses": 62,
+   "codes": [
+    {
+     "sourceId": 2408,
+     "code": "Deal Activated",
+     "title": "Guaranteed 10% Cashback",
+     "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+     "sourceLink": "https://slashcouponcode.com/coupons/10-cashback-2/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2407,
+     "code": "FREEDUO",
+     "title": "FREE PRODUCTS",
+     "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+     "sourceLink": "https://slashcouponcode.com/coupons/free-products-2/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2406,
+     "code": "FLAT10",
+     "title": "Extra 10% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-10-off-16/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2405,
+     "code": "CARE15",
+     "title": "Upto 65% OFF Storewide on Order above ₹999",
+     "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-18/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2404,
+     "code": "FACE",
+     "title": "Free Facewash on orders above 799!",
+     "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+     "sourceLink": "https://slashcouponcode.com/coupons/free-shower-gel/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2403,
+     "code": "VEGAN30",
+     "title": "Upto 50% OFF + Extra 30% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/lm8vs8u7sffd0750bccc9b4919d73c/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-30-off-6/",
+     "uses": 13,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://plumgoodness.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:39.525Z"
+   }
+  },
+  {
+   "sourceId": 243,
+   "name": "Creative Fabrica",
+   "popular": false,
+   "storeUrl": "https://www.creativefabrica.com",
+   "affiliateUrl": "https://www.creativefabrica.com/ref/3532567/",
+   "uses": 62,
+   "codes": [
+    {
+     "sourceId": 1765,
+     "code": "KENSKREATIONS",
+     "title": "Upto 30% OFF",
+     "affiliateUrl": "https://www.creativefabrica.com/ref/3532567/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-30-off-3/",
+     "uses": 38,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1764,
+     "code": "PAULMARLES35",
+     "title": "Upto 35% OFF",
+     "affiliateUrl": "https://www.creativefabrica.com/ref/3532567/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-35-off-3/",
+     "uses": 24,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.creativefabrica.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:39.616Z"
+   }
+  },
+  {
+   "sourceId": 333,
+   "name": "Urbanic",
+   "popular": false,
+   "storeUrl": "https://in.urbanic.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/itfxi5v3s6fd0750bccc5ed49c2f71/",
+   "uses": 61,
+   "codes": [
+    {
+     "sourceId": 3108,
+     "code": "TANKJ23",
+     "title": "Sports Bra & Penties Offer – Get Upto 10% OFF + Extra 15% OFF With Urbanic Fashion Store.",
+     "affiliateUrl": "https://ad.admitad.com/g/itfxi5v3s6fd0750bccc5ed49c2f71/",
+     "sourceLink": "https://slashcouponcode.com/coupons/sports-bra-penties-offer-get-upto-10-off-extra-15-off-with-urbanic-fashion-store/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3107,
+     "code": "SUPSB23",
+     "title": "Pyjamas & Lingerie Offer: Upto 20% OFF Sitewide + Flat 15% OFF.🎉🎉",
+     "affiliateUrl": "https://ad.admitad.com/g/itfxi5v3s6fd0750bccc5ed49c2f71/",
+     "sourceLink": "https://slashcouponcode.com/coupons/pyjamas-lingerie-offer-upto-20-off-sitewide-flat-15-off-%f0%9f%8e%89%f0%9f%8e%89/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3106,
+     "code": "SUMSH23",
+     "title": "Get – Upto 30% OFF Storewide + Extra 15% OFF With Urabnic Store.",
+     "affiliateUrl": "https://ad.admitad.com/g/itfxi5v3s6fd0750bccc5ed49c2f71/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-30-off-storewide-extra-15-off-with-urabnic-store/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3105,
+     "code": "TANRB23",
+     "title": "Dresses OFFER : Get Upto 40% OFF With Urbanic + Extra 25% OFF With Promo>>",
+     "affiliateUrl": "https://ad.admitad.com/g/itfxi5v3s6fd0750bccc5ed49c2f71/",
+     "sourceLink": "https://slashcouponcode.com/coupons/dresses-offer-get-upto-40-off-with-urbanic-extra-25-off-with-promo/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3104,
+     "code": "PALMA23",
+     "title": "Get Upto 50% OFF Sitewide + Extra 30% OFF on Order Above 1500 & More.",
+     "affiliateUrl": "https://ad.admitad.com/g/itfxi5v3s6fd0750bccc5ed49c2f71/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-50-off-sitewide-extra-30-off-on-order-above-1500-more/",
+     "uses": 17,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://in.urbanic.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:39.737Z"
+   }
+  },
+  {
+   "sourceId": 334,
+   "name": "Eyce Molds",
+   "popular": false,
+   "storeUrl": "https://eycemolds.com/",
+   "affiliateUrl": "http://eycemolds.pxf.io/211Q0Q",
+   "uses": 61,
+   "codes": [
+    {
+     "sourceId": 3067,
+     "code": "SPOON5",
+     "title": "Upto 40% OFF + Flat $5 OFF",
+     "affiliateUrl": "http://eycemolds.pxf.io/211Q0Q",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-40-off-flat-5-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3066,
+     "code": "HAMMER15",
+     "title": "Hammer Bubblers – Upto 50% + Extra $15 OFF",
+     "affiliateUrl": "http://eycemolds.pxf.io/211Q0Q",
+     "sourceLink": "https://slashcouponcode.com/coupons/hammer-bubblers-upto-50-extra-15-off/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3065,
+     "code": "ROLLER10",
+     "title": "Eyce Roller – Flat $10 OFF + Extra Upto 20% OFF",
+     "affiliateUrl": "http://eycemolds.pxf.io/211Q0Q",
+     "sourceLink": "https://slashcouponcode.com/coupons/eyce-roller-flat-10-off-extra-upto-20-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3057,
+     "code": "MINI10",
+     "title": "Upto 30% OFF + Extra Flat $10 OFF",
+     "affiliateUrl": "http://eycemolds.pxf.io/211Q0Q",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-30-off-extra-flat-10-off/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3056,
+     "code": "CYBER30",
+     "title": "Eyce Molds Storewide OFF – Upto 60% OFF + Extra 30% OFF",
+     "affiliateUrl": "http://eycemolds.pxf.io/211Q0Q",
+     "sourceLink": "https://slashcouponcode.com/coupons/eyce-molds-storewide-off-upto-60-off-extra-30-off/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.eyce.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:39.895Z"
+   }
+  },
+  {
+   "sourceId": 287,
+   "name": "Man Matters",
+   "popular": false,
+   "storeUrl": "https://manmatters.com/",
+   "affiliateUrl": "https://manmatters.com/",
+   "uses": 58,
+   "codes": [
+    {
+     "sourceId": 2357,
+     "code": "HAPPY10",
+     "title": "Extra 10% OFF",
+     "affiliateUrl": "https://manmatters.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-10-off-12/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2355,
+     "code": "BUY3",
+     "title": "Get 7.5% off",
+     "affiliateUrl": "https://manmatters.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-7-5-off/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2354,
+     "code": "BUY4",
+     "title": "Get 10% off",
+     "affiliateUrl": "https://manmatters.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-10-off-6/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2353,
+     "code": "NOCOSTEMI",
+     "title": "Get 10% off",
+     "affiliateUrl": "https://manmatters.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-10-off-5/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2352,
+     "code": "WINTER10",
+     "title": "Get 10% off",
+     "affiliateUrl": "https://manmatters.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-10-off-4/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://manmatters.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:40.178Z"
+   }
+  },
+  {
+   "sourceId": 1096,
+   "name": "Sirui",
+   "popular": false,
+   "storeUrl": "https://store.sirui.com/",
+   "affiliateUrl": "https://store.sirui.com?sca_ref=12016822.fBYhNctLeF&utm_source=affiliates&utm_medium=uppromote&utm_campaign=12016822",
+   "uses": 58,
+   "codes": [
+    {
+     "sourceId": 6673,
+     "code": "SLASH",
+     "title": "Save 5% on Accessories with a Sirui Discount Code",
+     "affiliateUrl": "https://store.sirui.com?sca_ref=12016822.fBYhNctLeF&utm_source=affiliates&utm_medium=uppromote&utm_campaign=12016822",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-5-on-accessories-with-a-sirui-discount-code/",
+     "uses": 58,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://store.sirui.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:40.335Z"
+   }
+  },
+  {
+   "sourceId": 134,
+   "name": "Solostove",
+   "popular": false,
+   "storeUrl": "https://solostove.com/?rfsn=6888979.289306",
+   "affiliateUrl": "https://solostove.pxf.io/QyKE7P",
+   "uses": 57,
+   "codes": [
+    {
+     "sourceId": 957,
+     "code": "RVMILES10",
+     "title": "$10 Off",
+     "affiliateUrl": "https://solostove.pxf.io/QyKE7P",
+     "sourceLink": "https://slashcouponcode.com/coupons/10-off/",
+     "uses": 15,
+     "validTill": ""
+    },
+    {
+     "sourceId": 956,
+     "code": "SAVEFIVE",
+     "title": "$10 OFF CODE",
+     "affiliateUrl": "https://solostove.pxf.io/QyKE7P",
+     "sourceLink": "https://slashcouponcode.com/coupons/10-off-code/",
+     "uses": 25,
+     "validTill": ""
+    },
+    {
+     "sourceId": 955,
+     "code": "TEXT10",
+     "title": "$10 Off Your First Order",
+     "affiliateUrl": "https://solostove.pxf.io/QyKE7P",
+     "sourceLink": "https://slashcouponcode.com/coupons/20-off-your-first-order/",
+     "uses": 17,
+     "validTill": ""
+    }
+   ],
+   "deals": 7,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.solostove.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:40.373Z"
+   }
+  },
+  {
+   "sourceId": 935,
+   "name": "Vavada",
+   "popular": false,
+   "storeUrl": "https://vavada.com/",
+   "affiliateUrl": "https://vavada.com/",
+   "uses": 57,
+   "codes": [
+    {
+     "sourceId": 4319,
+     "code": "SLASH",
+     "title": "🎉 Get Up to 10% Cashback Bonus at Vavada! 💰",
+     "affiliateUrl": "https://standarttrack.com/?promo=71400917-5820-4e9c-9416-15e5c8fc3a2b&target=register",
+     "sourceLink": "https://slashcouponcode.com/coupons/%f0%9f%8e%89-get-up-to-10-cashback-bonus-at-vavada-%f0%9f%92%b0/",
+     "uses": 57,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://vavada.com",
+    "httpStatus": 401,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:40.452Z"
+   }
+  },
+  {
+   "sourceId": 129,
+   "name": "Betwinner",
+   "popular": false,
+   "storeUrl": "https://bwredir.com/1E4X?p=%2Fregistration%2F",
+   "affiliateUrl": "https://bwredir.com/1E4X?p=%2Fregistration%2F",
+   "uses": 55,
+   "codes": [
+    {
+     "sourceId": 942,
+     "code": "WCMATCH2023",
+     "title": "GET WELCOME BONUS UPTO ₹2,300",
+     "affiliateUrl": "https://bwredir.com/1E4X?p=%2Fregistration%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-127000-inr-150-free-spins/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 943,
+     "code": "SLASHBONUS",
+     "title": "🥳🥳🥳Win Free Spins",
+     "affiliateUrl": "https://bw-prm.com/scratch-card/?id=1E4X",
+     "sourceLink": "https://slashcouponcode.com/coupons/win-free-spins/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 945,
+     "code": "CRICKETCHAMPIONSHIP",
+     "title": "World Cup 2023 Extra Bonus Promo Code",
+     "affiliateUrl": "https://bwredir.com/1E4X?p=%2Fregistration%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/win-upto-e1500-bonus-150-free-spins/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 944,
+     "code": "ALLSPORTS",
+     "title": "First Time Deposite Bonus – Upto ₹10,000",
+     "affiliateUrl": "https://bwredir.com/1E4X?p=%2Fregistration%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/welcome-bonus-100/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 941,
+     "code": "VIPPASS2023",
+     "title": "150% BONUS UPTO ₹20,000",
+     "affiliateUrl": "https://bwredir.com/1E4X?p=%2Fregistration%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/betwinner-offer-get-three-generous-bonuses/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://bwredir.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:40.519Z"
+   }
+  },
+  {
+   "sourceId": 280,
+   "name": "Croma",
+   "popular": false,
+   "storeUrl": "https://www.croma.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/rjmwpd17fqfd0750bccc21602b7160/",
+   "uses": 55,
+   "codes": [
+    {
+     "sourceId": 2463,
+     "code": "CRMADMT10K",
+     "title": "Best Offers – Upto 70% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/rjmwpd17fqfd0750bccc21602b7160/",
+     "sourceLink": "https://slashcouponcode.com/coupons/best-offers/",
+     "uses": 19,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2462,
+     "code": "CRMADMT5P",
+     "title": "Extra Rs. 500/- OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/rjmwpd17fqfd0750bccc21602b7160/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-500rs-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2461,
+     "code": "CRMADMT5H",
+     "title": "Upto 60% OFF – StoreWide!",
+     "affiliateUrl": "https://ad.admitad.com/g/rjmwpd17fqfd0750bccc21602b7160/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-60-off-10/",
+     "uses": 24,
+     "validTill": ""
+    }
+   ],
+   "deals": 5,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.croma.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:40.877Z"
+   }
+  },
+  {
+   "sourceId": 207,
+   "name": "Diamondcbd",
+   "popular": false,
+   "storeUrl": "https://www.diamondcbd.com/",
+   "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1491787&u=2776468&m=94813",
+   "uses": 54,
+   "codes": [
+    {
+     "sourceId": 2136,
+     "code": "ITS30",
+     "title": "Upto 35% OFF",
+     "affiliateUrl": "https://shareasale.com/u.cfm?d=847130&m=94813&u=2776468&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-35-off-4/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2135,
+     "code": "30SAS",
+     "title": "Flat 30% OFF",
+     "affiliateUrl": "https://shareasale.com/u.cfm?d=847130&m=94813&u=2776468&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-30-off-5/",
+     "uses": 15,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1414,
+     "code": "NEW40",
+     "title": "Flat 40% OFF",
+     "affiliateUrl": "https://shareasale.com/u.cfm?d=847130&m=94813&u=2776468&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-40-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1413,
+     "code": "WELCOME30",
+     "title": "Flat 30% OFF",
+     "affiliateUrl": "https://shareasale.com/u.cfm?d=847130&m=94813&u=2776468&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-30-off-2/",
+     "uses": 14,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.diamondcbd.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:41.167Z"
+   }
+  },
+  {
+   "sourceId": 289,
+   "name": "Mcaffeine",
+   "popular": false,
+   "storeUrl": "https://www.mcaffeine.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/xpzdvlurucfd0750bccc506919b225/",
+   "uses": 52,
+   "codes": [
+    {
+     "sourceId": 2365,
+     "code": "FLAT20",
+     "title": "Upto 50% OFF + Extra 20% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/xpzdvlurucfd0750bccc506919b225/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-20-off-17/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2364,
+     "code": "MCAD15",
+     "title": "Upto 50% OFF + Extra Upto 25% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/xpzdvlurucfd0750bccc506919b225/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-17/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2363,
+     "code": "MCAD300",
+     "title": "Flat ₹ 300 OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/xpzdvlurucfd0750bccc506919b225/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-%e2%82%b9-300-off-2/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2362,
+     "code": "ALIA15",
+     "title": "Upto 50% OFF + Extra 15% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/xpzdvlurucfd0750bccc506919b225/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-16/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2361,
+     "code": "BUY3@899",
+     "title": "3 Singles at ₹899",
+     "affiliateUrl": "https://ad.admitad.com/g/xpzdvlurucfd0750bccc506919b225/",
+     "sourceLink": "https://slashcouponcode.com/coupons/3-singles-at-%e2%82%b9899/",
+     "uses": 9,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.mcaffeine.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:41.191Z"
+   }
+  },
+  {
+   "sourceId": 277,
+   "name": "Be Bodywise",
+   "popular": false,
+   "storeUrl": "https://bebodywise.com/",
+   "affiliateUrl": "https://bebodywise.com/",
+   "uses": 52,
+   "codes": [
+    {
+     "sourceId": 2298,
+     "code": "BEST15",
+     "title": "Flat 15% OFF",
+     "affiliateUrl": "https://bebodywise.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-15/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2297,
+     "code": "WIN5",
+     "title": "Extra 5% OFF",
+     "affiliateUrl": "https://bebodywise.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-5-off-6/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2295,
+     "code": "BB10",
+     "title": "Extra 10% OFF",
+     "affiliateUrl": "https://bebodywise.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-10-off-9/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2294,
+     "code": "BUY3",
+     "title": "Flat 15% OFF",
+     "affiliateUrl": "https://bebodywise.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-14/",
+     "uses": 16,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://bebodywise.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:41.209Z"
+   }
+  },
+  {
+   "sourceId": 286,
+   "name": "IGP",
+   "popular": false,
+   "storeUrl": "https://www.igp.com",
+   "affiliateUrl": "http://ad.admitad.com/g/bhq7k7hmcgfd0750bccc0451de8123/",
+   "uses": 52,
+   "codes": [
+    {
+     "sourceId": 2337,
+     "code": "Code is Activated",
+     "title": "Flowers & Gifts- Upto 60% OFF",
+     "affiliateUrl": "http://ad.admitad.com/g/bhq7k7hmcgfd0750bccc0451de8123/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-60-off-4/",
+     "uses": 24,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2336,
+     "code": "No Coupon Code Required",
+     "title": "Site-Wide OFF – Flat 15%OFF",
+     "affiliateUrl": "http://ad.admitad.com/g/bhq7k7hmcgfd0750bccc0451de8123/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15off/",
+     "uses": 28,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.igp.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:41.272Z"
+   }
+  },
+  {
+   "sourceId": 214,
+   "name": "Magicycle Bike",
+   "popular": false,
+   "storeUrl": "https://www.magicyclebike.com",
+   "affiliateUrl": "https://shareasale.com/r.cfm?b=1788113&u=2776468&m=111475&urllink=&afftrack=",
+   "uses": 51,
+   "codes": [
+    {
+     "sourceId": 1510,
+     "code": "Subscribe For Discount",
+     "title": "Get a $300 OFF",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=1788113&u=2776468&m=111475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-a-300-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1509,
+     "code": "R60",
+     "title": "Get $60 OFF",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=1788113&u=2776468&m=111475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-60-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1508,
+     "code": "MSFT1",
+     "title": "$100 OFF Code",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=1788113&u=2776468&m=111475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/100-off-code/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1507,
+     "code": "CM100",
+     "title": "Get Flat $100 OFF",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=1788113&u=2776468&m=111475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-100-off/",
+     "uses": 17,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.magicyclebike.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:41.379Z"
+   }
+  },
+  {
+   "sourceId": 343,
+   "name": "Arabella Hair",
+   "popular": false,
+   "storeUrl": "https://www.arabellahair.com/",
+   "affiliateUrl": "https://shareasale.com/r.cfm?b=2154392&u=2776468&m=131475&urllink=&afftrack=",
+   "uses": 51,
+   "codes": [
+    {
+     "sourceId": 2954,
+     "code": "HG22",
+     "title": "Upto 90% OFF + Flat 22% OFF",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=2154392&u=2776468&m=131475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-90-off-extra-22-off/",
+     "uses": 15,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2953,
+     "code": "HG18",
+     "title": "Upto 50% OFF + Flat 18% OFF",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=2154392&u=2776468&m=131475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-90-off-extra-18-off/",
+     "uses": 18,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2952,
+     "code": "HG15",
+     "title": "Happy Graduation Hot Sale – Flat 15% OFF",
+     "affiliateUrl": "https://shareasale.com/r.cfm?b=2154392&u=2776468&m=131475&urllink=&afftrack=",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-90-off-extra-15-off/",
+     "uses": 18,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.arabellahair.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:41.394Z"
+   }
+  },
+  {
+   "sourceId": 362,
+   "name": "Allpowers",
+   "popular": false,
+   "storeUrl": "https://iallpowers.com/",
+   "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=40342&awinaffid=1229224",
+   "uses": 50,
+   "codes": [
+    {
+     "sourceId": 3229,
+     "code": "AFFMAY37",
+     "title": "Allpowers Upto 85% OFF – Upto 50% + Flat 25% OFF🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=40342&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/allpowers-upto-85-off-upto-50-flat-25-off/",
+     "uses": 15,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3226,
+     "code": "AFF21W",
+     "title": "Allpowers 21W 18V Solar Panel – Flat $10 OFF🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=40342&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/allpowers-21w-18v-solar-panel-flat-10-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3225,
+     "code": "9EY15MEEXAF",
+     "title": "Allpowers R600 – Save Flat $50🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=40342&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/allpowers-r600-save-flat-50/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3224,
+     "code": "AFS6HJXD9",
+     "title": "S200 Power Station – Flat 15% OFF🎉🥳",
+     "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=40342&awinaffid=1229224",
+     "sourceLink": "https://slashcouponcode.com/coupons/s200-power-station-flat-15-off/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://iallpowers.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:41.406Z"
+   }
+  },
+  {
+   "sourceId": 120,
+   "name": "Shockbyte",
+   "popular": false,
+   "storeUrl": "https://shockbyte.com/",
+   "affiliateUrl": "https://webreventure.com/Shockbyte",
+   "uses": 49,
+   "codes": [
+    {
+     "sourceId": 783,
+     "code": "LAUNCH",
+     "title": "1.19 – The Wild Update",
+     "affiliateUrl": "https://webreventure.com/Shockbyte",
+     "sourceLink": "https://slashcouponcode.com/coupons/1-19-the-wild-update/",
+     "uses": 49,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://shockbyte.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:41.754Z"
+   }
+  },
+  {
+   "sourceId": 330,
+   "name": "Myntra",
+   "popular": false,
+   "storeUrl": "https://www.myntra.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/s56leml8ckfd0750bccc23d5247706/",
+   "uses": 46,
+   "codes": [
+    {
+     "sourceId": 3021,
+     "code": "MBK500",
+     "title": "Get Upto 500Rs cashback on mobikwik wallet transaction on a Minimum spend of Rs 1000, Use Code To Avail OFFER!",
+     "affiliateUrl": "https://ad.admitad.com/g/s56leml8ckfd0750bccc23d5247706/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-500rs-cashback-on-mobikwik-wallet-transaction-on-a-minimum-spend-of-rs-1000-use-code-to-avail-offer-2/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3020,
+     "code": "MYNTRA100",
+     "title": "Now Save 100Rs With Shopping above 599Rs or More>>✨😽✨",
+     "affiliateUrl": "https://ad.admitad.com/g/s56leml8ckfd0750bccc23d5247706/",
+     "sourceLink": "https://slashcouponcode.com/coupons/now-save-100rs-with-shopping-above-599rs-or-more%e2%9c%a8%f0%9f%98%bd%e2%9c%a8/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3019,
+     "code": "MYNTRA200",
+     "title": "Get Flat discount of 200Rs on 1099 Rs shopping 🥳🥳",
+     "affiliateUrl": "https://ad.admitad.com/g/s56leml8ckfd0750bccc23d5247706/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-discount-of-200rs-on-1099-purchase/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3018,
+     "code": "MYNTRA300",
+     "title": "Big Saving discount Flat 300Rs OFF On Purchase Of 1699 and above&#8230;",
+     "affiliateUrl": "https://ad.admitad.com/g/s56leml8ckfd0750bccc23d5247706/",
+     "sourceLink": "https://slashcouponcode.com/coupons/big-saving-discount-flat-300rs-off-on-purchase-of-1699-and-above/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.myntra.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:41.998Z"
+   }
+  },
+  {
+   "sourceId": 336,
+   "name": "WestKiss",
+   "popular": false,
+   "storeUrl": "https://www.westkiss.com/",
+   "affiliateUrl": "https://westkiss.pxf.io/rnVvYR",
+   "uses": 46,
+   "codes": [
+    {
+     "sourceId": 2937,
+     "code": "LOVE100",
+     "title": "Get Flat $100 OFF With Satisfied Quality Hair Wigs >>🥳🥳&lt;&lt;",
+     "affiliateUrl": "https://westkiss.pxf.io/rnVvYR",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-100-off-by-shopping-hd-lace-hair-wigs-%f0%9f%a5%b3%f0%9f%a5%b3-2/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2905,
+     "code": "LOVE20",
+     "title": "Get Flat $20 Discount & Get Item delivered Only Within Two Days🥳🥳",
+     "affiliateUrl": "https://westkiss.pxf.io/rnVvYR",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-20-discount-get-item-delivered-only-within-two-days%f0%9f%a5%b3%f0%9f%a5%b3/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2901,
+     "code": "LOVE40",
+     "title": "Save Flat $40 With 100% Glueless Wigs Storewide-🥳🥳",
+     "affiliateUrl": "https://westkiss.pxf.io/rnVvYR",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-flat-40-with-100-glueless-wigs-storewide-%f0%9f%a5%b3%f0%9f%a5%b3/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2900,
+     "code": "SALE100",
+     "title": "Get $100 OFF By Shopping HD Lace Hair Wigs-:🥳🥳:-",
+     "affiliateUrl": "https://westkiss.pxf.io/rnVvYR",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-100-off-by-shopping-hd-lace-hair-wigs-%f0%9f%a5%b3%f0%9f%a5%b3/",
+     "uses": 14,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.westkiss.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:42.288Z"
+   }
+  },
+  {
+   "sourceId": 151,
+   "name": "Naploungewear",
+   "popular": false,
+   "storeUrl": "https://www.naploungewear.com/",
+   "affiliateUrl": "https://www-dn.appspot.com/ir?tid=naploungewear.sjv.io&lid=1106682&pid=13512&url=https%3A%2F%2Fwww.naploungewear.com%2F",
+   "uses": 44,
+   "codes": [
+    {
+     "sourceId": 1077,
+     "code": "SN20",
+     "title": "🥳🥳🥳Get Flat 20% OFF",
+     "affiliateUrl": "https://www-dn.appspot.com/ir?tid=naploungewear.sjv.io&lid=1106682&pid=13512&url=https%3A%2F%2Fwww.naploungewear.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/%f0%9f%a5%b3%f0%9f%a5%b3%f0%9f%a5%b3get-flat-20-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1075,
+     "code": "SN30",
+     "title": "🥳🥳🥳Get 30% OFF",
+     "affiliateUrl": "https://www-dn.appspot.com/ir?tid=naploungewear.sjv.io&lid=1106682&pid=13512&url=https%3A%2F%2Fwww.naploungewear.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/%f0%9f%a5%b3%f0%9f%a5%b3%f0%9f%a5%b3get-30-off/",
+     "uses": 16,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1074,
+     "code": "OT40",
+     "title": "🥳🥳🥳Get Flat 40% OFF",
+     "affiliateUrl": "https://www-dn.appspot.com/ir?tid=naploungewear.sjv.io&lid=1106682&pid=13512&url=https%3A%2F%2Fwww.naploungewear.com%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/%f0%9f%a5%b3%f0%9f%a5%b3%f0%9f%a5%b3get-flat-40-off/",
+     "uses": 16,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "link-check",
+    "origin": "https://naploungewear.com",
+    "httpStatus": 402,
+    "botWall": false,
+    "note": "products.json not available (402)",
+    "checkedAt": "2026-12-06T09:04:42.434Z"
+   }
+  },
+  {
+   "sourceId": 989,
+   "name": "Delta Exchange",
+   "popular": false,
+   "storeUrl": "https://www.delta.exchange/",
+   "affiliateUrl": "https://www.delta.exchange/?code=IAIITM",
+   "uses": 44,
+   "codes": [
+    {
+     "sourceId": 4915,
+     "code": "IAIITM",
+     "title": "Get Up to ₹500 in Welcome Fees Vouchers",
+     "affiliateUrl": "https://www.delta.exchange/?code=IAIITM",
+     "sourceLink": "https://slashcouponcode.com/coupons/delta-exchange-bonus-hhzc-unlocks-rewards/",
+     "uses": 44,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.delta.exchange",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:42.468Z"
+   }
+  },
+  {
+   "sourceId": 288,
+   "name": "Mamaearth",
+   "popular": false,
+   "storeUrl": "https://mamaearth.in/",
+   "affiliateUrl": "https://ad.admitad.com/g/arr2hoyx7jfd0750bcccc093b6fac1/",
+   "uses": 43,
+   "codes": [
+    {
+     "sourceId": 2349,
+     "code": "REDEEM35",
+     "title": "Flat 20% OFF+ 10% Cashback + 5% Prepaid OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/arr2hoyx7jfd0750bcccc093b6fac1/",
+     "sourceLink": "https://slashcouponcode.com/coupons/cashback-rs-200/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2347,
+     "code": "SAVE25",
+     "title": "Flat 20% OFF +10% Cashback + 5% Prepaid OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/arr2hoyx7jfd0750bcccc093b6fac1/",
+     "sourceLink": "https://slashcouponcode.com/coupons/free-sleeping-mask/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2346,
+     "code": "REDEEM20",
+     "title": "Upto 50% OFF StoreWide + Flat 15% OFF + 5% Prepaid OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/arr2hoyx7jfd0750bcccc093b6fac1/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-25-off-4/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2345,
+     "code": "REDEEM15",
+     "title": "Flat 10% OFF + 5% Prepaid OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/arr2hoyx7jfd0750bcccc093b6fac1/",
+     "sourceLink": "https://slashcouponcode.com/coupons/free-products/",
+     "uses": 14,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://mamaearth.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:42.550Z"
+   }
+  },
+  {
+   "sourceId": 340,
+   "name": "DressLily",
+   "popular": false,
+   "storeUrl": "https://www.dresslily.com/",
+   "affiliateUrl": "https://dresslily.pxf.io/1rebR9",
+   "uses": 43,
+   "codes": [
+    {
+     "sourceId": 2927,
+     "code": "Deal Activated",
+     "title": "New sign Up Offer – Upto 15% OFF ✂️✂️",
+     "affiliateUrl": "https://dresslily.pxf.io/1rebR9",
+     "sourceLink": "https://slashcouponcode.com/coupons/new-sign-up-offer-now-register-new-account-and-get-upto-15-off/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2925,
+     "code": "DLSWIM",
+     "title": "Best Quality Products – Flat 20% OFF✂️✂️",
+     "affiliateUrl": "https://dresslily.pxf.io/1rebR9",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-20-off-with-best-quality-checked-before-shipment/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2924,
+     "code": "DLSEXY",
+     "title": "DressLily Storewide Discount – Upto 50% + Flat 20% OFF with Best Coupon Codes Storewide👌",
+     "affiliateUrl": "https://dresslily.pxf.io/1rebR9",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-50-off-with-best-coupon-codes-storewide/",
+     "uses": 18,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.dresslily.com",
+    "httpStatus": 403,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:42.796Z"
+   }
+  },
+  {
+   "sourceId": 251,
+   "name": "Kikkerland",
+   "popular": false,
+   "storeUrl": "https://kikkerland.com/",
+   "affiliateUrl": "https://kikkerland.com/?rfsn=7068627.aff900f&utm_source=refersion&utm_medium=affiliate&utm_campaign=7068627.aff900f",
+   "uses": 42,
+   "codes": [
+    {
+     "sourceId": 1865,
+     "code": "Deal Activated",
+     "title": "15% OFF + Free Shipping!",
+     "affiliateUrl": "https://kikkerland.com/?rfsn=7068627.aff900f&utm_source=refersion&utm_medium=affiliate&utm_campaign=7068627.aff900f",
+     "sourceLink": "https://slashcouponcode.com/coupons/15-off-free-shipping/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1863,
+     "code": "WD15",
+     "title": "Flat 15% OFF",
+     "affiliateUrl": "https://kikkerland.com/?rfsn=7068627.aff900f&utm_source=refersion&utm_medium=affiliate&utm_campaign=7068627.aff900f",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-2/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1862,
+     "code": "POSTCARD",
+     "title": "Flat 20% OFF",
+     "affiliateUrl": "https://kikkerland.com/?rfsn=7068627.aff900f&utm_source=refersion&utm_medium=affiliate&utm_campaign=7068627.aff900f",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-20-off-9/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1861,
+     "code": "64C5E12C11E7",
+     "title": "Flat 25% OFF – Sitewide",
+     "affiliateUrl": "https://kikkerland.com/?rfsn=7068627.aff900f&utm_source=refersion&utm_medium=affiliate&utm_campaign=7068627.aff900f",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-25-off-sitewide/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://kikkerland.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:42.797Z"
+   }
+  },
+  {
+   "sourceId": 284,
+   "name": "Giva",
+   "popular": false,
+   "storeUrl": "https://www.giva.co/",
+   "affiliateUrl": "https://ad.admitad.com/g/4bsvo4belwfd0750bccc842dfa1e5f/",
+   "uses": 41,
+   "codes": [
+    {
+     "sourceId": 2323,
+     "code": "FLAT200",
+     "title": "Upto 50% OFF + Extra Rs. 200 OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/4bsvo4belwfd0750bccc842dfa1e5f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-rs-200-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2321,
+     "code": "GIVAGIFTS20",
+     "title": "Upto 50% OFF + Extra 20% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/4bsvo4belwfd0750bccc842dfa1e5f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-20-off-16/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2320,
+     "code": "COMBO25",
+     "title": "Flat 25% OFF – Buy 1 Get 2nd",
+     "affiliateUrl": "https://ad.admitad.com/g/4bsvo4belwfd0750bccc842dfa1e5f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-25-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2319,
+     "code": "ROMANCE",
+     "title": "Upto 50% OFF + Extra 10% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/4bsvo4belwfd0750bccc842dfa1e5f/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-10-off-on-order-above-2499/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.giva.co",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:43.090Z"
+   }
+  },
+  {
+   "sourceId": 281,
+   "name": "Derma co",
+   "popular": false,
+   "storeUrl": "https://thedermaco.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/ocery9v7twfd0750bccc6c6debdaa1/",
+   "uses": 41,
+   "codes": [
+    {
+     "sourceId": 2303,
+     "code": "REDEEM25",
+     "title": "Flat 25% OFF Sitewide",
+     "affiliateUrl": "https://thedermaco.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-25-off-on-all-orders/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2302,
+     "code": "COMBO35",
+     "title": "Flat 35% OFF + Rs. 77.29 Cashback",
+     "affiliateUrl": "https://thedermaco.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-35-off77-29-cashback-after-delivery/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2300,
+     "code": "SERUM35",
+     "title": "Extra 35% OFF on Face Serums!",
+     "affiliateUrl": "https://thedermaco.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/up-to-35-off-on-face-serums/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2299,
+     "code": "PIGM35",
+     "title": "Upto 85% OFF on Skin Pigmentation products!",
+     "affiliateUrl": "https://ad.admitad.com/g/ocery9v7twfd0750bccc6c6debdaa1/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-35-on-skin-products/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://thedermaco.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:43.092Z"
+   }
+  },
+  {
+   "sourceId": 225,
+   "name": "NordPass",
+   "popular": false,
+   "storeUrl": "https://nordpass.com/",
+   "affiliateUrl": "https://go.nordpass.io/aff_c?offer_id=597&aff_id=82466",
+   "uses": 41,
+   "codes": [
+    {
+     "sourceId": 1684,
+     "code": "SPECIALNORDPASS",
+     "title": "Flat 10% OFF 1 Year Premium Plan",
+     "affiliateUrl": "https://go.nordpass.io/aff_c?offer_id=597&aff_id=82466",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-10-off-1-year-premium-plan/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1683,
+     "code": "STRONG1",
+     "title": "Upto 70% OFF on 2 Year Plan + Free 1 Year Plan",
+     "affiliateUrl": "https://go.nordpass.io/aff_c?offer_id=597&aff_id=82466",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-70-off-on-2-year-plan-free-1-year-plan/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1682,
+     "code": "nordpassbuy",
+     "title": "Flat 10% OFF",
+     "affiliateUrl": "https://go.nordpass.io/aff_c?offer_id=597&aff_id=82466",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-10-off-10/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1680,
+     "code": "gladyoufoundthis",
+     "title": "Get 1 Month Free",
+     "affiliateUrl": "https://go.nordpass.io/aff_c?offer_id=597&aff_id=82466",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-1-month-free/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://nordpass.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:43.125Z"
+   }
+  },
+  {
+   "sourceId": 124,
+   "name": "ByBit",
+   "popular": false,
+   "storeUrl": "https://www.bybit.com/",
+   "affiliateUrl": "https://www.bybit.com/register?affiliate_id=19755&group_id=0&group_type=1",
+   "uses": 40,
+   "codes": [
+    {
+     "sourceId": 3327,
+     "code": "BYBIT5000",
+     "title": "Up To $30000 Trading Bonus",
+     "affiliateUrl": "https://partner.bybit.com/b/bybit5000",
+     "sourceLink": "https://slashcouponcode.com/coupons/up-to-30000-trading-bonus/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 806,
+     "code": "BYBIT2000",
+     "title": "Get 100% OFF",
+     "affiliateUrl": "https://www.bybit.com/register?affiliate_id=19755&group_id=0&group_type=1",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-100-off/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 805,
+     "code": "BIT5000",
+     "title": "Get $10 FREE + $30,000 Sign-up Bonus",
+     "affiliateUrl": "https://www.bybit.com/register?affiliate_id=19755&group_id=0&group_type=1",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-10-free-30000-sign-up-bonus/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 802,
+     "code": "19755",
+     "title": "Get 100% OFF + $30,030 Bonus",
+     "affiliateUrl": "https://www.bybit.com/register?affiliate_id=19755&group_id=0&group_type=1",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-100-off-30030-bonus/",
+     "uses": 9,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.bybit.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:43.138Z"
+   }
+  },
+  {
+   "sourceId": 269,
+   "name": "Kapiva",
+   "popular": false,
+   "storeUrl": "https://www.kapiva.in/",
+   "affiliateUrl": "https://ad.admitad.com/g/oqxdu8byxq1187c6ccb08f2eb3eec0/",
+   "uses": 40,
+   "codes": [
+    {
+     "sourceId": 2143,
+     "code": "SAVE5",
+     "title": "Flat 5% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/oqxdu8byxq1187c6ccb08f2eb3eec0/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-5-off-5/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2142,
+     "code": "LAUNCH10",
+     "title": "Flat 10% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/oqxdu8byxq1187c6ccb08f2eb3eec0/?ulp=https%3A%2F%2Fwww.kapiva.in%2Fsolution%2Fskin-care%2Fkumkumadi-glow-face-oil%2F",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-10-off-15/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2141,
+     "code": "PAYDAY15",
+     "title": "Up To 50% OFF + Extra 15% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/oqxdu8byxq1187c6ccb08f2eb3eec0/",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-15-off-3/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://kapiva.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:43.270Z"
+   }
+  },
+  {
+   "sourceId": 198,
+   "name": "ProLon",
+   "popular": false,
+   "storeUrl": "https://prolonfast.com/",
+   "affiliateUrl": "https://prolonfast.com/products/gofast?rfsn=7078760.a07511&utm_source=refersion&utm_medium=affiliate&utm_campaign=7078760.a07511",
+   "uses": 40,
+   "codes": [
+    {
+     "sourceId": 1393,
+     "code": "SLASH10",
+     "title": "Save $10 on ProLon One time Purchase",
+     "affiliateUrl": "https://prolonfast.com/products/gofast?rfsn=7078760.a07511&utm_source=refersion&utm_medium=affiliate&utm_campaign=7078760.a07511",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-10-on-prolon-one-time-purchase/",
+     "uses": 19,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1392,
+     "code": "SHOPPERS15",
+     "title": "Get 15% Discount Code ProLon",
+     "affiliateUrl": "https://prolonfast.com/products/gofast?rfsn=7078760.a07511&utm_source=refersion&utm_medium=affiliate&utm_campaign=7078760.a07511",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-15-discount-code-prolon/",
+     "uses": 21,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://prolonlife.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:43.552Z"
+   }
+  },
+  {
+   "sourceId": 149,
+   "name": "PocketOption",
+   "popular": false,
+   "storeUrl": "https://pocketoption.com/",
+   "affiliateUrl": "https://po2.cash/smart/bL9amiUNYHZ5PR",
+   "uses": 39,
+   "codes": [
+    {
+     "sourceId": 1060,
+     "code": "WELCOME50",
+     "title": "Get Flat 50% Bonus",
+     "affiliateUrl": "https://po2.cash/smart/bL9amiUNYHZ5PR",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-50-bonus-2/",
+     "uses": 21,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1059,
+     "code": "50START",
+     "title": "Flat 50% Bonus",
+     "affiliateUrl": "https://po2.cash/smart/bL9amiUNYHZ5PR",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-50-bonus/",
+     "uses": 18,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "unreachable",
+    "strategy": "link-check",
+    "origin": "https://pocketoption.com/",
+    "botWall": false,
+    "note": "fetch failed",
+    "checkedAt": "2026-12-06T09:04:43.586Z"
+   }
+  },
+  {
+   "sourceId": 1121,
+   "name": "Bitunix",
+   "popular": false,
+   "storeUrl": "https://www.bitunix.com/",
+   "affiliateUrl": "https://www.bitunix.com/u-link/referral/invitee?inviteCode=KLOAU9&t_act=-1",
+   "uses": 39,
+   "codes": [
+    {
+     "sourceId": 7125,
+     "code": "KLOAU9",
+     "title": "100% Fee Discount Voucher for Futures Trading",
+     "affiliateUrl": "https://www.bitunix.com/u-link/referral/invitee?inviteCode=KLOAU9&t_act=-1",
+     "sourceLink": "https://slashcouponcode.com/coupons/100-fee-discount-voucher-for-futures-trading/",
+     "uses": 39,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "unreachable",
+    "strategy": "link-check",
+    "origin": "https://www.bitunix.com/",
+    "botWall": false,
+    "note": "fetch failed",
+    "checkedAt": "2026-12-06T09:04:43.733Z"
+   }
+  },
+  {
+   "sourceId": 253,
+   "name": "Sleepycat",
+   "popular": false,
+   "storeUrl": "https://sleepycat.in/",
+   "affiliateUrl": "https://ad.admitad.com/g/1zbcs39r3n1187c6ccb0720f4f7e31/",
+   "uses": 37,
+   "codes": [
+    {
+     "sourceId": 1949,
+     "code": "REFA878SYDZ3F",
+     "title": "Upto 50% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/1zbcs39r3n1187c6ccb0720f4f7e31/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-50-off-10/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1947,
+     "code": "Sign Up &amp; Get Code",
+     "title": "Sign Up Offer",
+     "affiliateUrl": "https://ad.admitad.com/g/1zbcs39r3n1187c6ccb0720f4f7e31/",
+     "sourceLink": "https://slashcouponcode.com/coupons/sign-up-offer/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1946,
+     "code": "No Coupon Code Required",
+     "title": "BUNDLES Offer – Flat 20% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/1zbcs39r3n1187c6ccb0720f4f7e31/",
+     "sourceLink": "https://slashcouponcode.com/coupons/bundles-offer-flat-20-off/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1944,
+     "code": "SC15",
+     "title": "Flat 15% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/1zbcs39r3n1187c6ccb0720f4f7e31/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-15-off-3/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://sleepycat.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:44.190Z"
+   }
+  },
+  {
+   "sourceId": 39,
+   "name": "Lenovo",
+   "popular": false,
+   "storeUrl": "https://lenovo-in.zlvv.net/WDzJJX",
+   "affiliateUrl": "https://lenovo-in.zlvv.net/WDzJJX",
+   "uses": 37,
+   "codes": [
+    {
+     "sourceId": 946,
+     "code": "GURU17",
+     "title": "Lenovo Laptop : Student Offer!",
+     "affiliateUrl": "https://www.lenovo.com/in/en/d/students-offer?orgRef=https%253A%252F%252Fwww.google.com%252F&sort=sortBy&currentResultsLayoutType=grid",
+     "sourceLink": "https://slashcouponcode.com/coupons/lenovo-laptop-student-offer/",
+     "uses": 8,
+     "validTill": ""
+    },
+    {
+     "sourceId": 931,
+     "code": "15SALE",
+     "title": "Servers & Storage : Extra Rs.1500 OFF & More",
+     "affiliateUrl": "https://lenovo-in.zlvv.net/7mAOXQ",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-flat-3-off-on-all-laptops-pcs-and-many-more/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 928,
+     "code": "CUSTOMOFF",
+     "title": "Configurable PC’S Offer ->Flat Rs.5000 OFF & more",
+     "affiliateUrl": "https://lenovo-in.zlvv.net/7mAOXQ",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-75-flat-5000-off/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 926,
+     "code": "FAF17",
+     "title": "PCs & Tablet Offer : Extra Rs.750 OFF & More",
+     "affiliateUrl": "https://lenovo-in.zlvv.net/7mAOXQ",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-75-extra-rs-1750-off/",
+     "uses": 6,
+     "validTill": ""
+    }
+   ],
+   "deals": 5,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.lenovo.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:44.396Z"
+   }
+  },
+  {
+   "sourceId": 331,
+   "name": "Nykaa",
+   "popular": false,
+   "storeUrl": "https://www.nykaa.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/1ocifeg24mfd0750bccc89d7fe25ba/",
+   "uses": 37,
+   "codes": [
+    {
+     "sourceId": 3010,
+     "code": "PLUS10",
+     "title": "Get Upto 60% OFF With Extra 10% Discount On Purchase Above 2500Rs & More!",
+     "affiliateUrl": "https://ad.admitad.com/g/1ocifeg24mfd0750bccc89d7fe25ba/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-60-off-with-extra-10-discount-on-purchase-above-2500rs-more/",
+     "uses": 17,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3009,
+     "code": "EXTRA15",
+     "title": "Upto 70% OFF + Extra 15% Discount On Order Above 4000Rs & More.",
+     "affiliateUrl": "https://ad.admitad.com/g/1ocifeg24mfd0750bccc89d7fe25ba/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-70-off-extra-15-discount-on-order-above-4000rs-more/",
+     "uses": 20,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.nykaa.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:44.732Z"
+   }
+  },
+  {
+   "sourceId": 113,
+   "name": "Sparked Host",
+   "popular": false,
+   "storeUrl": "https://sparkedhost.com/",
+   "affiliateUrl": "https://webreventure.com/sparkedhost",
+   "uses": 37,
+   "codes": [
+    {
+     "sourceId": 714,
+     "code": "SPARK20",
+     "title": "Discord Bot Hosting @ $1.00/m",
+     "affiliateUrl": "https://webreventure.com/sparkedhost",
+     "sourceLink": "https://slashcouponcode.com/coupons/discord-bot-hosting-1-00-m/",
+     "uses": 37,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://sparkedhost.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:45.115Z"
+   }
+  },
+  {
+   "sourceId": 47,
+   "name": "ONLY",
+   "popular": false,
+   "storeUrl": "https://www.only.in/",
+   "affiliateUrl": "https://ad.admitad.com/g/vmz0xg343adf130ef1d2141cd98d46/",
+   "uses": 37,
+   "codes": [
+    {
+     "sourceId": 122,
+     "code": "NEW10",
+     "title": "Best Of Fashion Sale – Min 40% To 60% Off + Extra 10% Off + Rs.50 Prepaid Off + Free Shipping",
+     "affiliateUrl": "https://ad.admitad.com/g/vmz0xg343adf130ef1d2141cd98d46/",
+     "sourceLink": "https://slashcouponcode.com/coupons/best-of-fashion-sale-min-40-to-60-off-extra-10-off-rs-50-prepaid-off-free-shipping/",
+     "uses": 37,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.only.in",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:45.211Z"
+   }
+  },
+  {
+   "sourceId": 181,
+   "name": "Iobit",
+   "popular": false,
+   "storeUrl": "http://www.iobit.com/",
+   "affiliateUrl": "https://store.iobit.com/affiliate.php?ACCOUNT=LOBIT&AFFILIATE=165985&PATH=https%3A%2F%2Fwww.iobit.com%3FAFFILIATE%3D165985",
+   "uses": 36,
+   "codes": [
+    {
+     "sourceId": 1282,
+     "code": "BFV20221027",
+     "title": "Get Upto 91% OFF",
+     "affiliateUrl": "https://store.iobit.com/affiliate.php?ACCOUNT=LOBIT&AFFILIATE=165985&PATH=https%3A%2F%2Fwww.iobit.com%3FAFFILIATE%3D165985",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-91-off/",
+     "uses": 13,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1280,
+     "code": "BFS20221027",
+     "title": "Get Upto 85% OFF",
+     "affiliateUrl": "https://store.iobit.com/affiliate.php?ACCOUNT=LOBIT&AFFILIATE=165985&PATH=https%3A%2F%2Fwww.iobit.com%3FAFFILIATE%3D165985",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-85-off/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1278,
+     "code": "BFT20221027",
+     "title": "Get Upto 88% OFF",
+     "affiliateUrl": "https://store.iobit.com/affiliate.php?ACCOUNT=LOBIT&AFFILIATE=165985&PATH=https%3A%2F%2Fwww.iobit.com%3FAFFILIATE%3D165985",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-upto-88-off/",
+     "uses": 9,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.iobit.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:45.300Z"
+   }
+  },
+  {
+   "sourceId": 81,
+   "name": "Rentomojo",
+   "popular": false,
+   "storeUrl": "https://www.rentomojo.com/",
+   "affiliateUrl": "https://www.rentomojo.com/",
+   "uses": 36,
+   "codes": [
+    {
+     "sourceId": 266,
+     "code": "GETFIT25",
+     "title": "UP TO 25% OFF ON FITNESS EQUIPMENT",
+     "affiliateUrl": "https://www.rentomojo.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/up-to-25-off-on-fitness-equipment/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 265,
+     "code": "CITY15",
+     "title": "Sitewide Offer : Flat 15% Off (Upto Rs.150) On 3rd Month Rent Of Rs.300 & Above",
+     "affiliateUrl": "https://www.rentomojo.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/sitewide-offer-flat-15-off-upto-rs-150-on-3rd-month-rent-of-rs-300-above/",
+     "uses": 16,
+     "validTill": ""
+    },
+    {
+     "sourceId": 261,
+     "code": "RMVISA50",
+     "title": "VISA Card Offer : Get Flat 50% Off On First Month’s Rent With Min Order Value Rs.3000",
+     "affiliateUrl": "https://www.rentomojo.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/visa-card-offer-get-flat-50-off-on-first-months-rent-with-min-order-value-rs-3000/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.rentomojo.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:45.847Z"
+   }
+  },
+  {
+   "sourceId": 125,
+   "name": "KuCoin",
+   "popular": false,
+   "storeUrl": "https://www.kucoin.com",
+   "affiliateUrl": "https://www.kucoin.com/ucenter/signup?rcode=rMPSTFZ",
+   "uses": 36,
+   "codes": [
+    {
+     "sourceId": 812,
+     "code": "rPSXWFM",
+     "title": "10% discount on all trading fees",
+     "affiliateUrl": "https://www.kucoin.com/r/af/rPSXWFM",
+     "sourceLink": "https://slashcouponcode.com/coupons/10-discount-on-all-trading-fees/",
+     "uses": 17,
+     "validTill": ""
+    },
+    {
+     "sourceId": 811,
+     "code": "QBSN31XQ",
+     "title": "Get 0% Fees on BTC & ETH Trade",
+     "affiliateUrl": "https://www.kucoin.com/r/af/rPSXWFM",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-0-fees-on-btc-eth-trade/",
+     "uses": 19,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.kucoin.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:45.982Z"
+   }
+  },
+  {
+   "sourceId": 255,
+   "name": "FabAlley",
+   "popular": false,
+   "storeUrl": "https://www.faballey.com/",
+   "affiliateUrl": "https://tracking.icubeswire.co/aff_c?offer_id=3834&aff_id=6791",
+   "uses": 35,
+   "codes": [
+    {
+     "sourceId": 1979,
+     "code": "No Coupon Code Required",
+     "title": "Upto 50% OFF",
+     "affiliateUrl": "https://tracking.icubeswire.co/aff_c?offer_id=3834&aff_id=6791",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-50-off-11/",
+     "uses": 5,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1978,
+     "code": "EXTRA20",
+     "title": "EXTRA 20% OFF",
+     "affiliateUrl": "https://tracking.icubeswire.co/aff_c?offer_id=3834&aff_id=6791",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-20-off-3/",
+     "uses": 14,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1977,
+     "code": "REGISTER GET Rs. 250 OFF",
+     "title": "Sign Up Offer",
+     "affiliateUrl": "https://tracking.icubeswire.co/aff_c?offer_id=3834&aff_id=6791",
+     "sourceLink": "https://slashcouponcode.com/coupons/sign-up-offer-2/",
+     "uses": 6,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1976,
+     "code": "EXTRA15",
+     "title": "Extra 15% OFF",
+     "affiliateUrl": "https://tracking.icubeswire.co/aff_c?offer_id=3834&aff_id=6791",
+     "sourceLink": "https://slashcouponcode.com/coupons/extra-15-off-2/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.houseofindya.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:46.117Z"
+   }
+  },
+  {
+   "sourceId": 341,
+   "name": "Cowinaudio",
+   "popular": false,
+   "storeUrl": "https://www.cowinaudio.com/",
+   "affiliateUrl": "https://cowinaudio.pxf.io/QOBq7A",
+   "uses": 35,
+   "codes": [
+    {
+     "sourceId": 2931,
+     "code": "LUCKY",
+     "title": "Now Get Upto 30% OFF + Flat 10% OFF With best Coupn Codes Sitewide✨🎉🎉",
+     "affiliateUrl": "https://cowinaudio.pxf.io/QOBq7A",
+     "sourceLink": "https://slashcouponcode.com/coupons/now-get-upto-30-off-flat-10-off-with-best-coupn-codes-sitewide/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2930,
+     "code": "REBELLION2022",
+     "title": "Get 40% OFF With TWS (Truly Wireless Earphones) & Other Accesories🎉🎉",
+     "affiliateUrl": "https://cowinaudio.pxf.io/QOBq7A",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-40-off-with-tws-truly-wireless-earphones-other-accesories%e2%9c%a8%e2%9c%a8/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2929,
+     "code": "18OFF",
+     "title": "Upto 60% OFF + Flat 18% OFF with premium Sound Qualities Headphones🎉🎉",
+     "affiliateUrl": "https://cowinaudio.pxf.io/QOBq7A",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-60-off-flat-18-off-with-premium-sound-qualities-headphones%f0%9f%8e%89%f0%9f%8e%89/",
+     "uses": 13,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.cowinaudio.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:46.194Z"
+   }
+  },
+  {
+   "sourceId": 1094,
+   "name": "PackDraw",
+   "popular": false,
+   "storeUrl": "https://packdraw.com/en",
+   "affiliateUrl": "https://packdraw.com?ref=17058428",
+   "uses": 35,
+   "codes": [
+    {
+     "sourceId": 6616,
+     "code": "SLASH",
+     "title": "PackDraw Promo Code",
+     "affiliateUrl": "https://packdraw.com?ref=17058428",
+     "sourceLink": "https://slashcouponcode.com/coupons/exclusive-packdraw-promo-code/",
+     "uses": 35,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://packdraw.com",
+    "httpStatus": 429,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:46.693Z"
+   }
+  },
+  {
+   "sourceId": 1009,
+   "name": "Funding Pips",
+   "popular": false,
+   "storeUrl": "https://app.fundingpips.com/",
+   "affiliateUrl": "https://app.fundingpips.com/register?ref=AAB8211E",
+   "uses": 34,
+   "codes": [
+    {
+     "sourceId": 5498,
+     "code": "AAB8211E",
+     "title": "Funding Pips Promo Code : Get 20% Off on Evaluations",
+     "affiliateUrl": "https://app.fundingpips.com/register?ref=AAB8211E",
+     "sourceLink": "https://slashcouponcode.com/coupons/evaluation-plans-starting-at-59/",
+     "uses": 34,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://app.fundingpips.com",
+    "httpStatus": 429,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:47.146Z"
+   }
+  },
+  {
+   "sourceId": 80,
+   "name": "Redpocket",
+   "popular": false,
+   "storeUrl": "https://www.redpocket.com/",
+   "affiliateUrl": "https://www.redpocket.com/",
+   "uses": 32,
+   "codes": [
+    {
+     "sourceId": 257,
+     "code": "SWITCH5",
+     "title": "Get 5% OFF",
+     "affiliateUrl": "https://www.redpocket.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-5-off/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 256,
+     "code": "SWITCH10",
+     "title": "10% OFF Sitewide",
+     "affiliateUrl": "https://www.redpocket.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/10-off-sitewide/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 255,
+     "code": "REDPOCKET5",
+     "title": "Flat 5% OFF Gsma 30-Day Unlimited Everything",
+     "affiliateUrl": "https://www.redpocket.com/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-5-off-gsma-30-day-unlimited-everything/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.redpocket.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:47.168Z"
+   }
+  },
+  {
+   "sourceId": 1035,
+   "name": "Procolored",
+   "popular": false,
+   "storeUrl": "https://www.procolored.com/",
+   "affiliateUrl": "https://www.procolored.com/?ref=SLASH",
+   "uses": 32,
+   "codes": [
+    {
+     "sourceId": 6414,
+     "code": "SHRIKANTSHUKLA",
+     "title": "Procolored Promo Code – Extra Savings on DTF & UV Printers",
+     "affiliateUrl": "https://www.procolored.com/collections/all-printers?ref=SLASH",
+     "sourceLink": "https://slashcouponcode.com/coupons/procolored-promo-code-extra-savings-on-dtf-uv-printers/",
+     "uses": 32,
+     "validTill": ""
+    }
+   ],
+   "deals": 8,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.procolored.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:47.340Z"
+   }
+  },
+  {
+   "sourceId": 332,
+   "name": "The Man Company",
+   "popular": false,
+   "storeUrl": "https://www.themancompany.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/86kie8f8t8fd0750bccc85e739f524/",
+   "uses": 31,
+   "codes": [
+    {
+     "sourceId": 3082,
+     "code": "GET10",
+     "title": "Get 10% OFF on All Orders Above ₹999 🤩🤩",
+     "affiliateUrl": "https://ad.admitad.com/g/86kie8f8t8fd0750bccc85e739f524/",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-10-off-on-all-orders-above-%e2%82%b9999%f0%9f%98%83%f0%9f%98%83/",
+     "uses": 12,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3081,
+     "code": "FIRST20",
+     "title": "Upto 70% OFF Storewide🎉🎉",
+     "affiliateUrl": "https://ad.admitad.com/g/86kie8f8t8fd0750bccc85e739f524/",
+     "sourceLink": "https://slashcouponcode.com/coupons/buy-2-get-40-off-on-all-perfumes%f0%9f%8e%89%f0%9f%8e%89/",
+     "uses": 7,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3078,
+     "code": "CART15",
+     "title": "Upto 85% OFF Storewide🎉🎉",
+     "affiliateUrl": "https://ad.admitad.com/g/86kie8f8t8fd0750bccc85e739f524/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-50-off-flat-20-off-on-all-orders-%f0%9f%8e%89%f0%9f%8e%89/",
+     "uses": 12,
+     "validTill": ""
+    }
+   ],
+   "deals": 1,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.themancompany.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:47.619Z"
+   }
+  },
+  {
+   "sourceId": 338,
+   "name": "DHgate",
+   "popular": false,
+   "storeUrl": "https://www.dhgate.com/",
+   "affiliateUrl": "https://dhgate.sjv.io/k0gRML",
+   "uses": 31,
+   "codes": [
+    {
+     "sourceId": 2915,
+     "code": "DH8NEWApr",
+     "title": "New Users OFF – Flat $8 OFF For New Users on All Products🎊🎊",
+     "affiliateUrl": "https://dhgate.sjv.io/k0gRML",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-8-off-for-new-users-on-all-products-%f0%9f%8e%8a%f0%9f%8e%8a/",
+     "uses": 9,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2914,
+     "code": "DH12OFFApr",
+     "title": "StoreWide Discount – Upto 50% Discount + Save Flat $12✨😽✨",
+     "affiliateUrl": "https://dhgate.sjv.io/k0gRML",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-12-with-shopping-above-120-%e2%9c%a8%f0%9f%98%bd%e2%9c%a8/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2913,
+     "code": "DH20OFFApr",
+     "title": "Footwear, Dresses & Mobile Accessories – Upto 60% + Flat $20 OFF✨😽✨",
+     "affiliateUrl": "https://dhgate.sjv.io/k0gRML",
+     "sourceLink": "https://slashcouponcode.com/coupons/get-20-off-on-order-above-200-with-footwear-dresses-mobile-accessories-2/",
+     "uses": 11,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.dhgate.com",
+    "httpStatus": 403,
+    "botWall": true,
+    "note": "bot wall on homepage",
+    "checkedAt": "2026-12-06T09:04:47.993Z"
+   }
+  },
+  {
+   "sourceId": 270,
+   "name": "The Souled Store",
+   "popular": false,
+   "storeUrl": "https://www.thesouledstore.com/",
+   "affiliateUrl": "http://ad.admitad.com/g/dspd4k8l80fd0750bccc00d1cdf131/",
+   "uses": 31,
+   "codes": [
+    {
+     "sourceId": 2155,
+     "code": "WELCOME100",
+     "title": "Flat ₹ 100 OFF",
+     "affiliateUrl": "http://ad.admitad.com/g/dspd4k8l80fd0750bccc00d1cdf131/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-%e2%82%b9-100-off/",
+     "uses": 15,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2154,
+     "code": "TSSCOI20",
+     "title": "Flat 20% OFF",
+     "affiliateUrl": "http://ad.admitad.com/g/dspd4k8l80fd0750bccc00d1cdf131/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-20-off-14/",
+     "uses": 16,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "other",
+    "strategy": "link-check",
+    "origin": "https://www.thesouledstore.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "note": "no public cart API (SaaS/app/login or custom checkout)",
+    "checkedAt": "2026-12-06T09:04:48.000Z"
+   }
+  },
+  {
+   "sourceId": 249,
+   "name": "Nilkamal",
+   "popular": false,
+   "storeUrl": "https://www.nilkamalfurniture.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/0r8jdq3sstfd0750bcccc70051888a/",
+   "uses": 31,
+   "codes": [
+    {
+     "sourceId": 1817,
+     "code": "FYRE1000",
+     "title": "Flat Rs.1000 OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/0r8jdq3sstfd0750bcccc70051888a/?ulp=https%3A%2F%2Fwww.nilkamalfurniture.com%2Fcollections%2Ffyrebird-gaming-chairs",
+     "sourceLink": "https://slashcouponcode.com/coupons/gift-of-love-sale/",
+     "uses": 16,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1815,
+     "code": "NKCG500",
+     "title": "Chairs Sale",
+     "affiliateUrl": "https://ad.admitad.com/g/0r8jdq3sstfd0750bcccc70051888a/?ulp=https%3A%2F%2Fwww.nilkamalfurniture.com%2Fcollections%2Fchairs",
+     "sourceLink": "https://slashcouponcode.com/coupons/chairs-sale/",
+     "uses": 15,
+     "validTill": ""
+    }
+   ],
+   "deals": 0,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.nilkamalfurniture.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:48.243Z"
+   }
+  },
+  {
+   "sourceId": 351,
+   "name": "Litime",
+   "popular": false,
+   "storeUrl": "https://www.litime.com/",
+   "affiliateUrl": "https://www.shareasale.com/r.cfm?b=2002353&u=2776468&m=124117",
+   "uses": 30,
+   "codes": [
+    {
+     "sourceId": 3039,
+     "code": "WELCOME",
+     "title": "LiTime Battery- Upto 45% + Flat 3% OFF🎉🎉",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=2002353&u=2776468&m=124117",
+     "sourceLink": "https://slashcouponcode.com/coupons/litime-battery-upto-45-flat-3-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3038,
+     "code": "LITHIUMSOLAR",
+     "title": "Litime Best Offer- Upto 45% + Flat 4% OFF🎉🎉",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=2002353&u=2776468&m=124117",
+     "sourceLink": "https://slashcouponcode.com/coupons/litime-best-offer-upto-45-flat-4-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 3037,
+     "code": "CVK4",
+     "title": "Memorial Day Sale- Upto $100 OFF + Flat 4% OFF🎉🎉",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=2002353&u=2776468&m=124117",
+     "sourceLink": "https://slashcouponcode.com/coupons/memorial-day-sale-upto-100-off-flat-4-off%f0%9f%8e%89%f0%9f%8e%89/",
+     "uses": 10,
+     "validTill": ""
+    }
+   ],
+   "deals": 3,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://www.litime.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:48.260Z"
+   }
+  },
+  {
+   "sourceId": 282,
+   "name": "Earth Rhythm",
+   "popular": false,
+   "storeUrl": "https://earthrhythm.com/",
+   "affiliateUrl": "https://ad.admitad.com/g/iljlokg25wfd0750bccc2667dac84b/",
+   "uses": 30,
+   "codes": [
+    {
+     "sourceId": 2315,
+     "code": "KITS10",
+     "title": "FLAT 35% OFF + Additional 10% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/iljlokg25wfd0750bccc2667dac84b/",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-35-off-5/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2314,
+     "code": "New10",
+     "title": "FLAT 35% OFF + Additional 15% OFF",
+     "affiliateUrl": "https://ad.admitad.com/g/iljlokg25wfd0750bccc2667dac84b/",
+     "sourceLink": "https://slashcouponcode.com/coupons/save-5-off/",
+     "uses": 10,
+     "validTill": ""
+    },
+    {
+     "sourceId": 2313,
+     "code": "WENDYZ",
+     "title": "Upto 65% OFF + Extra 5% OFF Discount Code!",
+     "affiliateUrl": "https://ad.admitad.com/g/iljlokg25wfd0750bccc2667dac84b/",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-5-discount-off/",
+     "uses": 9,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://earthrhythm.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "INR",
+    "checkedAt": "2026-12-06T09:04:48.366Z"
+   }
+  },
+  {
+   "sourceId": 212,
+   "name": "Spectrum Boutique",
+   "popular": false,
+   "storeUrl": "https://spectrumboutique.com/",
+   "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1598080&u=2776468&m=100344",
+   "uses": 30,
+   "codes": [
+    {
+     "sourceId": 1504,
+     "code": "Get Discount on Email Sign Up",
+     "title": "10% Off DEAL",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1598080&u=2776468&m=100344",
+     "sourceLink": "https://slashcouponcode.com/coupons/10-off-deal/",
+     "uses": 7,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1501,
+     "code": "ILYSM",
+     "title": "Upto 50% OFF",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1598080&u=2776468&m=100344",
+     "sourceLink": "https://slashcouponcode.com/coupons/upto-50-off-6/",
+     "uses": 11,
+     "validTill": ""
+    },
+    {
+     "sourceId": 1500,
+     "code": "PLAYTIME",
+     "title": "Flat 10% OFF",
+     "affiliateUrl": "https://www.shareasale.com/r.cfm?b=1598080&u=2776468&m=100344",
+     "sourceLink": "https://slashcouponcode.com/coupons/flat-10-off/",
+     "uses": 12,
+     "validTill": ""
+    }
+   ],
+   "deals": 2,
+   "detection": {
+    "platform": "shopify",
+    "strategy": "shopify-api",
+    "origin": "https://spectrumboutique.com",
+    "httpStatus": 200,
+    "botWall": false,
+    "currency": "USD",
+    "checkedAt": "2026-12-06T09:04:48.765Z"
+   }
+  }
+ ]
+}

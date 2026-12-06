@@ -3,7 +3,7 @@ import path from 'node:path';
 import { startMockStores } from './mock-stores/index.ts';
 import { closeBrowser, ARTIFACTS_DIR } from './automation/runTest.ts';
 import { enqueue, onRun, queueState } from './engine/queue.ts';
-import { coupons, getStore, rankedCoupons, rankedStores, runs } from './engine/state.ts';
+import { coupons, getStore, rankedCoupons, rankedStores, runs, watchRealRuns } from './engine/state.ts';
 import { opsStats } from './engine/stats.ts';
 
 const PORT = Number(process.env.PORT ?? 3000);
@@ -54,6 +54,7 @@ onRun((r) => {
   console.log(`[run] ${r.storeId.padEnd(10)} ${r.code.padEnd(11)} ${r.status.padEnd(11)} ${String(r.durationMs).padStart(5)}ms${extra}`);
 });
 
+watchRealRuns();
 const stopMocks = await startMockStores();
 const server = app.listen(PORT, () => {
   console.log(`\nDashboard:   http://localhost:${PORT}`);

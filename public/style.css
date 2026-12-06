@@ -64,6 +64,7 @@ button.btn:disabled { opacity: .5; cursor: default; }
 .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; padding: 2px 9px 2px 7px; border-radius: 999px; border: 1px solid var(--border); white-space: nowrap; }
 .badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--dot, var(--neutral)); }
 .st-VALID { --dot: var(--good); } .st-CONDITIONAL { --dot: var(--warning); } .st-INVALID { --dot: var(--serious); }
+.st-UNVERIFIED { --dot: var(--accent); }
 .st-ERROR { --dot: var(--critical); } .st-BLOCKED { --dot: var(--neutral); } .st-UNTESTED { --dot: transparent; }
 .h-healthy { --dot: var(--good); } .h-degraded { --dot: var(--warning); } .h-blocked { --dot: var(--neutral); } .h-untested { --dot: transparent; }
 .store-list { display: grid; gap: 12px; }
