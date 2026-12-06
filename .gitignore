@@ -1,0 +1,5 @@
+node_modules/
+artifacts/screenshots/*
+artifacts/traces/*
+!artifacts/**/.gitkeep
+.DS_Store

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playwright Ops · CouponCheck POC</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/vendor/chart.js"></script>
+</head>
+<body>
+  <div id="hdr"></div>
+  <main>
+    <div style="display:flex;align-items:flex-end;gap:16px;margin-bottom:20px">
+      <div style="flex:1">
+        <h1>Playwright operations</h1>
+        <p class="sub" style="margin:0" id="queueLine">Queue: –</p>
+      </div>
+      <button class="btn" id="runAll">▶ Run all tests</button>
+    </div>
+
+    <div class="grid kpis">
+      <div class="card kpi"><div class="label">Total runs</div><div class="value" id="k-runs">–</div><div class="hint">incl. retries</div></div>
+      <div class="card kpi"><div class="label">Automation success</div><div class="value" id="k-auto">–</div><div class="hint">runs without error or block</div></div>
+      <div class="card kpi"><div class="label">Coupons valid</div><div class="value" id="k-valid">–</div><div class="hint">of conclusive tests</div></div>
+      <div class="card kpi"><div class="label">Avg / p95 duration</div><div class="value" id="k-dur">–</div><div class="hint">per coupon test</div></div>
+      <div class="card kpi"><div class="label">Merchants healthy</div><div class="value" id="k-merch">–</div><div class="hint" id="k-blocked"></div></div>
+    </div>
+
+    <div class="grid charts">
+      <div class="card">
+        <h3>Test runs per minute, by result (last 30 min)</h3>
+        <div class="legend" id="legend"></div>
+        <div class="chart-box"><canvas id="cTimeline" aria-label="Stacked bar chart of runs per minute by result"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Average test duration (seconds)</h3>
+        <div class="chart-box"><canvas id="cDuration" aria-label="Line chart of average test duration per minute"></canvas></div>
+      </div>
+    </div>
+
+    <div class="grid charts2">
+      <div class="card">
+        <h3>Why coupons didn't work</h3>
+        <div class="chart-box" style="height:200px"><canvas id="cReasons" aria-label="Bar chart of coupon failure reasons"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Automation errors (Playwright)</h3>
+        <div class="chart-box" style="height:200px"><canvas id="cErrors" aria-label="Bar chart of automation error types"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:20px;padding:6px 8px">
+      <h3 style="padding:10px 10px 0">Merchant health</h3>
+      <table>
+        <thead><tr><th>Merchant</th><th>Health</th><th class="num">Runs</th><th class="num">Valid</th><th class="num">Invalid</th>
+          <th class="num">Cond.</th><th class="num">Blocked</th><th class="num">Errors</th><th class="num">Auto ok</th><th class="num">Avg time</th><th>Last run</th><th>Last error</th></tr></thead>
+        <tbody id="health"></tbody>
+      </table>
+    </div>
+
+    <div class="card" style="padding:6px 8px">
+      <h3 style="padding:10px 10px 0">Recent runs</h3>
+      <table>
+        <thead><tr><th>When</th><th>Merchant</th><th>Code</th><th>Result</th><th>Reason</th><th class="num">Before → After</th><th class="num">Time</th><th class="num">Try</th><th>Evidence</th></tr></thead>
+        <tbody id="recent"></tbody>
+      </table>
+      <p class="note" style="padding:0 10px 8px">Traces are saved for failed runs. Open one with <code>npx playwright show-trace &lt;file.zip&gt;</code> or drop it on trace.playwright.dev.</p>
+    </div>
+  </main>
+
+  <script type="module">
+    import { $, api, esc, ago, pct, ms, poll, runTests, toast, runBadge, header } from '/common.js';
+    $('#hdr').innerHTML = header('ops');
+
+    const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+    const STATUSES = ['VALID', 'CONDITIONAL', 'INVALID', 'BLOCKED', 'ERROR'];
+    const COLORS = { VALID: css('--good'), CONDITIONAL: css('--warning'), INVALID: css('--serious'), BLOCKED: css('--neutral'), ERROR: css('--critical') };
+    $('#legend').innerHTML = STATUSES.map((s) => `<span><i style="background:${COLORS[s]}"></i>${s}</span>`).join('');
+
+    Chart.defaults.color = css('--text-secondary');
+    Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+    Chart.defaults.borderColor = css('--grid');
+    const surface = css('--surface-1');
+    const baseOpts = {
+      responsive: true, maintainAspectRatio: false, animation: false,
+      plugins: { legend: { display: false }, tooltip: { mode: 'index', intersect: false } },
+      interaction: { mode: 'index', intersect: false },
+    };
+    const timeLabel = (iso) => new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+    const cTimeline = new Chart($('#cTimeline'), {
+      type: 'bar',
+      data: { labels: [], datasets: STATUSES.map((s) => ({ label: s, data: [], backgroundColor: COLORS[s], borderColor: surface, borderWidth: { top: 2 }, borderRadius: 2, borderSkipped: false, stack: 'r', maxBarThickness: 18 })) },
+      options: { ...baseOpts, scales: { x: { stacked: true, grid: { display: false }, ticks: { maxTicksLimit: 8 } }, y: { stacked: true, beginAtZero: true, ticks: { precision: 0 } } } },
+    });
+    const cDuration = new Chart($('#cDuration'), {
+      type: 'line',
+      data: { labels: [], datasets: [{ label: 'Avg duration (s)', data: [], borderColor: css('--accent'), backgroundColor: css('--accent'), borderWidth: 2, pointRadius: 3, pointHoverRadius: 6, spanGaps: true, tension: 0.25 }] },
+      options: { ...baseOpts, scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 6 } }, y: { beginAtZero: true } } },
+    });
+    const hbar = (el, label) => new Chart(el, {
+      type: 'bar',
+      data: { labels: [], datasets: [{ label, data: [], backgroundColor: css('--accent'), borderRadius: 4, maxBarThickness: 22 }] },
+      options: { ...baseOpts, indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { intersect: true, mode: 'nearest' } }, interaction: { mode: 'nearest', intersect: true }, scales: { x: { beginAtZero: true, ticks: { precision: 0 } }, y: { grid: { display: false } } } },
+    });
+    const cReasons = hbar($('#cReasons'), 'Runs');
+    const cErrors = hbar($('#cErrors'), 'Runs');
+
+    const REASON_LABELS = { EXPIRED: 'Expired', NOT_VALID: 'Code not recognised', MIN_SPEND: 'Minimum spend not met', RESTRICTED: 'Restricted (members / new users)' };
+    const ERROR_LABELS = { SELECTOR_TIMEOUT: 'Selector not found (site changed)', BOT_WALL: 'Bot wall / CAPTCHA', NAVIGATION: 'Navigation failed', PRICE_PARSE: 'Could not read price', HTTP_ERROR: 'HTTP error', UNKNOWN: 'Unknown' };
+
+    async function render() {
+      const s = await api('/api/stats');
+      const k = s.kpis;
+      $('#k-runs').textContent = k.totalRuns;
+      $('#k-auto').textContent = pct(k.automationOkRate);
+      $('#k-valid').textContent = pct(k.couponValidRate);
+      $('#k-dur').textContent = `${ms(k.avgDurationMs)} / ${ms(k.p95DurationMs)}`;
+      $('#k-merch').textContent = `${k.merchantsHealthy} / ${k.merchantsTotal}`;
+      $('#k-blocked').textContent = `${k.merchantsBlocked} blocked by bot walls`;
+      $('#queueLine').textContent = `Queue: ${s.queue.pending} pending · ${s.queue.active.length} running · ${s.queue.completed} completed · concurrency ${s.queue.concurrency}`;
+
+      cTimeline.data.labels = s.timeline.map((b) => timeLabel(b.t));
+      cTimeline.data.datasets.forEach((d) => { d.data = s.timeline.map((b) => b[d.label]); });
+      cTimeline.update();
+      cDuration.data.labels = s.timeline.map((b) => timeLabel(b.t));
+      cDuration.data.datasets[0].data = s.timeline.map((b) => (b.n ? +(b.avgMs / 1000).toFixed(2) : null));
+      cDuration.update();
+
+      const reasons = Object.entries(s.reasons).filter(([r]) => REASON_LABELS[r]).sort((a, b) => b[1] - a[1]);
+      cReasons.data.labels = reasons.map(([r]) => REASON_LABELS[r]);
+      cReasons.data.datasets[0].data = reasons.map(([, n]) => n);
+      cReasons.update();
+      const errs = Object.entries(s.errorTypes).sort((a, b) => b[1] - a[1]);
+      cErrors.data.labels = errs.map(([r]) => ERROR_LABELS[r] ?? r);
+      cErrors.data.datasets[0].data = errs.map(([, n]) => n);
+      cErrors.update();
+
+      $('#health').innerHTML = s.perStore.map((m) => `
+        <tr>
+          <td><a href="/store.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a><div class="muted small">${esc(m.platform)}</div></td>
+          <td><span class="badge h-${m.health}">${m.health}</span></td>
+          <td class="num">${m.runs}</td><td class="num">${m.valid}</td><td class="num">${m.invalid}</td><td class="num">${m.conditional}</td>
+          <td class="num">${m.blocked}</td><td class="num">${m.errors}</td><td class="num">${pct(m.automationOkRate)}</td>
+          <td class="num">${ms(m.avgDurationMs)}</td><td class="muted">${ago(m.lastRunAt)}</td>
+          <td class="muted small" style="max-width:260px">${esc(m.lastError ?? '')}</td>
+        </tr>`).join('');
+
+      $('#recent').innerHTML = s.recentRuns.map((r) => `
+        <tr>
+          <td class="muted">${ago(r.finishedAt)}</td><td>${esc(r.storeId)}</td><td><b>${esc(r.code)}</b></td>
+          <td>${runBadge(r.status)}</td><td class="small">${esc(r.reason ?? r.errorType ?? '')}</td>
+          <td class="num">${r.totalBefore ?? '–'} → ${r.totalAfter ?? '–'}</td>
+          <td class="num">${ms(r.durationMs)}</td><td class="num">${r.attempt}</td>
+          <td class="small">${r.screenshot ? `<a href="${esc(r.screenshot)}" target="_blank">screenshot</a>` : ''}${r.trace ? ` · <a href="${esc(r.trace)}">trace</a>` : ''}</td>
+        </tr>`).join('');
+    }
+
+    $('#runAll').onclick = async () => { const r = await runTests(); toast(`${r.queued} tests queued`); };
+    poll(render);
+  </script>
+</body>
+</html>

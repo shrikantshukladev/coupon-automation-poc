@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Top Stores · CouponCheck POC</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="hdr"></div>
+  <main>
+    <div style="display:flex;align-items:flex-end;gap:16px;margin-bottom:20px">
+      <div style="flex:1">
+        <h1>Stores ranked by working coupons</h1>
+        <p class="sub" style="margin:0">Every code is tested by a real browser (Playwright). Stores with more working codes and bigger savings rank higher.</p>
+      </div>
+      <button class="btn" id="runAll">▶ Re-test all codes</button>
+    </div>
+
+    <div class="grid kpis">
+      <div class="card kpi"><div class="label">Stores tracked</div><div class="value" id="k-stores">–</div></div>
+      <div class="card kpi"><div class="label">Coupons tracked</div><div class="value" id="k-codes">–</div></div>
+      <div class="card kpi"><div class="label">Working right now</div><div class="value" id="k-working">–</div></div>
+      <div class="card kpi"><div class="label">Last test</div><div class="value" id="k-last">–</div></div>
+    </div>
+
+    <div class="store-list" id="stores"></div>
+  </main>
+
+  <script type="module">
+    import { $, api, esc, ago, pct, poll, runTests, toast, header } from '/common.js';
+    $('#hdr').innerHTML = header('coupons');
+
+    const autoBadge = {
+      ok: '<span class="badge h-healthy">Automated</span>',
+      blocked: '<span class="badge h-blocked">Bot wall · manual</span>',
+      error: '<span class="badge st-ERROR">Test failing</span>',
+      untested: '<span class="badge h-untested">Queued</span>',
+    };
+
+    async function render() {
+      const { stores, summary } = await api('/api/stores');
+      $('#k-stores').textContent = summary.stores;
+      $('#k-codes').textContent = summary.codes;
+      $('#k-working').textContent = summary.working;
+      $('#k-last').textContent = ago(summary.lastTestedAt);
+      $('#stores').innerHTML = stores.map((s) => `
+        <a class="card store-row" href="/store.html?id=${encodeURIComponent(s.id)}" style="color:inherit;text-decoration:none">
+          <div class="rank ${s.rank <= 3 && s.workingCodes ? 'top' : ''}">#${s.rank}</div>
+          <div>
+            <div class="store-name">${esc(s.name)}</div>
+            <div class="muted small">${esc(s.domain)} · ${esc(s.category)} · ${esc(s.platform)}</div>
+          </div>
+          <div class="metric"><div class="v">${s.workingCodes} / ${s.totalCodes}</div><div class="l">Working codes</div></div>
+          <div class="metric"><div class="v">${s.bestSavingsPct ? `${s.bestSavingsPct}% off` : '–'}</div><div class="l">Best code ${s.bestCode ? `· ${esc(s.bestCode)}` : ''}</div></div>
+          <div class="metric hide-sm"><div class="v">${pct(s.successRate)}</div><div class="l">Code success rate</div></div>
+          <div class="metric hide-sm"><div class="v">${ago(s.lastTestedAt)}</div><div class="l">Last tested</div></div>
+          <div>${autoBadge[s.automationStatus]}</div>
+        </a>`).join('');
+    }
+
+    $('#runAll').onclick = async () => {
+      const r = await runTests();
+      toast(`${r.queued} tests queued`);
+    };
+    poll(render);
+  </script>
+</body>
+</html>

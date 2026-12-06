@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store · CouponCheck POC</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="hdr"></div>
+  <main>
+    <p class="small"><a href="/">← All stores</a></p>
+    <div style="display:flex;align-items:flex-end;gap:16px;margin-bottom:20px">
+      <div style="flex:1">
+        <h1 id="title">Loading…</h1>
+        <p class="sub" id="subtitle" style="margin:0"></p>
+      </div>
+      <button class="btn" id="runStore">▶ Re-test this store</button>
+    </div>
+
+    <div class="grid kpis">
+      <div class="card kpi"><div class="label">Working codes</div><div class="value" id="k-working">–</div></div>
+      <div class="card kpi"><div class="label">Best saving</div><div class="value" id="k-best">–</div><div class="hint" id="k-bestcode"></div></div>
+      <div class="card kpi"><div class="label">Code success rate</div><div class="value" id="k-rate">–</div><div class="hint">share of conclusive tests that worked</div></div>
+      <div class="card kpi"><div class="label">Last tested</div><div class="value" id="k-last">–</div></div>
+    </div>
+
+    <div class="card" style="padding:6px 8px">
+      <table>
+        <thead><tr>
+          <th>#</th><th>Code</th><th>Offer</th><th>Status</th><th class="num">Saved</th>
+          <th class="num">Worked</th><th class="num">Score</th><th>Last tested</th><th>Proof</th><th></th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Ranking: working codes first, then codes with conditions, then untested, then codes we couldn't verify, then codes that don't work.
+      Inside each group codes are sorted by score = 80% recency-weighted confidence + 20% size of saving.</p>
+  </main>
+
+  <script type="module">
+    import { $, api, esc, ago, pct, poll, runTests, toast, statusBadge, money, header } from '/common.js';
+    $('#hdr').innerHTML = header('coupons');
+    const id = new URLSearchParams(location.search).get('id');
+
+    async function render() {
+      const { store, coupons } = await api(`/api/stores/${encodeURIComponent(id)}`);
+      document.title = `${store.name} · CouponCheck POC`;
+      $('#title').textContent = `#${store.rank} ${store.name}`;
+      $('#subtitle').textContent = `${store.domain} · ${store.category} · ${store.platform} — ${store.note ?? ''}`;
+      $('#k-working').textContent = `${store.workingCodes} / ${store.totalCodes}`;
+      $('#k-best').textContent = store.bestSavingsPct ? `${store.bestSavingsPct}%` : '–';
+      $('#k-bestcode').textContent = store.bestCode ? `with ${store.bestCode}` : '';
+      $('#k-rate').textContent = pct(store.successRate);
+      $('#k-last').textContent = ago(store.lastTestedAt);
+      $('#rows').innerHTML = coupons.map((c) => `
+        <tr class="${c.rankGroup >= 3 ? 'dim' : ''}">
+          <td class="muted">${c.rank}</td>
+          <td><button class="code" data-copy="${esc(c.code)}" title="Copy">${esc(c.code)}</button></td>
+          <td>${esc(c.description)}<div class="muted small">${c.lastStatus && c.lastStatus !== 'VALID' ? esc(c.lastMessage ?? '') : `source: ${esc(c.source)}`}</div></td>
+          <td>${statusBadge(c.lastStatus)}</td>
+          <td class="num">${c.lastSavings !== undefined ? `${money(c.lastSavings, store.currency)}<div class="muted small">${c.lastSavingsPct}% off</div>` : '–'}</td>
+          <td class="num">${c.tests ? `${c.validCount}/${c.tests}` : '–'}</td>
+          <td class="num">${c.score.toFixed(2)}</td>
+          <td class="muted">${ago(c.lastTestedAt)}</td>
+          <td>${c.lastScreenshot ? `<a href="${esc(c.lastScreenshot)}" target="_blank">screenshot</a>` : ''}</td>
+          <td><button class="btn ghost" data-run="${esc(c.id)}">Re-test</button></td>
+        </tr>`).join('');
+    }
+
+    document.addEventListener('click', async (e) => {
+      const t = e.target;
+      if (t.dataset.copy) { await navigator.clipboard?.writeText(t.dataset.copy); toast(`Copied ${t.dataset.copy}`); }
+      if (t.dataset.run) { const r = await runTests({ couponId: t.dataset.run }); toast(r.queued ? 'Test queued' : 'Already queued'); }
+    });
+    $('#runStore').onclick = async () => { const r = await runTests({ storeId: id }); toast(`${r.queued} tests queued`); };
+    poll(render);
+  </script>
+</body>
+</html>
