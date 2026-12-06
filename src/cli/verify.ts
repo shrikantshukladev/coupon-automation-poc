@@ -28,7 +28,8 @@ interface Dataset {
   rankingChecks?: { storeId: string; expectTopCode: string }[];
 }
 
-const file = path.resolve(process.argv[2] ?? 'data/test-dataset.json');
+// Only accept a .json argument (ignores stray shell text such as a pasted '# comment').
+const file = path.resolve(process.argv.slice(2).find((a) => a.endsWith('.json')) ?? 'data/test-dataset.json');
 const ds: Dataset = JSON.parse(await readFile(file, 'utf8'));
 console.log(`\nDataset: ${ds.name} (${ds.cases.length} cases) — ${path.relative(process.cwd(), file)}\n`);
 

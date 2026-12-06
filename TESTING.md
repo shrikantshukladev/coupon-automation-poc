@@ -84,7 +84,6 @@ On startup it tests all 20 seeded coupons (takes about 25 s) and re-tests every 
 Useful variations:
 
 ```bash
-HEADED=1 npm start            # watch the browser click through the stores
 RETEST_MINUTES=1 npm start    # fill the ops charts faster
 AUTO_RUN=0 npm start          # start idle, trigger tests from the UI buttons
 ```
@@ -94,6 +93,19 @@ AUTO_RUN=0 npm start          # start idle, trigger tests from the UI buttons
 1. **Top Stores:** ShopWave #1 (3 working), then Trendify and CartNest (2 each), then GuardMart ("Bot wall · manual") and PixelPeak ("Test failing").
 2. **ShopWave store page:** WELCOME15 > SAVE10 > FLAT5 (Working), then BIGSPEND50 (Conditions apply), then SUMMER20 and FAKECODE (Not working, greyed). Click **screenshot** to see the proof, **Re-test** to run one code again, and the code itself to copy it.
 3. **Ops page:** about 22 runs after the first pass (the 2 PixelPeak codes are retried once), around 73% automation success, 3/5 merchants healthy, 1 blocked. Failure reasons are split into "why coupons didn't work" and "automation errors". Failed runs have a **trace** link. Open a trace with `npx playwright show-trace artifacts/traces/<file>.zip`.
+
+## 3b. Watch the browser work
+
+```bash
+npm run verify:watch   # the 17 test cases in visible Chrome windows (one per store, side by side)
+npm run demo           # dashboard on http://localhost:3001, one visible browser, tests one by one
+```
+
+The browser is slowed down, and a banner at the bottom of each page says what the bot is doing: adding to cart, the total before, applying the code, then a green ✅ or red ❌ result. Each result stays on screen for 1.5 s.
+
+`npm run demo` uses port **3001**, so it can run next to a normal `npm start` on 3000. Open http://localhost:3001 to watch the rankings update live while the browser works, and click **Re-test** on any code to watch that one test.
+
+Tune the speed: `SLOW_MO=800 RESULT_PAUSE_MS=3000 npm run demo` (slower) or `SLOW_MO=100 npm run demo` (faster).
 
 ## 4. Check the bot against a manual test (the real POC test)
 
@@ -120,4 +132,5 @@ This tests all seeded coupons once and prints every run, the store ranking and t
 | `zsh: command not found: npm` | Do step 0 (PATH), or run `export PATH="$HOME/.local/node/bin:$PATH"` in this terminal |
 | `EADDRINUSE :3000` | Another `npm start` is running: `pkill -f "tsx src/server.ts"` |
 | `Executable doesn't exist ... chromium` | `npx playwright install chromium` |
+| `ENOENT ... /#` when running verify | Don't paste the `# comments` from the docs into zsh (fixed: verify now ignores them) |
 | Many `SELECTOR_TIMEOUT` errors on a slow machine | `STEP_TIMEOUT_MS=15000 npm start` |

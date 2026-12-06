@@ -7,10 +7,32 @@ import { BOT_WALL_RE, classify, parsePrice } from './parse.ts';
 export const ARTIFACTS_DIR = path.resolve('artifacts');
 const STEP_TIMEOUT = Number(process.env.STEP_TIMEOUT_MS ?? 8000);
 
+/** Watch mode: HEADED=1 shows the browser; SLOW_MO slows every action (ms). */
+const HEADED = process.env.HEADED === '1';
+const SLOW_MO = Number(process.env.SLOW_MO ?? (HEADED ? 300 : 0));
+const RESULT_PAUSE_MS = Number(process.env.RESULT_PAUSE_MS ?? (HEADED ? 1500 : 0));
+
 let browserPromise: Promise<Browser> | null = null;
 export function getBrowser(): Promise<Browser> {
-  browserPromise ??= chromium.launch({ headless: process.env.HEADED !== '1' });
+  browserPromise ??= chromium.launch({ headless: !HEADED, slowMo: SLOW_MO });
   return browserPromise;
+}
+
+/** In watch mode, show a banner on the page saying what the bot is doing. */
+async function narrate(page: Page, text: string, tone: 'info' | 'good' | 'bad' = 'info') {
+  if (!HEADED) return;
+  const bg = tone === 'good' ? '#0a7a1f' : tone === 'bad' ? '#b3261e' : '#1f2937';
+  await page.evaluate(([t, b]) => {
+    let el = document.getElementById('__bot_banner');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = '__bot_banner';
+      el.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:2147483647;padding:10px 16px;border-radius:10px;color:#fff;font:600 15px system-ui;box-shadow:0 4px 16px #0004;max-width:70vw;pointer-events:none';
+      document.body.append(el);
+    }
+    el.style.background = b;
+    el.textContent = '🤖 ' + t;
+  }, [text, bg] as const).catch(() => undefined);
 }
 export async function closeBrowser() {
   if (browserPromise) (await browserPromise).close();
@@ -50,6 +72,7 @@ export async function runCouponTest(store: StoreConfig, coupon: CouponSeed, atte
   try {
     const resp = await page.goto(store.baseUrl + store.productPath, { waitUntil: 'domcontentloaded' });
     await assertNotBlocked(page, resp?.status());
+    await narrate(page, `${store.name}: testing code ${coupon.code}. Adding product to cart…`);
 
     await page.locator(sel.addToCart).first().click();
     await page.waitForLoadState('networkidle');
@@ -60,6 +83,7 @@ export async function runCouponTest(store: StoreConfig, coupon: CouponSeed, atte
 
     const totalBefore = parsePrice(await page.locator(sel.total).first().innerText());
     if (totalBefore === null || totalBefore <= 0) throw Object.assign(new Error('Could not read cart total'), { errorType: 'PRICE_PARSE' });
+    await narrate(page, `Cart total before: ${totalBefore}. Applying ${coupon.code}…`);
 
     if (sel.revealCoupon) await page.locator(sel.revealCoupon).first().click();
     await page.locator(sel.couponInput).first().fill(coupon.code);
@@ -86,6 +110,10 @@ export async function runCouponTest(store: StoreConfig, coupon: CouponSeed, atte
       durationMs: 0,
       finishedAt: '',
     };
+    await narrate(page,
+      c.status === 'VALID' ? `✅ ${coupon.code} WORKS: total ${totalBefore} → ${totalAfter} (saved ${savings})`
+      : `${c.status === 'CONDITIONAL' ? '⚠️' : '❌'} ${coupon.code} ${c.status} (${c.reason}): ${message}`,
+      c.status === 'VALID' ? 'good' : 'bad');
   } catch (err) {
     keepTrace = true;
     if (err instanceof BlockedError) {
@@ -97,6 +125,10 @@ export async function runCouponTest(store: StoreConfig, coupon: CouponSeed, atte
       result = { ...base, status: 'ERROR', errorType, errorDetail: e.message.split('\n')[0].slice(0, 300), durationMs: 0, finishedAt: '' };
     }
   }
+
+  if (result.status === 'BLOCKED' || result.status === 'ERROR')
+    await narrate(page, `${result.status}: ${result.errorType}. ${result.status === 'BLOCKED' ? 'Bot wall, not bypassing' : 'Selector not found, site may have changed'}`, 'bad');
+  if (RESULT_PAUSE_MS) await page.waitForTimeout(RESULT_PAUSE_MS);
 
   const shotName = `${store.id}-${coupon.code}-${id.slice(0, 8)}.png`;
   await page.screenshot({ path: path.join(ARTIFACTS_DIR, 'screenshots', shotName), fullPage: true }).then(

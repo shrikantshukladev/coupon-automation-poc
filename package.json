@@ -11,7 +11,9 @@
     "run-once": "tsx src/cli/run-once.ts",
     "test": "tsx --test src/**/*.test.ts",
     "typecheck": "tsc --noEmit",
-    "verify": "tsx src/cli/verify.ts"
+    "verify": "tsx src/cli/verify.ts",
+    "demo": "HEADED=1 SLOW_MO=400 CONCURRENCY=1 RETEST_MINUTES=0 PORT=3001 tsx src/server.ts",
+    "verify:watch": "HEADED=1 SLOW_MO=400 tsx src/cli/verify.ts"
   },
   "engines": {
     "node": ">=20"

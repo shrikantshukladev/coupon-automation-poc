@@ -1,54 +1,24 @@
 {
-  "dataset": "negative check",
-  "finishedAt": "2026-12-06T08:30:52.795Z",
-  "accuracy": 50,
+  "dataset": "watch check",
+  "finishedAt": "2026-12-06T08:35:40.170Z",
+  "accuracy": 100,
   "cases": [
-    {
-      "id": "T01",
-      "storeId": "shopwave",
-      "code": "SAVE10",
-      "expect": {
-        "status": "VALID",
-        "savings": 6
-      },
-      "why": "10% of $60",
-      "actual": {
-        "id": "2b55e6a2-173d-45cd-8516-2b96190bfb3f",
-        "couponId": "verify-T01",
-        "storeId": "shopwave",
-        "code": "SAVE10",
-        "attempt": 1,
-        "startedAt": "2026-12-06T08:30:51.259Z",
-        "status": "VALID",
-        "reason": "APPLIED",
-        "message": "Discount SAVE10 applied: -$6.00",
-        "totalBefore": 60,
-        "totalAfter": 54,
-        "savings": 6,
-        "savingsPct": 10,
-        "durationMs": 808,
-        "finishedAt": "2026-12-06T08:30:52.067Z",
-        "screenshot": "/artifacts/screenshots/shopwave-SAVE10-2b55e6a2.png"
-      },
-      "ok": true,
-      "problems": []
-    },
     {
       "id": "T02",
       "storeId": "shopwave",
       "code": "WELCOME15",
       "expect": {
         "status": "VALID",
-        "savings": 12
+        "savings": 9
       },
       "why": "15% of $60",
       "actual": {
-        "id": "8ab742a0-5dc9-4f27-a9df-08519c445912",
+        "id": "933f122c-59a1-40a9-9099-7c1f024f7884",
         "couponId": "verify-T02",
         "storeId": "shopwave",
         "code": "WELCOME15",
         "attempt": 1,
-        "startedAt": "2026-12-06T08:30:52.067Z",
+        "startedAt": "2026-12-06T08:35:30.597Z",
         "status": "VALID",
         "reason": "APPLIED",
         "message": "Discount WELCOME15 applied: -$9.00",
@@ -56,14 +26,40 @@
         "totalAfter": 51,
         "savings": 9,
         "savingsPct": 15,
-        "durationMs": 727,
-        "finishedAt": "2026-12-06T08:30:52.794Z",
-        "screenshot": "/artifacts/screenshots/shopwave-WELCOME15-8ab742a0.png"
+        "durationMs": 6014,
+        "finishedAt": "2026-12-06T08:35:36.611Z",
+        "screenshot": "/artifacts/screenshots/shopwave-WELCOME15-933f122c.png"
       },
-      "ok": false,
-      "problems": [
-        "savings 9≠12"
-      ]
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "T06",
+      "storeId": "shopwave",
+      "code": "BIGSPEND50",
+      "expect": {
+        "status": "CONDITIONAL",
+        "reason": "MIN_SPEND"
+      },
+      "why": "needs $150 cart, ours is $60",
+      "actual": {
+        "id": "04d8ffd5-c974-4252-bd47-0a9e6779e15d",
+        "couponId": "verify-T06",
+        "storeId": "shopwave",
+        "code": "BIGSPEND50",
+        "attempt": 1,
+        "startedAt": "2026-12-06T08:35:36.611Z",
+        "status": "CONDITIONAL",
+        "reason": "MIN_SPEND",
+        "message": "Spend at least $150.00 to use this code (minimum order not met).",
+        "totalBefore": 60,
+        "totalAfter": 60,
+        "durationMs": 3558,
+        "finishedAt": "2026-12-06T08:35:40.169Z",
+        "screenshot": "/artifacts/screenshots/shopwave-BIGSPEND50-04d8ffd5.png"
+      },
+      "ok": true,
+      "problems": []
     }
   ],
   "ranking": []
