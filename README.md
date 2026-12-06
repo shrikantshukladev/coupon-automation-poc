@@ -78,3 +78,4 @@ artifacts/                screenshots + traces (git-ignored)
 ```
 
 See [PLAN.md](PLAN.md) for the full plan and next phases (database, real merchants, BullMQ, Next.js UI).
+# coupon-automation-poc
